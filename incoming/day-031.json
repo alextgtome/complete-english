@@ -1,0 +1,128 @@
+{
+  "lesson": {
+    "day": 31,
+    "date": "2026-11-28",
+    "theme": "Personal pronouns — borrowing and returning everyday items",
+    "micro": "grammar31",
+    "scenario_type": "everyday",
+    "small": "A friend unexpectedly asks what you like to drink on a cold day. Give a truthful short answer, one detail and optionally ask back. Then switch to a favorite room, a useful household item and a recent walk.",
+    "scenario": "Everyday fictional role-play: you need an umbrella for a short trip. Ask a friend to lend you one, identify who owns two different umbrellas, and agree when to return it. After your first answer, the friend explains that one umbrella belongs to a neighbor. Ask one question at a time, correct actual errors and retry.",
+    "writing": "Write two original sentences about borrowing or returning an item, using subject and object pronouns. Change one to a negative and one to a question. Finish with two independent sentences about a different item without copying the examples.",
+    "chunks": [
+      "ae1",
+      "ae2",
+      "ae3",
+      "ad3",
+      "ab3",
+      "x3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals, level 1; chunk reviews from Days 30, 28 and 24; grammar review Day 30.",
+    "noticing": "Can you lend me an umbrella? I'll bring it back tomorrow. The blue one belongs to her. We need to check the weather. I managed to find my raincoat. Is there any chance I could borrow the red one instead?",
+    "story": "Describe a real or fictional occasion when someone lent you an item. Use two target chunks and distinguish who lent it from who received it.",
+    "recovery": "If you forget the name of an item, describe its purpose, then use it to refer to the item and finish your sentence.",
+    "soloQuestions": [
+      "What do you like to drink on a cold day?",
+      "What would you ask a friend to lend you?",
+      "Who owns the blue umbrella?",
+      "When will you return the item?"
+    ],
+    "writingCheck": "She lends me a book. I return it. She does not lend me a book. Do I return it? They lend us a tent. We bring it back. These are examples, not required answers.",
+    "ambiguity": {
+      "sentence": "My friend lent me a coat because I was caught off guard by the cold weather.",
+      "expression": "caught off guard",
+      "gist_question": "Was the speaker prepared for the cold weather?",
+      "plain_english": "Surprised and not prepared.",
+      "context_clue": "Borrowing a coat suggests the speaker did not expect the cold; we do not know why.",
+      "gist_answer": "No, the cold weather surprised the speaker."
+    }
+  },
+  "new_chunks": {
+    "ae1": {
+      "d": 31,
+      "phrase": "Can you lend me...?",
+      "meaning": "Ask someone to let you use something temporarily.",
+      "when": "Request an item you intend to return.",
+      "everyday": "Can you lend me an umbrella?",
+      "tech": "Can you lend me a test device?",
+      "pattern": "lend + person + thing",
+      "ex": "Can you lend me an umbrella?",
+      "trap": "Use me, not I, after lend."
+    },
+    "ae2": {
+      "d": 31,
+      "phrase": "I'll bring it back.",
+      "meaning": "I will return the item.",
+      "when": "Promise to return something borrowed.",
+      "everyday": "I'll bring it back tomorrow.",
+      "tech": "I'll bring it back after the test.",
+      "pattern": "bring + object pronoun + back",
+      "ex": "I'll bring it back tomorrow.",
+      "trap": "Say bring it back, not bring back it."
+    },
+    "ae3": {
+      "d": 31,
+      "phrase": "... belongs to...",
+      "meaning": "Something is owned by someone.",
+      "when": "Identify the owner of an item.",
+      "everyday": "This bag belongs to her.",
+      "tech": "This test device belongs to them.",
+      "pattern": "subject + belong(s) to + object pronoun or noun",
+      "ex": "This bag belongs to her.",
+      "trap": "Say to her, not to she."
+    }
+  },
+  "foundation": {
+    "title": "Personal pronouns",
+    "rule": "Subject pronouns identify who or what performs an action: I, you, he, she, it, we, they. Object pronouns receive an action or follow a preposition: me, you, him, her, it, us, them. Formula: subject pronoun + verb + object pronoun (She helps me; We help them). With a linking verb, a subject complement describes the subject (She is ready). Contrast: He calls her / She calls him. The team sends us a report. I send it to them. Present simple agreement: He lends me a book; They lend me a book. Negative: He does not lend me a book. Question: Does he lend me a book? Does carries agreement, so use lend. With be: She is ready / She is not ready / Is she ready? Common errors: 'Her helps I' → 'She helps me'; 'I spoke to he' → 'I spoke to him'. You and it have identical subject and object forms. Singular they can refer to one person and uses the same verb agreement as plural they. Practical foundation: spell the words 'umbrella' and 'borrow' aloud.",
+    "qs": [
+      "Replace the subject: Maria calls me.",
+      "Replace the object: I call Daniel.",
+      "Replace both nouns: The engineers help the customers.",
+      "Complete: She sends ___ (we) a message.",
+      "Correct: Him helps I.",
+      "Make negative: He lends me a book.",
+      "Make a question: She calls them.",
+      "Identify the complement: They are ready.",
+      "Spell umbrella aloud."
+    ],
+    "ans": [
+      "She calls me.",
+      "I call him.",
+      "They help them.",
+      "us",
+      "He helps me.",
+      "He does not lend me a book.",
+      "Does she call them?",
+      "ready",
+      "U-M-B-R-E-L-L-A"
+    ]
+  },
+  "focus_drill": [
+    "She lends me an umbrella.",
+    [
+      [
+        "an umbrella",
+        "a coat"
+      ],
+      [
+        "me",
+        "him"
+      ],
+      [
+        "She lends",
+        "They lend",
+        "Change subject and verb agreement together."
+      ],
+      [
+        "They lend",
+        "They do not lend",
+        "Use do not with they."
+      ],
+      [
+        "They do not lend him a coat.",
+        "Do they lend him a coat?"
+      ]
+    ]
+  ]
+}
