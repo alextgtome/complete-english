@@ -1,0 +1,128 @@
+{
+  "lesson": {
+    "day": 32,
+    "date": "2026-11-29",
+    "theme": "Basic word order — explain a reliable message-processing design",
+    "micro": "grammar32",
+    "scenario_type": "interview",
+    "small": "A recruiter asks what you usually do when a shop is closed. Give one truthful sentence, one detail and optionally ask back. Switch to a favorite meal, a bus journey and a hobby.",
+    "scenario": "Fictional technical interview: explain a service that receives messages and stores them before processing. Ask about delivery guarantees and expected traffic. Describe who sends each message, what the worker does and where it stores results. Compare immediate processing with a durable queue. After the first answer, the interviewer reveals that duplicate messages can arrive. Explain a safe response using simple sentences. Ask one question at a time; correct actual errors and retry.",
+    "writing": "Write two independent sentences explaining a fictional message service. Identify subject, verb and object. Transform one into a question and the other into a negative. Write a fresh sentence with a place or time expression.",
+    "chunks": [
+      "af1",
+      "af2",
+      "af3",
+      "ae1",
+      "ac2",
+      "y1"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals, level 1; chunk reviews from Days 31, 29 and 25; grammar reviews Days 31 and 29.",
+    "noticing": "The service receives messages. It stores them in a queue. The worker picks up each message. We process messages one at a time. We deal with duplicate deliveries. I'd start by checking the requirements. Can you lend me a test device? We send the result back to the client.",
+    "story": "Explain a fictional service or a familiar everyday process in three short sentences. Use two target chunks and keep the subject before the verb.",
+    "recovery": "If you forget a technical noun, describe what it does in a short subject–verb–object sentence, then continue.",
+    "soloQuestions": [
+      "What do you do when a shop is closed?",
+      "What does the service receive?",
+      "Where does it store messages?",
+      "How would you handle duplicate deliveries?"
+    ],
+    "writingCheck": "The worker receives messages. It stores them in a queue. Does the worker receive messages? It does not store them in a file. These are examples, not required answers.",
+    "ambiguity": {
+      "sentence": "The worker keeps the queue moving even when one message fails.",
+      "expression": "keeps the queue moving",
+      "gist_question": "Does processing continue when one message fails?",
+      "plain_english": "Allows other messages to continue being processed.",
+      "context_clue": "Even when one message fails suggests continued work; the exact retry design is not stated.",
+      "gist_answer": "Yes, processing continues."
+    }
+  },
+  "new_chunks": {
+    "af1": {
+      "d": 32,
+      "phrase": "... picks up...",
+      "meaning": "Someone or something collects an item or takes a task for processing.",
+      "when": "Describe collecting an item or receiving a task.",
+      "everyday": "She picks up the parcel.",
+      "tech": "The worker picks up each message.",
+      "pattern": "subject + pick(s) up + noun",
+      "ex": "The worker picks up each message.",
+      "trap": "With an object pronoun, say picks it up, not picks up it."
+    },
+    "af2": {
+      "d": 32,
+      "phrase": "One at a time",
+      "meaning": "Separately, rather than all together.",
+      "when": "Describe how tasks or items are handled in sequence.",
+      "everyday": "We carry the boxes one at a time.",
+      "tech": "We process messages one at a time.",
+      "pattern": "verb + object + one at a time",
+      "ex": "We process messages one at a time.",
+      "trap": "Keep the expression together."
+    },
+    "af3": {
+      "d": 32,
+      "phrase": "We send ... back to...",
+      "meaning": "We return something to a person or destination.",
+      "when": "Explain where a reply or item goes.",
+      "everyday": "We send the parcel back to the shop.",
+      "tech": "We send the result back to the client.",
+      "pattern": "send + object + back to + destination",
+      "ex": "We send the result back to the client.",
+      "trap": "Use to before the destination."
+    }
+  },
+  "foundation": {
+    "title": "Basic word order",
+    "rule": "A normal English statement usually puts the subject before the verb and the object after the verb: subject + verb + object (The worker reads messages). Not every verb needs an object: The worker waits. A linking verb takes a complement: The worker is ready. Place and time often follow the object: She reads books at home every evening. Time can also come first: Every evening, she reads books at home. Frequency adverbs usually precede a main verb (She often reads books) but follow be (She is often busy). Pronouns keep their roles: She helps him, not Her helps he. Present simple agreement: He reads / They read. Negative: He does not read messages. Question: Does he read messages? Does carries agreement, so use read. Past question: Did she read the book? With be, move be before the subject: Is she ready? Common errors: 'Reads she books' → 'She reads books'; 'She reads at home books' → 'She reads books at home'. Contrast: The client sends the worker a message / The client sends a message to the worker. Practical foundation: say 250 and 1,500 aloud.",
+    "qs": [
+      "Order: messages / receives / the worker",
+      "Order: at home / books / she / reads",
+      "Replace both nouns with pronouns: Maria helps Daniel.",
+      "Make negative: He checks the queue.",
+      "Make a question: She reads messages.",
+      "Correct: Does he checks the queue?",
+      "Order: ready / is / the worker",
+      "Make a past question: They stored the result.",
+      "Say 250 and 1,500 aloud."
+    ],
+    "ans": [
+      "The worker receives messages.",
+      "She reads books at home.",
+      "She helps him.",
+      "He does not check the queue.",
+      "Does she read messages?",
+      "Does he check the queue?",
+      "The worker is ready.",
+      "Did they store the result?",
+      "Two hundred and fifty; one thousand five hundred."
+    ]
+  },
+  "focus_drill": [
+    "The worker picks up a message in the morning.",
+    [
+      [
+        "a message",
+        "a task"
+      ],
+      [
+        "in the morning",
+        "after lunch"
+      ],
+      [
+        "The worker picks up",
+        "The workers pick up",
+        "Change subject and verb agreement together."
+      ],
+      [
+        "The workers pick up",
+        "The workers do not pick up",
+        "Use do not with a plural subject."
+      ],
+      [
+        "The workers do not pick up a task after lunch.",
+        "Do the workers pick up a task after lunch?"
+      ]
+    ]
+  ]
+}
