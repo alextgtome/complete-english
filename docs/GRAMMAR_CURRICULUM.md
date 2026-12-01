@@ -1,5 +1,8 @@
 # Progressive grammar curriculum — Days 29–150
 
+**Day 34 onward:** Follow [FLUENCY_CURRICULUM.md](FLUENCY_CURRICULUM.md) and course.config.json for the recurring 15-minute speaking cycle. Its timing supersedes older speaking instructions only; retain grammar, scenario rotation and all other requirements. Include the assigned technique and explicit timed AI/solo instructions in each new lesson and publication summary.
+
+
 The machine-readable authority is data/grammar-roadmap.json. Preserve Days 1–28. Correctness before complexity; independence before sophistication; communication before stylistic fluency. No assumed grammatical terminology or mastery.
 
 - Days 29–42: Fundamentals
