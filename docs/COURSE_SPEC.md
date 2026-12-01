@@ -1,5 +1,8 @@
 # Complete English — Course Specification (v2)
 
+**Day 34 onward:** Follow [FLUENCY_CURRICULUM.md](FLUENCY_CURRICULUM.md) and course.config.json for the recurring 15-minute speaking cycle. Its timing supersedes older speaking instructions only; retain grammar, scenario rotation and all other requirements. Include the assigned technique and explicit timed AI/solo instructions in each new lesson and publication summary.
+
+
 This is the canonical, versioned teaching specification. It replaces the accumulation of rules inside the daily ChatGPT automation. See DAILY_RUNBOOK.md, course.config.json and data/lessons.js.
 
 ## Current contract — Day 29 onward
