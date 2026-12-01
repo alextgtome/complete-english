@@ -1,0 +1,18 @@
+# Fluency and Automaticity Lab — v3 (Days 34–150)
+Keep the 150-day grammar roadmap, scenario rotation, six verified chunks and 90-minute schedule. Replace only the 15-minute speaking block from Day 34. Earlier lessons remain unchanged.
+## Seven-day cycle
+Use (day-34)%7, zero-based:
+0 Stop the Silence: natural thinking phrases, then answer; avoid mechanical filler repetition.
+1 Find Another Way: describe an unknown word by category, purpose, appearance or example; partner guesses.
+2 Think in English: narrate immediate activities using today's grammar, without a prepared translation.
+3 4-3-2: tell the same story for 4, 3 and 2 minutes (9 total); feedback 3, corrected production 3. Preserve meaning; no forced speed or penalty for pauses.
+4 Unprepared Speaking: unfamiliar topic, no script; recover using prior strategies.
+5 Real-Life Simulation: unpredictable follow-ups in the assigned scenario.
+6 Fluency Checkpoint: combine strategies with cumulative grammar review. Keep grammar roadmap checkpoints even if they fall on another day.
+Except 4-3-2, use 5 minutes warm-up, 8 minutes contextual practice, 2 minutes correction/retry. Both AI Voice and Solo Recorder: provide concrete prompts, one question at a time for AI, independent recording instructions for solo, actual feedback or self-review and retry. Do not invent pronunciation or scores. Preserve natural pauses and accuracy; no speed pressure. Gradually fade hints and increase unpredictability.
+## Survival toolkit
+Reuse as functional scaffolding, not additional NEW chunks: Let me think; That's a good question; It's a kind of...; It's something you use to...; Sorry, what I meant was...; Could you say that again?; What I mean is...; Where was I?; Let me give you an example; I'm not entirely sure, but...; To put it simply...; Another thing is...
+## Content integration
+Use existing lesson.small, scenario and soloQuestions fields to provide explicit timed instructions and prompts for the assigned technique; note the technique in lesson.note and include it in the daily summary. Preserve schema and hidden answers. If shared interface timing conflicts, explicit lesson instructions take precedence; do not claim a dedicated timer or new UI exists.
+## Evidence
+Optional self-review: long pauses, abandoned sentences, reliance on translation/scripts, correct independent sentences and successful recovery. Compare only actual observations or recordings, not invented metrics. No extra homework. Weekly fluency checkpoint is practice, not proof of mastery.
