@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 33,
+    "date": "2026-11-30",
+    "theme": "Nouns and adjectives — explain API compatibility and contract changes",
+    "micro": "grammar33",
+    "scenario_type": "workplace",
+    "small": "A colleague unexpectedly asks what makes a good pair of shoes. Give one truthful sentence and one detail; optionally ask back. Switch to a favorite fruit, a useful tool and a comfortable room.",
+    "scenario": "Fictional workplace role-play: a team proposes a new optional API response field. Describe the current contract and the proposed change using nouns and adjectives. Compare adding an optional field with renaming a required field. Ask about existing clients. After your first answer, a teammate reveals that an older client rejects unknown fields. Explain why compatibility must be tested and propose a safe next step. Ask one question at a time; correct actual errors and retry. Revisit literal and figurative meaning: a ripple effect is a chain of consequences, not necessarily movement in water.",
+    "writing": "Write two independent sentences describing a fictional API change with nouns and adjectives. Make one negative and turn the other into a question. Add a sentence explaining a possible consequence in plain English.",
+    "chunks": [
+      "ag1",
+      "ag2",
+      "ag3",
+      "af2",
+      "ad3",
+      "z3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals, level 1; chunk reviews from Days 32, 30 and 26; grammar reviews Days 32 and 30; metaphor reinforcement.",
+    "noticing": "The new client is compatible with the old API. The current API meets the requirements. The response format remains unchanged. We need to check older clients one at a time. Before we roll this out, we should test the optional field. A small change can have a ripple effect.",
+    "story": "Describe a familiar object and a fictional software component using two target chunks and clear adjectives. Explain what stays the same.",
+    "recovery": "If you forget an adjective, describe the property using a short sentence. If a metaphor is unfamiliar, infer the overall message and ask for clarification if the exact meaning matters.",
+    "soloQuestions": [
+      "What makes a good pair of shoes?",
+      "What is the proposed API change?",
+      "Which part remains unchanged?",
+      "What would you do if an older client rejects unknown fields?"
+    ],
+    "writingCheck": "The new field is optional. The old client is not compatible with the new response. Is the new field optional? A small change can affect several clients. These are examples, not required answers.",
+    "ambiguity": {
+      "sentence": "A small contract change can have a ripple effect across several client applications.",
+      "expression": "a ripple effect",
+      "gist_question": "Could one change affect several applications?",
+      "plain_english": "A chain of consequences that spreads from one change.",
+      "context_clue": "Across several client applications suggests spreading consequences; the exact failures are not specified. Literally, ripples are small waves in water.",
+      "gist_answer": "Yes, one change could affect several applications."
+    }
+  },
+  "new_chunks": {
+    "ag1": {
+      "d": 33,
+      "phrase": "... is compatible with...",
+      "meaning": "Can work correctly with something else.",
+      "when": "Describe whether two things work together.",
+      "everyday": "This charger is compatible with my phone.",
+      "tech": "The new client is compatible with the old API.",
+      "pattern": "subject + be + compatible with + noun",
+      "ex": "The new client is compatible with the old API.",
+      "trap": "Use with, not to."
+    },
+    "ag2": {
+      "d": 33,
+      "phrase": "... meets the requirements.",
+      "meaning": "Satisfies the stated needs or conditions.",
+      "when": "Explain whether an option satisfies agreed criteria.",
+      "everyday": "This apartment meets the requirements.",
+      "tech": "The current API meets the requirements.",
+      "pattern": "subject + meet(s) + the requirements",
+      "ex": "The current API meets the requirements.",
+      "trap": "Use meets with a singular subject."
+    },
+    "ag3": {
+      "d": 33,
+      "phrase": "... remains unchanged.",
+      "meaning": "Stays the same.",
+      "when": "Explain what does not change.",
+      "everyday": "The meeting time remains unchanged.",
+      "tech": "The response format remains unchanged.",
+      "pattern": "subject + remain(s) + unchanged",
+      "ex": "The response format remains unchanged.",
+      "trap": "Unchanged is an adjective here."
+    }
+  },
+  "foundation": {
+    "title": "Nouns and adjectives",
+    "rule": "A noun names a person, place, thing or idea: client, room, message, reliability. An adjective describes a noun: old, quiet, optional, reliable. Formula: adjective + noun (an optional field), or subject + linking verb + adjective (The field is optional). Adjectives normally do not change for plural nouns: a reliable client / reliable clients. A singular countable noun usually needs a determiner: a field, the field, this field. Contrast noun and adjective: reliability is important / the service is reliable. With be: I am ready, she is ready, they are ready. Negative: The field is not optional. Question: Is the field optional? With action verbs: The client accepts the optional field. The client does not accept the optional field. Does the client accept the optional field? Does carries agreement, so accept stays in its base form. Correct 'the field optional' to 'the optional field' when naming it, or 'the field is optional' when making a statement. Correct 'reliables clients' to 'reliable clients'. Review word order and objects versus complements: The client accepts the field (object); the field is optional (complement). Practical foundation: say 450 and 2,300 aloud.",
+    "qs": [
+      "Identify the noun and adjective: a quiet room.",
+      "Correct: two olds clients.",
+      "Complete: The field ___ optional.",
+      "Make negative: The field is optional.",
+      "Make a question: The clients are ready.",
+      "Correct: Does the client accepts the new field?",
+      "Identify the object: The client accepts the new field.",
+      "Choose the noun: reliable / reliability.",
+      "Say 450 and 2,300 aloud."
+    ],
+    "ans": [
+      "room; quiet",
+      "two old clients",
+      "is",
+      "The field is not optional.",
+      "Are the clients ready?",
+      "Does the client accept the new field?",
+      "the new field",
+      "reliability",
+      "Four hundred and fifty; two thousand three hundred."
+    ]
+  },
+  "focus_drill": [
+    "The new client is compatible with the old API.",
+    [
+      [
+        "new client",
+        "test client"
+      ],
+      [
+        "old API",
+        "current API"
+      ],
+      [
+        "The test client is",
+        "The test clients are",
+        "Change the noun number and verb agreement together."
+      ],
+      [
+        "are compatible",
+        "are not compatible"
+      ],
+      [
+        "The test clients are not compatible with the current API.",
+        "Are the test clients not compatible with the current API?"
+      ]
+    ]
+  ]
+}
