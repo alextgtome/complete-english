@@ -140,5 +140,20 @@
       30
     ],
     "historical_through_day": 28
+  },
+  "fluency_curriculum": {
+    "from_day": 34,
+    "spec": "docs/FLUENCY_CURRICULUM.md",
+    "minutes": 15,
+    "cycle": [
+      "gap_fillers",
+      "circumlocution",
+      "self_narration",
+      "4-3-2",
+      "unprepared_speaking",
+      "real_life_simulation",
+      "fluency_checkpoint"
+    ],
+    "cycle_anchor_day": 34
   }
 }
