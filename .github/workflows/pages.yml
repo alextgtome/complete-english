@@ -61,6 +61,27 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Version deployed assets by content hash
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib, re
+          root = pathlib.Path('.')
+          assets = ['data/lessons.js', 'assets/app.js', 'assets/site.css']
+          versions = {p: hashlib.sha256((root / p).read_bytes()).hexdigest()[:16] for p in assets}
+          for page in root.rglob('*.html'):
+              if '.git' in page.parts:
+                  continue
+              html = page.read_text(encoding='utf-8')
+              for asset, version in versions.items():
+                  pattern = r'((?:src|href)="(?:\.\./|\./)?' + re.escape(asset) + r')(?:\?[^"]*)?(")'
+                  html = re.sub(pattern, lambda m: m[1] + '?v=' + version + m[2], html)
+              page.write_text(html, encoding='utf-8')
+          import json
+          latest = json.loads((root / 'data/lesson-manifest.json').read_text())['latest_day']
+          for page in [root / 'index.html', root / f'lessons/day-{latest:03}.html']:
+              assert 'data/lessons.js?v=' + versions['data/lessons.js'] in page.read_text(), str(page)
+          print('Versioned lesson registry for day', latest, versions)
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages
