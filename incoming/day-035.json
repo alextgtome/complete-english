@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 35,
+    "date": "2026-12-02",
+    "theme": "Cumulative checkpoint — describe what you cannot name",
+    "micro": "grammar35",
+    "scenario_type": "everyday",
+    "small": "Find Another Way — AI Voice, 5 minutes: describe a kettle, umbrella or familiar object without naming it. Ask one question at a time; guess only after the description. Use category, purpose and appearance.",
+    "scenario": "AI Voice, 8 minutes: role-play asking a shop assistant for an item whose name you forgot. Describe its purpose, location and appearance. The assistant offers the wrong item; clarify with a complete sentence. Final 2 minutes: correct up to two actual errors and retry. Natural pauses are fine.",
+    "writing": "Without a model, write two original sentences describing an unnamed object and its purpose. Transform one into a question and one into a negative.",
+    "chunks": [
+      "ai1",
+      "ai2",
+      "ai3",
+      "ah3",
+      "af2",
+      "ab3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals level 1; cumulative checkpoint, reviews Days 34 and 32. Fluency Lab: Find Another Way, 5+8+2 minutes.",
+    "noticing": "I get there by bus. I'm looking for something that keeps food cold. It has a handle on the side. You use it to carry lunch. I managed to describe the items one at a time.",
+    "story": "Describe two familiar objects without naming them. Use a subject, verb, object and a place phrase.",
+    "recovery": "If a word is missing, describe its category, purpose or appearance instead of abandoning the sentence.",
+    "soloQuestions": [
+      "Minutes 0–5: record descriptions of three familiar objects without naming them.",
+      "Minutes 5–13: simulate asking a shop assistant for an unnamed item; imagine a wrong suggestion and clarify. Use today's grammar.",
+      "Minutes 13–15: listen to a short section and retry an actual unclear or incorrect sentence, if present."
+    ],
+    "writingCheck": "Example only: It has a lid. You use it to store food. Does it have a lid? You do not use it to heat food.",
+    "ambiguity": {
+      "sentence": "The shop assistant gave me a hand with my search.",
+      "expression": "gave me a hand",
+      "gist_question": "Did the assistant help?",
+      "plain_english": "Helped me.",
+      "context_clue": "With my search indicates assistance.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "ai1": {
+      "d": 35,
+      "phrase": "I'm looking for something that...",
+      "meaning": "Describe an unnamed item by its function.",
+      "when": "Ask for an item you cannot name.",
+      "everyday": "I'm looking for something that keeps food cold.",
+      "tech": "I'm looking for something that measures latency.",
+      "pattern": "I'm looking for something that + verb",
+      "ex": "I'm looking for something that measures latency.",
+      "trap": "Use third-person agreement after something that."
+    },
+    "ai2": {
+      "d": 35,
+      "phrase": "It has ... on the side.",
+      "meaning": "Describe a feature and its position.",
+      "when": "Explain appearance.",
+      "everyday": "It has a handle on the side.",
+      "tech": "It has a port on the side.",
+      "pattern": "It has + noun + on the side",
+      "ex": "It has a port on the side.",
+      "trap": "Use has with it."
+    },
+    "ai3": {
+      "d": 35,
+      "phrase": "You use it to...",
+      "meaning": "Explain the purpose of an object.",
+      "when": "Describe an unfamiliar word.",
+      "everyday": "You use it to carry lunch.",
+      "tech": "You use it to inspect logs.",
+      "pattern": "You use it to + base verb",
+      "ex": "You use it to inspect logs.",
+      "trap": "Use the base verb after to."
+    }
+  },
+  "foundation": {
+    "title": "Cumulative checkpoint: sentence fundamentals",
+    "rule": "A subject identifies who or what; a verb expresses action or state; an object receives an action; a complement describes the subject. Formula: subject + verb + object + place/time. She usually carries a small bag to work. She does not usually carry a small bag. Does she usually carry a small bag? Does carries agreement, so carry is base form. I carry; she carries; they carry. With be, invert directly: It is useful; it is not useful; is it useful? Adjectives describe nouns and do not take plural endings. Adverbs modify actions or descriptions. Use object pronouns after prepositions: with her. Practical review: say 12:30 and 45 euros aloud.",
+    "qs": [
+      "Identify subject and verb: She carries a bag.",
+      "Identify object: He opens the box.",
+      "Identify complement: The box is heavy.",
+      "Correct: Two smalls bags.",
+      "Correct: She usually carry it.",
+      "Make negative: He uses it.",
+      "Make question: She has a bag.",
+      "Choose: I travel with (she/her).",
+      "Say 12:30 and 45 euros aloud."
+    ],
+    "ans": [
+      "She; carries.",
+      "The box.",
+      "Heavy.",
+      "Two small bags.",
+      "She usually carries it.",
+      "He does not use it.",
+      "Does she have a bag?",
+      "Her.",
+      "Twelve thirty; forty-five euros."
+    ]
+  },
+  "focus_drill": [
+    "I usually carry a small bag to work.",
+    [
+      [
+        "a small bag",
+        "a large box"
+      ],
+      [
+        "to work",
+        "to the shop"
+      ],
+      [
+        "I usually carry",
+        "She usually carries",
+        "Change subject and agreement."
+      ],
+      [
+        "She usually carries",
+        "She does not usually carry",
+        "Use base verb after does."
+      ],
+      [
+        "She does not usually carry a large box to the shop.",
+        "Does she usually carry a large box to the shop?"
+      ]
+    ]
+  ]
+}
