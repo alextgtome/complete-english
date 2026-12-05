@@ -1,0 +1,126 @@
+{
+  "lesson": {
+    "day": 38,
+    "date": "2026-12-05",
+    "theme": "Regular and irregular verbs — tell an unexpected story",
+    "micro": "grammar38",
+    "scenario_type": "everyday",
+    "small": "Unprepared Speaking — AI Voice, minutes 0–5: ask one unexpected everyday question at a time about a recent meal, a lost object or a surprise invitation. Give a truthful short answer and one detail without a script.",
+    "scenario": "AI Voice, minutes 5–13: choose an unfamiliar fictional situation: a friend missed a train or found a lost bag. Ask the learner to explain what happened, what the person did and what has happened since. Introduce an unexpected change, such as the owner calling. Ask one question at a time. Use simple regular and irregular verbs; if a word is missing, describe it. Minutes 13–15: correct up to two actual errors and retry. No invented scores.",
+    "writing": "Write three independent sentences about a real or fictional unexpected event: one regular past verb, one irregular past verb and one have/has + past participle. Turn one past sentence into a question and another into a negative.",
+    "chunks": [
+      "al1",
+      "al2",
+      "al3",
+      "ak1",
+      "ai3",
+      "ae2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals, week 2, level 1; grammar reviews Days 37, 35 and 31. Fluency Lab: Unprepared Speaking, 5+8+2 minutes.",
+    "noticing": "I left my bag behind on the train. I asked for help and found out that someone had it. A friend said, I'll bring it back. We've completed the search. You use it to carry books. In the end, I got my bag back.",
+    "story": "Tell a short story about a misplaced item using two target chunks and both regular and irregular past verbs.",
+    "recovery": "If you forget a verb or noun, use a simpler expression or describe its meaning. Continue without restarting the entire story.",
+    "soloQuestions": [
+      "Minutes 0–5: record spontaneous answers about a recent meal, a lost object and a surprise invitation. Give one detail each.",
+      "Minutes 5–13: pick a fictional missed train or lost bag without preparing a script. Explain what happened and what the person did. Halfway through, imagine the owner calls; adapt your story.",
+      "Minutes 13–15: listen to a short section and retry up to two actual unclear sentences or verb-form errors."
+    ],
+    "writingCheck": "Example only: I called the station. I found my bag. I have brought it home. Did I call the station? I did not find my bag.",
+    "ambiguity": {
+      "sentence": "I was in a bind when I lost my ticket, but a friend helped me.",
+      "expression": "in a bind",
+      "gist_question": "Did the speaker have a difficult situation?",
+      "plain_english": "In a difficult situation.",
+      "context_clue": "Losing a ticket and needing help suggest a problem.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "al1": {
+      "d": 38,
+      "phrase": "I left ... behind.",
+      "meaning": "I forgot to take something with me.",
+      "when": "Explain an item accidentally left somewhere.",
+      "everyday": "I left my bag behind.",
+      "tech": "I left my laptop behind.",
+      "pattern": "subject + left + object + behind",
+      "ex": "I left my laptop behind.",
+      "trap": "Leave becomes left in the past."
+    },
+    "al2": {
+      "d": 38,
+      "phrase": "I found out that...",
+      "meaning": "I learned a piece of information.",
+      "when": "Report a discovery.",
+      "everyday": "I found out that the shop was closed.",
+      "tech": "I found out that the test had failed.",
+      "pattern": "subject + found out + that + clause",
+      "ex": "I found out that the test had failed.",
+      "trap": "Find becomes found, not finded."
+    },
+    "al3": {
+      "d": 38,
+      "phrase": "In the end,...",
+      "meaning": "Introduce the final result.",
+      "when": "Finish a story or explain an outcome.",
+      "everyday": "In the end, I got my bag back.",
+      "tech": "In the end, we fixed the issue.",
+      "pattern": "In the end + complete clause",
+      "ex": "In the end, we fixed the issue.",
+      "trap": "In the end means finally; at the end refers to a specific endpoint."
+    }
+  },
+  "foundation": {
+    "title": "Regular and irregular verbs",
+    "rule": "Regular verbs form the past and past participle with -ed or -d: call/called/called, ask/asked/asked, move/moved/moved. Irregular verbs do not follow one predictable pattern: find/found/found, leave/left/left, take/took/taken, bring/brought/brought, go/went/gone. Learn the three forms together. Simple past: subject + past form (I called; she found; they found). Negative: subject + did not + base form (She did not find it). Question: Did + subject + base form? (Did she find it?). Did carries past time, so use find, not found. With have/has, use the participle: She has taken the bag; she has not taken it; has she taken it? Contrast She took it yesterday with She has taken it. Correct 'finded' to 'found', 'did not left' to 'did not leave' and 'has took' to 'has taken'. Review pronouns and adjectives: a small bag belongs to her. Everyday: I brought lunch. Work: We fixed a warning. Say 15:45 and 32 euros aloud.",
+    "qs": [
+      "Give the past and participle of call.",
+      "Give the past and participle of find.",
+      "Give the past and participle of take.",
+      "Correct: I finded my keys.",
+      "Make negative: She left her bag.",
+      "Make question: They brought lunch.",
+      "Correct: He has took the train.",
+      "Choose: The small bag belongs to (she/her).",
+      "Say 15:45 and 32 euros aloud."
+    ],
+    "ans": [
+      "Called, called.",
+      "Found, found.",
+      "Took, taken.",
+      "I found my keys.",
+      "She did not leave her bag.",
+      "Did they bring lunch?",
+      "He has taken the train.",
+      "Her.",
+      "Three forty-five p.m.; thirty-two euros."
+    ]
+  },
+  "focus_drill": [
+    "I found my small bag at the station.",
+    [
+      [
+        "my small bag",
+        "my blue umbrella"
+      ],
+      [
+        "at the station",
+        "at the cafe"
+      ],
+      [
+        "I found",
+        "She found"
+      ],
+      [
+        "She found",
+        "She did not find",
+        "Did carries past time; use the base form."
+      ],
+      [
+        "She did not find my blue umbrella at the cafe.",
+        "Did she find my blue umbrella at the cafe?"
+      ]
+    ]
+  ]
+}
