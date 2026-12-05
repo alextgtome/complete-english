@@ -59,3 +59,6 @@ main{max-width:1150px;margin:auto;padding:38px 22px 80px}.eyebrow{font-size:11px
 .ambiguity-inline h4 small{display:block;font-weight:400;color:var(--muted)}
 .ambiguity-inline .detail{background:var(--panel)}
 @media(max-width:760px){.chunk-roadmap{grid-template-columns:repeat(2,minmax(0,1fr))}.chunk-roadmap li:last-child{grid-column:span 2}.chunk-practice-step h3{font-size:17px}}
+
+/* Readable grammar explanations */
+.foundation-guide{display:grid;gap:9px;margin:12px 0 22px;max-width:900px}.foundation-rule{padding:10px 14px;border-left:3px solid var(--line);background:var(--soft);border-radius:0 8px 8px 0}.foundation-rule p{margin:0!important;line-height:1.65;overflow-wrap:anywhere}.foundation-rule strong{display:block;color:var(--teal);font-size:12px;margin-bottom:4px}.foundation-rule:has(strong){border-left-color:var(--teal)}
