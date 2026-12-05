@@ -9,3 +9,6 @@
 4. Create only incoming/day-NNN.json on develop. GitHub Actions ingests, generates HTML and both indexes and individual record, validates all existing gates, commits atomically and deploys. Never hand-edit derived files during daily publication.
 5. Do not stop after recovering one day. Recheck the manifest and pending queue until every day through today's target is either ingested or submitted, or an exact blocker prevents further progress. Confirm canonical manifest and public URL separately. Report queued versus published accurately; if blocked, give exact stage/error and do not claim success. Deliver English summary with six chunks, grammar focus, difficulty and link.
 6. Preserve existing lessons and 90 minutes (20 foundations, 15 chunks, 30 substitutions, 15 speaking, 10 writing). No new automation, no extra homework, no invented mastery. Correct source errors without disabling validators.
+
+## Foundation presentation
+For future lessons, write foundation.rule as newline-separated short teaching units, using labels such as Definition:, Formula:, Affirmative:, Negative:, Question:, Contrast:, Common errors:, Everyday:, Work:, and Practical review:. Keep examples next to their rules; do not compress the explanation into a single paragraph. Preserve the existing string schema and hidden answer key.
