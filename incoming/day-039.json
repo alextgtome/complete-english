@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 39,
+    "date": "2026-12-06",
+    "theme": "Subject-verb agreement — clarify responsibilities in an interview",
+    "micro": "grammar39",
+    "scenario_type": "interview",
+    "small": "Real-Life Simulation — AI Voice, minutes 0–5: a recruiter asks unexpected questions about your usual breakfast, a friend's hobby and your weekend routine. Ask one question at a time; give a truthful short answer and one detail.",
+    "scenario": "AI Voice, minutes 5–13: simulate a technical interview about a fictional order-processing service. Explain what the API does, what the workers do and who handles failures. Ask one question at a time. Unexpected follow-up: the interviewer says there are now two workers instead of one. Adapt the explanation and clarify who checks the results. Minutes 13–15: correct up to two actual agreement errors and retry. No invented scores.",
+    "writing": "Write three original sentences about a fictional service, using I, it and they. Change the it sentence into a negative and a question. Explain one responsibility without a model.",
+    "chunks": [
+      "am1",
+      "am2",
+      "am3",
+      "al2",
+      "aj3",
+      "af2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals level 1, week 2; review Days 38, 36 and 32. Real-Life Simulation: 5+8+2 minutes.",
+    "noticing": "The API passes each request on to a worker. Each worker keeps track of its tasks. The supervisor checks whether the results are correct. Yesterday I went through the logs and found out that two workers processed requests one at a time.",
+    "story": "Describe how a fictional team shares responsibilities. Use one singular and one plural subject.",
+    "recovery": "If you forget a technical word, describe its purpose, then continue your sentence.",
+    "soloQuestions": [
+      "Minutes 0–5: record spontaneous answers about breakfast, a friend's hobby and your weekend routine.",
+      "Minutes 5–13: record a mock interview explaining an order-processing API and one worker. Halfway through, imagine a second worker joins; explain what changes and who checks results.",
+      "Minutes 13–15: listen to a short section, identify up to two actual errors or unclear sentences and retry."
+    ],
+    "writingCheck": "I check the logs. It sends requests. They process orders. It does not send requests. Does it send requests?",
+    "ambiguity": {
+      "sentence": "The new worker takes some pressure off the API by processing tasks separately.",
+      "expression": "takes some pressure off",
+      "gist_question": "Does the worker reduce the API's workload?",
+      "plain_english": "Reduces the burden on something.",
+      "context_clue": "Processing tasks separately suggests the API has less work to do.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "am1": {
+      "d": 39,
+      "phrase": "... passes ... on to...",
+      "meaning": "Transfers something to another person or system.",
+      "when": "Explain how information or work moves between people or services.",
+      "everyday": "She passes the message on to her brother.",
+      "tech": "The API passes each request on to a worker.",
+      "pattern": "Subject + pass/passes + object + on to + recipient",
+      "ex": "The API passes each request on to a worker.",
+      "trap": "Use passes with a singular third-person subject."
+    },
+    "am2": {
+      "d": 39,
+      "phrase": "... keeps track of...",
+      "meaning": "Monitors or remembers information over time.",
+      "when": "Explain how someone or something monitors progress.",
+      "everyday": "He keeps track of his expenses.",
+      "tech": "Each worker keeps track of its tasks.",
+      "pattern": "Subject + keep/keeps track of + noun",
+      "ex": "Each worker keeps track of its tasks.",
+      "trap": "Use keep with plural subjects and keeps with singular third-person subjects."
+    },
+    "am3": {
+      "d": 39,
+      "phrase": "... checks whether...",
+      "meaning": "Verifies if something is true.",
+      "when": "Describe a check with two possible outcomes.",
+      "everyday": "She checks whether the door is locked.",
+      "tech": "The supervisor checks whether the results are correct.",
+      "pattern": "Subject + check/checks whether + subject + verb",
+      "ex": "The supervisor checks whether the results are correct.",
+      "trap": "Use statement word order after whether."
+    }
+  },
+  "foundation": {
+    "title": "Subject-verb agreement",
+    "rule": "Definition: The subject determines the form of the verb in the present simple. Use this tense for routines and general facts.\nFormula: I/you/we/they + base verb; he/she/it + verb with -s or -es. I work; she works; they work.\nAffirmative: The worker processes orders. Two workers process orders. Go becomes goes; study becomes studies; have becomes has.\nNegative: I do not work. She does not work. Does carries the agreement, so the main verb returns to its base form.\nQuestion: Do they work? Does she work? With be, use inversion: Is she ready? Are they ready?\nContrast: She checks the logs every day. She checked the logs yesterday. Past simple regular and irregular verbs normally do not change with the subject; be is an exception (was/were).\nCommon errors: She work → She works. Does she works? → Does she work? The workers is ready → The workers are ready.\nReview: The API sends a message to a worker (subject + verb + object + destination). Yesterday it sent a message; it did not send two.\nEveryday: My brother cooks dinner. My friends cook dinner.\nWork: Each worker processes a task. The workers process tasks.\nPractical review: Say 08:45 and 125 euros aloud.",
+    "qs": [
+      "Choose: She (work/works) here.",
+      "Choose: Two workers (process/processes) orders.",
+      "Correct: He go to work.",
+      "Make negative: She checks the logs.",
+      "Make a question: The API sends messages.",
+      "Choose: They (is/are) ready.",
+      "Correct: Did she sent it?",
+      "Identify subject and object: The worker reads a message.",
+      "Say 08:45 and 125 euros aloud."
+    ],
+    "ans": [
+      "Works.",
+      "Process.",
+      "He goes to work.",
+      "She does not check the logs.",
+      "Does the API send messages?",
+      "Are.",
+      "Did she send it?",
+      "Subject: the worker; object: a message.",
+      "Eight forty-five; one hundred and twenty-five euros."
+    ]
+  },
+  "focus_drill": [
+    "The worker checks the order every morning.",
+    [
+      [
+        "the order",
+        "the result"
+      ],
+      [
+        "every morning",
+        "every afternoon"
+      ],
+      [
+        "The worker checks",
+        "The workers check",
+        "Change subject and agreement together."
+      ],
+      [
+        "The workers check",
+        "The workers do not check",
+        "Use do not with a plural subject."
+      ],
+      [
+        "The workers do not check the result every afternoon.",
+        "Do the workers check the result every afternoon?"
+      ]
+    ]
+  ]
+}
