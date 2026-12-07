@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 40,
+    "date": "2026-12-07",
+    "theme": "Main and auxiliary verbs — explain a release decision",
+    "micro": "grammar40",
+    "scenario_type": "workplace",
+    "small": "Fluency Checkpoint — AI Voice, minutes 0–5: ask one unexpected question at a time about cooking, travel or a recent errand. Give a truthful answer and one detail. Use a natural thinking phrase or describe an unknown word if needed.",
+    "scenario": "AI Voice, minutes 5–13: simulate a release readiness meeting. Explain what the team does, what it is testing and what it has finished. Ask one question at a time; unexpectedly introduce a failed check and ask whether the team can proceed. Use paraphrasing, self-narration and natural pauses. Minutes 13–15: identify up to two actual errors or abandoned ideas, then retry. Note only observed independent sentences and successful recovery; no invented scores.",
+    "writing": "Write three original sentences about a fictional release: a routine, an ongoing action and a completed check. Change one into a negative and another into a question. Explain whether the team can proceed.",
+    "chunks": [
+      "an1",
+      "an2",
+      "an3",
+      "am2",
+      "ak2",
+      "ag2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals, week 2, level 1; grammar reviews Days 39, 37 and 33; chunk reviews Days 39, 37 and 33. Fluency Checkpoint, 5+8+2 minutes, AI or solo.",
+    "noticing": "The team keeps track of each test. We are still looking into a warning. Have we ruled anything out? We can proceed with the release only if it meets the requirements. We have yet to check the backup. Does the team have access to the logs?",
+    "story": "Explain a fictional release decision using two target chunks and three original sentences with different auxiliaries.",
+    "recovery": "If a word disappears, describe its function or give an example. Use a natural thinking phrase if needed, then finish the sentence.",
+    "soloQuestions": [
+      "Solo Recorder, minutes 0–5: answer unexpected questions about a meal, a journey and a recent errand without a script.",
+      "Minutes 5–13: record a release readiness update. Explain routine checks, ongoing work and completed checks. Halfway through, imagine a failed check; adapt your decision and ask and answer a question aloud.",
+      "Minutes 13–15: listen to a short section, note actual independent sentences, recovery or errors if present, and retry up to two unclear sentences. Do not invent scores."
+    ],
+    "writingCheck": "Examples only: The team checks the logs. The team is testing the service. The team has finished the backup check. The team does not check the logs. Is the team testing the service?",
+    "ambiguity": {
+      "sentence": "The failed check is a red flag, so the team will investigate before releasing.",
+      "expression": "a red flag",
+      "gist_question": "Will the team investigate before releasing?",
+      "plain_english": "A warning sign.",
+      "context_clue": "The failed check and planned investigation suggest a warning rather than a literal flag.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "an1": {
+      "d": 40,
+      "phrase": "We can proceed with...",
+      "meaning": "We are able or permitted to continue with a planned action.",
+      "when": "Discuss whether a plan can move forward.",
+      "everyday": "We can proceed with the booking.",
+      "tech": "We can proceed with the release.",
+      "pattern": "can + proceed with + noun",
+      "ex": "We can proceed with the release.",
+      "trap": "Use proceed, not proceeds, after can."
+    },
+    "an2": {
+      "d": 40,
+      "phrase": "We have yet to...",
+      "meaning": "We have not done something that is still expected.",
+      "when": "Identify unfinished work.",
+      "everyday": "We have yet to book a hotel.",
+      "tech": "We have yet to check the backup.",
+      "pattern": "have yet to + base verb",
+      "ex": "We have yet to check the backup.",
+      "trap": "Use the base verb after to."
+    },
+    "an3": {
+      "d": 40,
+      "phrase": "Does ... have access to...?",
+      "meaning": "Ask whether someone can use or reach something.",
+      "when": "Check availability or permission.",
+      "everyday": "Does she have access to the garage?",
+      "tech": "Does the team have access to the logs?",
+      "pattern": "Does + singular subject + have access to + noun?",
+      "ex": "Does the team have access to the logs?",
+      "trap": "Use have, not has, after does."
+    }
+  },
+  "foundation": {
+    "title": "Main and auxiliary verbs",
+    "rule": "Definition: A main verb expresses an action or state. An auxiliary (helping verb) helps form questions, negatives, tense or modality.\nFormula: Subject + auxiliary + main verb. She is checking the logs. Is is the auxiliary; checking is the main verb.\nAffirmative: She checks the logs. They check the logs. In the present simple, an affirmative action sentence often needs no auxiliary.\nNegative: She does not check the logs. They do not check the logs. Does carries agreement; check stays in the base form.\nQuestion: Does she check the logs? Do they check the logs? Did she check yesterday? Use the base form after do, does or did.\nContrast: She is checking (be + -ing); she has checked (have + past participle); she can check (modal + base form). Is she checking? Has she checked? Can she check?\nExamples: She is ready. She has a key. Here is and has are main verbs. Is she ready? Does she have a key?\nCommon errors: Correct 'Does she checks?' to 'Does she check?' and 'She has went' to 'She has gone'. Do not add do to questions with an existing auxiliary: 'Can she check?' not 'Does she can check?'\nEveryday: I have packed my bag. I am waiting for the bus.\nWork: The service meets the requirements. The team has checked the logs.\nPractical review: Say 09:20 and 240 euros aloud.",
+    "qs": [
+      "Identify the auxiliary and main verb: She is checking the logs.",
+      "Identify the main verb: She has a key.",
+      "Correct: Does she checks the logs?",
+      "Make negative: They check the logs.",
+      "Make a question: She has checked the logs.",
+      "Correct: He has went home.",
+      "Make a question: The team can proceed.",
+      "Choose: The service (meet/meets) the requirements.",
+      "Say 09:20 and 240 euros aloud."
+    ],
+    "ans": [
+      "is; checking.",
+      "has.",
+      "Does she check the logs?",
+      "They do not check the logs.",
+      "Has she checked the logs?",
+      "He has gone home.",
+      "Can the team proceed?",
+      "meets.",
+      "Nine twenty; two hundred and forty euros."
+    ]
+  },
+  "focus_drill": [
+    "The team checks the logs every morning.",
+    [
+      [
+        "the logs",
+        "the backup"
+      ],
+      [
+        "every morning",
+        "every afternoon"
+      ],
+      [
+        "The team checks",
+        "The engineers check",
+        "Change subject and agreement together."
+      ],
+      [
+        "The engineers check",
+        "The engineers do not check",
+        "Use do with a plural subject."
+      ],
+      [
+        "The engineers do not check the backup every afternoon.",
+        "Do the engineers check the backup every afternoon?"
+      ]
+    ]
+  ]
+}
