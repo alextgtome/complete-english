@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 41,
+    "date": "2026-12-08",
+    "theme": "Be: am/is/are/was/were — describe states and places",
+    "micro": "grammar41",
+    "scenario_type": "everyday",
+    "small": "Stop the Silence — AI Voice, 5 minutes: ask unexpected questions about the weather, a favorite room and yesterday's journey, one at a time. Give a truthful answer and one detail. Use Let me think when useful; natural pauses are fine.",
+    "scenario": "AI Voice, 8 minutes: simulate checking into a hotel. Ask about the room, breakfast and facilities. Halfway through, reveal that the assigned room is unavailable; ask the learner to describe the problem and ask about another room. Final 2 minutes: correct up to two observed errors and retry. Do not invent scores.",
+    "writing": "Write three independent sentences about a fictional hotel: a present state, a past state and a question. Turn the present statement into a negative and use one target chunk.",
+    "chunks": [
+      "ao1",
+      "ao2",
+      "ao3",
+      "an1",
+      "al2",
+      "ah2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals week 2, level 1; grammar reviews Days 40, 38 and 34; chunk reviews Days 40, 38 and 34. Fluency Lab cycle 2: Stop the Silence, 5+8+2 minutes.",
+    "noticing": "The hotel is within walking distance of the station. I found out that breakfast is included. The room is available from two. We are all set for the trip, but the lift is out of order. We can proceed with the booking.",
+    "story": "Describe a fictional hotel now and yesterday using two target chunks and three independent sentences.",
+    "recovery": "Use Let me think if you need time, then finish a simple sentence with be. A silent pause is also fine.",
+    "soloQuestions": [
+      "Minutes 0–5: record answers about today's weather, your favorite room and yesterday's journey. Use a thinking phrase only when helpful.",
+      "Minutes 5–13: simulate checking into a hotel. Ask and answer questions about the room, breakfast and facilities. Halfway through, imagine the assigned room is unavailable and ask about an alternative.",
+      "Minutes 13–15: listen to part of the recording, identify up to two actual errors or unclear sentences, and retry."
+    ],
+    "writingCheck": "Example only: Breakfast is included. The lift was out of order yesterday. Is the room available? Breakfast is not included.",
+    "ambiguity": {
+      "sentence": "The receptionist said the room was ready, so we were good to go.",
+      "expression": "good to go",
+      "gist_question": "Could we proceed with check-in?",
+      "plain_english": "Ready to proceed.",
+      "context_clue": "The room was ready, suggesting there was no remaining obstacle.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "ao1": {
+      "d": 41,
+      "phrase": "... is available from...",
+      "meaning": "Can be used starting at a stated time.",
+      "when": "Ask or explain when something becomes available.",
+      "everyday": "The room is available from two.",
+      "tech": "The service is available from Monday.",
+      "pattern": "subject + be + available from + time",
+      "ex": "The service is available from Monday.",
+      "trap": "Use from for a starting point."
+    },
+    "ao2": {
+      "d": 41,
+      "phrase": "... is out of order.",
+      "meaning": "A machine or facility is not working.",
+      "when": "Report a broken facility.",
+      "everyday": "The lift is out of order.",
+      "tech": "The office printer is out of order.",
+      "pattern": "subject + be + out of order",
+      "ex": "The office printer is out of order.",
+      "trap": "Use out of order for equipment, not a person."
+    },
+    "ao3": {
+      "d": 41,
+      "phrase": "We're all set for...",
+      "meaning": "We are ready for something.",
+      "when": "Confirm preparations are complete.",
+      "everyday": "We're all set for the trip.",
+      "tech": "We're all set for the demo.",
+      "pattern": "subject + be + all set for + noun",
+      "ex": "We're all set for the demo.",
+      "trap": "Use for before a noun; use to before a verb."
+    }
+  },
+  "foundation": {
+    "title": "Be: am/is/are/was/were",
+    "rule": "Definition: Be describes identity, state, location or condition. It can also help form continuous verbs.\nFormula: Subject + be + complement or place. I am ready; he/she/it is ready; you/we/they are ready.\nRule: In the past, use was with I/he/she/it and were with you/we/they. I was tired; they were tired.\nAffirmative: The room is available. The rooms are available.\nNegative: The room is not available. The rooms were not available.\nQuestion: Is the room available? Were the rooms available? Move be before the subject; do not add do or did.\nContrast: She is ready (main verb be). She is checking the room (auxiliary be + -ing). She checked the room yesterday (past action).\nCommon errors: 'I is ready' becomes 'I am ready'; 'Did you were there?' becomes 'Were you there?'; 'They was late' becomes 'They were late'.\nEveryday: The lift was out of order yesterday.\nWork: The servers are ready now.\nPractical review: Say 14:30 and 85 euros aloud. Use at for a clock time.",
+    "qs": [
+      "Choose: I (am/is) ready.",
+      "Choose: The rooms (is/are) available.",
+      "Choose: They (was/were) tired yesterday.",
+      "Make negative: The lift is working.",
+      "Make a question: She was at the hotel.",
+      "Correct: Did you were there?",
+      "Identify the auxiliary: She is checking the room.",
+      "Give the past form of bring.",
+      "Say 14:30 and 85 euros aloud."
+    ],
+    "ans": [
+      "am",
+      "are",
+      "were",
+      "The lift is not working.",
+      "Was she at the hotel?",
+      "Were you there?",
+      "is",
+      "brought",
+      "Two thirty p.m. or fourteen thirty; eighty-five euros."
+    ]
+  },
+  "focus_drill": [
+    "The room is available from two.",
+    [
+      [
+        "from two",
+        "from three"
+      ],
+      [
+        "The room is",
+        "The rooms are",
+        "Change subject and agreement together."
+      ],
+      [
+        "are available",
+        "were available",
+        "Change to past time."
+      ],
+      [
+        "were available",
+        "were not available"
+      ],
+      [
+        "The rooms were not available from three.",
+        "Were the rooms available from three?"
+      ]
+    ]
+  ]
+}
