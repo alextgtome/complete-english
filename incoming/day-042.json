@@ -1,0 +1,126 @@
+{
+  "lesson": {
+    "day": 42,
+    "date": "2026-12-09",
+    "theme": "Cumulative checkpoint — explain unfamiliar objects and solve everyday problems",
+    "micro": "grammar42",
+    "scenario_type": "everyday",
+    "small": "Find Another Way — AI Voice, 5 minutes: ask unexpected questions about a kitchen tool, a hobby and a recent errand. Give a truthful answer and one detail. Describe an unknown word by category, purpose or appearance; let the partner guess.",
+    "scenario": "AI Voice, 8 minutes: role-play borrowing a tool from a neighbor. Describe an unnamed object, explain what happened yesterday and ask whether the tool is available. Halfway through, the neighbor offers the wrong tool; clarify without naming it. Ask one question at a time and wait for answers. Final 2 minutes: correct up to two observed errors and retry; no invented scores.",
+    "writing": "Write three independent sentences without a model: describe a tool, explain a past action and ask about availability. Transform the first into a negative and the second into a question. Use one target chunk.",
+    "chunks": [
+      "ap1",
+      "ap2",
+      "ap3",
+      "ao2",
+      "am2",
+      "ai3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fundamentals week 2, level 1; cumulative grammar checkpoint, reviews Days 41, 39 and 35; chunk reviews Days 41, 39 and 35. Fluency Lab cycle 2: Find Another Way, 5+8+2 minutes.",
+    "noticing": "My drill is out of order. You use it to make holes. It looks like a small gun, but it is a tool. My neighbor keeps track of his tools. He lent me one yesterday. I couldn't get it to work. Is there another one I can borrow?",
+    "story": "Describe a familiar tool without naming it, explain a problem you had yesterday and ask for help. Produce three independent sentences using two target chunks.",
+    "recovery": "Describe category, appearance or purpose when a word is missing. Let the listener guess, then clarify if needed.",
+    "soloQuestions": [
+      "Minutes 0–5: record answers about a kitchen tool, a hobby and a recent errand. Describe one object without naming it.",
+      "Minutes 5–13: simulate borrowing a tool from a neighbor. Describe it, explain yesterday's problem and ask whether it is available. Halfway through, imagine the neighbor offers the wrong tool; clarify its purpose or appearance.",
+      "Minutes 13–15: listen to a short recording segment, identify up to two actual errors or unclear sentences and retry."
+    ],
+    "writingCheck": "Example only: It looks like a small box. I couldn't get it to work yesterday. Is there another one I can borrow? It does not look like a small box. Could I get it to work yesterday?",
+    "ambiguity": {
+      "sentence": "My neighbor came to the rescue when my drill stopped working.",
+      "expression": "came to the rescue",
+      "gist_question": "Did the neighbor help with the problem?",
+      "plain_english": "Helped someone in a difficult situation.",
+      "context_clue": "The drill stopped working, so the neighbor's action suggests help rather than a literal emergency.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "ap1": {
+      "d": 42,
+      "phrase": "It looks like...",
+      "meaning": "Describe what something resembles.",
+      "when": "Explain appearance when you cannot name an object.",
+      "everyday": "It looks like a small box.",
+      "tech": "It looks like a network adapter.",
+      "pattern": "subject + look(s) like + noun phrase",
+      "ex": "It looks like a network adapter.",
+      "trap": "Use looks with it; use look with they."
+    },
+    "ap2": {
+      "d": 42,
+      "phrase": "I couldn't get ... to work.",
+      "meaning": "I tried to make something function but failed.",
+      "when": "Explain an unsuccessful attempt.",
+      "everyday": "I couldn't get the drill to work.",
+      "tech": "I couldn't get the script to work.",
+      "pattern": "subject + could not + get + object + to + base verb",
+      "ex": "I couldn't get the script to work.",
+      "trap": "Use get, not got, after could not."
+    },
+    "ap3": {
+      "d": 42,
+      "phrase": "Is there another ... I can ...?",
+      "meaning": "Ask whether an alternative is available.",
+      "when": "Request a replacement or alternative.",
+      "everyday": "Is there another one I can borrow?",
+      "tech": "Is there another environment I can use?",
+      "pattern": "Is there another + singular noun + I can + base verb?",
+      "ex": "Is there another environment I can use?",
+      "trap": "Use a singular countable noun after another."
+    }
+  },
+  "foundation": {
+    "title": "Cumulative checkpoint: verbs and sentence construction",
+    "rule": "Definition: A main verb expresses an action or state. An auxiliary helps form questions, negatives or verb structures.\nFormula: Subject + verb + object or complement. I use a drill. She uses a drill. They use a drill.\nAffirmative: She found the tool yesterday. The tool was broken. They are ready now.\nNegative: She did not find the tool. The tool was not broken. They are not ready.\nQuestion: Did she find the tool? Was the tool broken? Are they ready?\nRule: Use the base verb after do, does, did and modal verbs. With be as the main verb, move be before the subject to ask a question.\nContrast: She checks the tool (routine). She is checking the tool (ongoing action). She has checked the tool (completed action relevant now).\nCommon errors: 'Does it works?' becomes 'Does it work?'; 'Did she found it?' becomes 'Did she find it?'; 'They was ready' becomes 'They were ready'.\nEveryday: I couldn't get the drill to work.\nWork: The script looks like a useful tool, but it is not working.\nPractical review: Say 16:45 and 135 euros aloud. Use at before a clock time.",
+    "qs": [
+      "Choose: It (look/looks) like a box.",
+      "Correct: Does it works?",
+      "Make negative: She found the tool.",
+      "Make a question: They were ready.",
+      "Give the past participle of take.",
+      "Choose: She has (check/checked) the tool.",
+      "Identify the auxiliary: He is fixing the drill.",
+      "Correct: I couldn't got it to work.",
+      "Say 16:45 and 135 euros aloud."
+    ],
+    "ans": [
+      "looks",
+      "Does it work?",
+      "She did not find the tool.",
+      "Were they ready?",
+      "taken",
+      "checked",
+      "is",
+      "I couldn't get it to work.",
+      "Four forty-five p.m. or sixteen forty-five; one hundred and thirty-five euros."
+    ]
+  },
+  "focus_drill": [
+    "I couldn't get the drill to work yesterday.",
+    [
+      [
+        "the drill",
+        "the printer"
+      ],
+      [
+        "I couldn't",
+        "She couldn't"
+      ],
+      [
+        "She couldn't get",
+        "She managed to get",
+        "Change the meaning from unsuccessful to successful."
+      ],
+      [
+        "She managed to get",
+        "They managed to get"
+      ],
+      [
+        "They managed to get the printer to work yesterday.",
+        "Did they manage to get the printer to work yesterday?"
+      ]
+    ]
+  ]
+}
