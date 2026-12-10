@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 43,
+    "date": "2026-12-10",
+    "theme": "Simple present — explain team routines in a behavioral interview",
+    "micro": "grammar43",
+    "scenario_type": "interview",
+    "small": "Think in English — AI Voice, minutes 0–5: ask one unexpected everyday question at a time about what the learner normally does before breakfast, how they share chores and what they can see nearby. Narrate immediate actions in simple English, then contrast them with usual habits. Accept a truthful short answer and one detail.",
+    "scenario": "AI Voice, minutes 5–13: conduct a behavioral interview about teamwork and routine responsibilities. Ask one question at a time: who handles daily tasks, how do people share duties, what does the manager do, and what happened on one unusual day? Use a real or explicitly hypothetical example. Unexpected follow-up: one teammate is absent; explain how the routine changes. Narrate your current thinking in English if needed. Minutes 13–15: correct up to two actual errors and retry. No invented achievements or scores.",
+    "writing": "Write four independent sentences about a real or fictional team's routine: two affirmative statements with different subjects, one negative and one question. Then describe one completed past action and turn one affirmative statement into a question. Use at least one target chunk.",
+    "chunks": [
+      "aq1",
+      "aq2",
+      "aq3",
+      "ap1",
+      "an1",
+      "aj3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction week 3, level 1; grammar reviews Days 42, 40, 36 and 29; chunk reviews Days 42, 40 and 36. Fluency Lab cycle 2: Think in English, 5+8+2 minutes.",
+    "noticing": "The analyst reports directly to the team lead. We take turns reviewing alerts. A checklist comes in handy when we review a release. It looks like a simple list. Yesterday I went through the checklist. We can proceed with the review. Notice the present routine versus the completed past action.",
+    "story": "Explain a real or fictional team's routine in four independent sentences. Describe who does what, how duties are shared and one unusual event yesterday. Use two target chunks.",
+    "recovery": "Narrate what you are thinking in simple English. If a word is missing, describe it and finish the idea without preparing a translation.",
+    "soloQuestions": [
+      "Minutes 0–5: record immediate self-narration and answers about breakfast routines, shared chores and nearby objects. Contrast what you are doing now with what you usually do.",
+      "Minutes 5–13: record a mock behavioral interview about a real or fictional team's routine. Explain who handles tasks and how duties are shared. Halfway through, imagine a teammate is absent and adapt the routine. Include one completed past action.",
+      "Minutes 13–15: listen to a short segment, identify up to two actual errors or unclear sentences and retry."
+    ],
+    "writingCheck": "Example only: We take turns reviewing alerts. The analyst reports directly to the team lead. She does not work on Sundays. Does the manager review alerts? Yesterday I checked the report. Do we take turns reviewing alerts?",
+    "ambiguity": {
+      "sentence": "We share the load by taking turns reviewing alerts.",
+      "expression": "share the load",
+      "gist_question": "Does one person do all the work?",
+      "plain_english": "Divide the work among people.",
+      "context_clue": "Taking turns suggests that people alternate tasks rather than carrying a physical object.",
+      "gist_answer": "No, the work is shared."
+    }
+  },
+  "new_chunks": {
+    "aq1": {
+      "d": 43,
+      "phrase": "... reports directly to...",
+      "meaning": "Has a particular person as their direct manager.",
+      "when": "Describe reporting relationships.",
+      "everyday": "My sister reports directly to the store manager.",
+      "tech": "The analyst reports directly to the team lead.",
+      "pattern": "subject + report(s) directly to + person",
+      "ex": "The analyst reports directly to the team lead.",
+      "trap": "Use reports with a singular third-person subject."
+    },
+    "aq2": {
+      "d": 43,
+      "phrase": "We take turns + -ing",
+      "meaning": "People alternate doing an activity.",
+      "when": "Explain how people share a task.",
+      "everyday": "We take turns cooking dinner.",
+      "tech": "The engineers take turns reviewing alerts.",
+      "pattern": "plural subject + take turns + verb-ing",
+      "ex": "The engineers take turns reviewing alerts.",
+      "trap": "Use take with we or they; use takes with a singular group subject."
+    },
+    "aq3": {
+      "d": 43,
+      "phrase": "... comes in handy when...",
+      "meaning": "Is useful in a particular situation.",
+      "when": "Explain when a tool or skill helps.",
+      "everyday": "A spare key comes in handy when I lose mine.",
+      "tech": "A checklist comes in handy when we review a release.",
+      "pattern": "subject + come(s) in handy when + clause",
+      "ex": "A checklist comes in handy when we review a release.",
+      "trap": "Use comes with a singular subject."
+    }
+  },
+  "foundation": {
+    "title": "Simple present — routines, facts and responsibilities",
+    "rule": "Definition: Use the simple present for habits, repeated actions, general facts and stable states.\nFormula: I/you/we/they + base verb; he/she/it + verb with -s or -es. Study becomes studies; have becomes has.\nAffirmative: We review alerts every day. She reviews alerts every day.\nNegative: I/you/we/they + do not + base verb; he/she/it + does not + base verb. She does not review alerts.\nQuestion: Do/Does + subject + base verb? Does she review alerts? Do they review alerts?\nCommon errors: She review alerts → She reviews alerts. Does she reviews alerts? → Does she review alerts? Does carries agreement, so the main verb returns to its base form.\nContrast: She reviews alerts every day (routine). She is reviewing alerts now (action in progress). She reviewed alerts yesterday (finished past action). With be, use Is she ready? rather than Does she be ready?\nEveryday: We take turns cooking dinner. My brother cooks on Mondays.\nWork: The analyst reports directly to the team lead. The engineers check the queue each morning.\nPractical review: Say 07:45 and 120 euros aloud. Identify the subject and main verb in The analyst checks the queue. Recall did + base verb and can + base verb.",
+    "qs": [
+      "She ___ (review) alerts every morning.",
+      "They ___ (check) the queue daily.",
+      "Make negative: He works on Sundays.",
+      "Make a question: She reports to the manager.",
+      "Correct: Does he checks the queue?",
+      "Choose: She (reviews / is reviewing) the report right now.",
+      "Make a question: They checked the report yesterday.",
+      "Identify subject and main verb: The analyst checks the queue.",
+      "Say 07:45 and 120 euros aloud."
+    ],
+    "ans": [
+      "reviews",
+      "check",
+      "He does not work on Sundays.",
+      "Does she report to the manager?",
+      "Does he check the queue?",
+      "She is reviewing the report right now.",
+      "Did they check the report yesterday?",
+      "Subject: the analyst. Main verb: checks.",
+      "Seven forty-five; one hundred and twenty euros."
+    ]
+  },
+  "focus_drill": [
+    "We take turns reviewing alerts every morning.",
+    [
+      [
+        "alerts",
+        "reports"
+      ],
+      [
+        "every morning",
+        "every afternoon"
+      ],
+      [
+        "We take turns reviewing reports every afternoon.",
+        "The team takes turns reviewing reports every afternoon.",
+        "The singular subject team takes takes in this sentence."
+      ],
+      [
+        "The team takes turns reviewing reports every afternoon.",
+        "The team does not take turns reviewing reports every afternoon.",
+        "After does not, use take."
+      ],
+      [
+        "The team does not take turns reviewing reports every afternoon.",
+        "Does the team take turns reviewing reports every afternoon?"
+      ]
+    ]
+  ]
+}
