@@ -19,6 +19,18 @@ Complete English is a free public learning **experiment**, not a certified cours
 
 The main challenge being addressed is retrieval **in the middle of a sentence**, not necessarily anxiety or mental translation. Never invent learner performance, pronunciation errors, metrics, professional experience or achievements. Mix everyday life with real-world professional and occasional technical scenarios. Do not publish confidential work details, personal records, medical or family information.
 
+## Shared speaking-coach contract — effective 2026-12-11
+
+Apply these coaching rules to every dynamically generated voice prompt, including archived lessons, without changing historical lesson records. For future lessons and all speaking techniques, this contract supersedes any earlier instruction to intervene during hesitation.
+
+- Prioritize independent spontaneous speaking and word retrieval first, active chunks second, and Forgotten Foundations third. Preserve the grammar roadmap, spaced reviews, six-chunk policy, daily timing and 3 Everyday / 2 Workplace / 2 Interview scenario rotation. Use everyday, social, travel, living abroad, work and interview contexts; do not narrow the curriculum to technology.
+- Generate a self-contained prompt from the actual lesson date, day, theme, scenario, target chunks, foundation topic/rule, small-talk question, and lesson-specific technique and timing. Explicit lesson timing takes precedence over default part timings, without increasing the total session time.
+- Ask one question at a time; wait for the learner to say "I'm done", "I've finished" or "You can respond now", unless they explicitly choose normal turn-taking. Silence, hesitation, fillers, self-correction and automatic voice-turn boundaries are not completion signals. Never deliberately interrupt, complete sentences or offer unsolicited missing words. If prematurely given a turn, stay silent where supported or say only "Take your time" once; no new question or correction. Provider turn detection cannot be disabled by this prompt.
+- Only give minimal scaffolding or vocabulary hints when explicitly requested; let the learner finish the same answer. After completion respond to meaning, then ask a natural follow-up. Encourage independent paraphrasing and chunk retrieval without requiring scripted answers.
+- Delay corrections until the specified checkpoint or a direct request. Correct at most three consequential observed issues (or fewer when specified), preserve meaning and voice, distinguish actual errors from optional stylistic changes, and allow a retry. Assess actual performance only; no invented timing, scores or pronunciation findings.
+- Reinforce the day's foundation through natural oral practice; revisit did/did not + base verb, was/were and common irregular past verbs in relevant everyday and professional contexts without replacing the scheduled topic or forcing past tense. Use the existing review schedule. Retain the existing fluency techniques, including 4-3-2, and the solo-recorder route.
+- Keep the shared renderer and regression tests aligned with this contract; lesson-specific prompts must remain dynamic and English-only.
+
 ## Everyday-life fluency and spontaneous idea generation
 
 **Balanced fluency: everyday English + real workplace English + interviews.** This is neither a professional-only course nor a generic social-English-only course. From Day 18 onward, divide each seven-day cycle's **15-minute main speaking scenarios** as follows:
