@@ -69,6 +69,25 @@ for (const day of data.days) {
   if (!html.includes('id="copyVoice"') || !html.includes('id="notes"')) {
     problems.push('Day '+n+': voice or writing controls missing');
   }
+  // Ensure shared voice rules do not replace or erase lesson-specific data.
+  const voice = html.match(/<textarea id="voice-command"[^>]*>([\s\S]*?)<\/textarea>/)?.[1];
+  const escape = s => String(s ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+  const required = [
+    'Day '+n+'/150 ('+day.date+')',
+    'Today’s theme: '+day.theme+'.',
+    'Target expressions (use naturally, never force them): '+day.chunks.map(id=>data.G[id].phrase).join('; ')+'.',
+    'Today’s Forgotten Foundations: '+data.F[day.micro].title+'. '+data.F[day.micro].rule,
+    day.small, day.scenario,
+    'wait for my explicit completion signal',
+    "I'm done", "I've finished", 'You can respond now',
+    'Do not treat silence, hesitation',
+    'Use delayed correction',
+    'spontaneous speaking and word retrieval; active target chunks; Forgotten Foundations',
+    'follow those rather than the default part timings'
+  ];
+  if (!voice || required.some(value=>!voice.includes(escape(value)))) {
+    problems.push('Day '+n+': voice prompt lost lesson-specific content or shared fluency rules');
+  }
   if (day.noticing&&!html.includes(day.noticing.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;'))) {
     problems.push('Day '+n+': original noticing text missing');
   }
