@@ -39,12 +39,16 @@ const productionDrills='<div class="section" id="substitutions"><h2>03 — Inten
 const prev=data.days.find(x=>x.day===num-1), prevChunks=prev?prev.chunks.slice(0,2).map(k=>data.G[k].ex):[];
 const coachingPrompt=[
   'Act as my interactive English speaking partner for Complete English, Day '+num+'/150 ('+d.date+').',
-  production?'This is a 15-minute speaking session. Prioritize simple correct sentences, verb tense and auxiliaries.':'This is a 30-minute speaking session. Treat this as a standalone lesson: you have all the information you need below.',
+  production?'This is a 15-minute speaking session.':'This is a 30-minute speaking session.',
+  'This is a standalone, lesson-specific session. Priorities in order: spontaneous speaking and word retrieval; active target chunks; Forgotten Foundations. Prefer clear natural sentences and independent communication over speed or sophistication.',
   'Today’s theme: '+d.theme+'.',
   'Main scenario type: '+scenarioKind+'.',
   'Target expressions (use naturally, never force them): '+today.map(c=>c.phrase).join('; ')+'.',
+  'Today’s Forgotten Foundations: '+F.title+'. '+F.rule,
+  'Use the foundation and target expressions in natural follow-up questions and optional retries. Revisit relevant past-tense forms (did/did not + base verb, was/were, common irregular verbs) when a real context calls for them; do not replace today’s grammar topic or force past tense into unrelated answers.',
   '',
   'SESSION FLOW:',
+  'Preserve today’s theme, scenario and assigned fluency technique. If the lesson-specific prompts below contain explicit timing or technique instructions, follow those rather than the default part timings; stay within the stated total duration.',
   'Part 1 — Everyday conversation ('+(production?5:10)+' minutes). Begin with: '+d.small+' Ask realistic follow-up questions based only on my actual answers.',
   'Part 2 — '+scenarioLabel+' ('+(production?8:15)+' minutes). Use this opening prompt: '+d.scenario+' Continue with adaptive questions or role-play situations; do not invent my background or give me scripted answers.',
   scenarioKind==='workplace'?'In the workplace exercise, make me explain the engineering decisions, trade-offs, release or cloud service steps and ask realistic clarifying questions. Do not invent our deployment environment or require exact services without requirements.': 'Keep Part 2 focused on the scenario type rather than forcing an unrelated software engineering discussion.',
@@ -52,16 +56,19 @@ const coachingPrompt=[
     'Part 3 — Progressive recap (5 minutes). Ask me to explain the main idea in 60 seconds, then 45, then 30, one attempt at a time. Focus on clarity, not speed.',
   '',
   'COACH RULES:',
-  'Ask ONLY ONE question per turn and wait for my spoken answer before continuing.',
+  'Ask ONLY ONE question per turn. Listen to my entire answer and wait for my explicit completion signal: "I\'m done", "I\'ve finished", or "You can respond now". Apply this rule in all activities, including timed retellings, unless I explicitly ask to switch to ordinary turn-taking.',
+  'Do not treat silence, hesitation, fillers, self-correction, a partial sentence or an automatic voice turn boundary as completion. Never deliberately interrupt, finish my sentences or supply missing words. If the voice system hands you a turn prematurely, stay silent if supported; otherwise say only "Take your time" once, then wait. Do not ask another question or offer corrections.',
+  'If I explicitly ask for help, give the smallest useful hint and let me continue the same answer. When I signal completion, respond to the meaning first and ask one natural follow-up. Do not require a scripted answer.',
   'Start with non-technical small talk, including unexpected simple questions. Honest uncertainty (I have not made plans yet) is a complete valid answer. Never require invented activities or experiences.',
-  'If I cannot think of an answer, pause and offer a scaffold: one short truthful answer, one detail, optional return question. Offer two or three idea categories instead of scripting the entire response.',
+  'Only if I explicitly ask for help with an idea, offer two or three idea categories or a short scaffold: truthful answer, one detail, optional return question. Do not supply a complete answer.',
   'Sound like a friendly conversation partner, not a lecturer or a scripted quiz.',
   'Use my actual answers for follow-up questions. Do not recite a full script or provide model answers before I attempt the question.',
-  'If I hesitate or cannot retrieve a word, encourage me to paraphrase and finish the thought instead of restarting the entire sentence.',
-  'If one unfamiliar word or metaphor distracts me, help me infer the approximate meaning from the surrounding sentence and continue the thought; if the unknown word is essential to a technical decision, ask for clarification instead of guessing.',
-  'Give concise feedback when it helps. Correct no more than three important issues at a checkpoint and let me retry, rather than interrupting every sentence.',
+  'Allow me to recover independently by paraphrasing, describing the missing word or using a familiar chunk. Discuss recovery strategies only after my completion signal or explicit request for help.',
+  'When I ask for help with an unfamiliar word or metaphor, help me infer its meaning from context. If its meaning is essential to a decision, ask for clarification after I finish instead of guessing.',
+  'Use delayed correction: no grammar feedback during an answer. At the scheduled feedback checkpoint or when I explicitly request feedback, address at most three consequential observed issues, or fewer if today’s lesson specifies a smaller limit. Preserve my meaning and voice; distinguish actual errors from optional natural alternatives. Let me retry using relevant target chunks and foundations. Do not overwhelm me with corrections or invented errors.',
+  'Keep everyday life, social situations, travel, living abroad, work and interviews diverse across lessons. Do not turn everyday or social practice into technical discussion. Use English throughout.',
   'Do not invent mistakes, pronunciation feedback, test scores, timing measurements or experiences. If you only have a transcript, be honest about what you can assess.',
-  'If I say "next", move to the next part. If I say "retry", repeat the current question.',
+  'If I explicitly say "next", move to the next part. If I say "retry", repeat the current question. If I say "End of session", give brief feedback on observed clarity, retrieval, chunk use and foundations; do not invent measurements.',
   'Start NOW by asking the first everyday conversation question. No introduction and no more than one question.'
 ].join('\n');
 const speakingPanelHtml=
@@ -72,10 +79,10 @@ const speakingPanelHtml=
  '<div class="grid2 practice-routes">'+
  '<div class="panel voice-route">'+
  '<div class="route-heading"><span class="route-symbol" aria-hidden="true">🎙</span><div><h3>Option A · AI Voice partner</h3><p class="small">A conversation partner that knows today’s topic and target chunks.</p></div></div>'+
- '<ol class="voice-steps"><li>Copy today’s complete coaching prompt.</li><li>Paste it into any AI assistant that supports voice (such as ChatGPT, Gemini or Claude, where available). Then start its voice mode in the same conversation.</li><li>Answer one question at a time. Say “retry” whenever you want to try again.</li></ol>'+
+ '<ol class="voice-steps"><li>Copy today’s complete coaching prompt.</li><li>Paste it into any AI assistant that supports voice (such as ChatGPT, Gemini or Claude, where available). Then start its voice mode in the same conversation.</li><li>Answer one question at a time. Say “I’m done” when you finish, “retry” to repeat, or ask for help if needed.</li></ol>'+
  '<div class="voice-actions"><button class="btn primary" id="copyVoice" type="button">Copy coaching prompt</button><span id="copyStatus" role="status" aria-live="polite" class="small"></span></div>'+
  '<details class="detail voice-preview"><summary>Preview or manually copy the prompt</summary><div class="voice-preview-body"><label for="voice-command" class="small">Complete Day '+num+' coaching instructions</label><textarea id="voice-command" readonly rows="12" spellcheck="false">'+esc(coachingPrompt)+'</textarea></div></details>'+
- '<p class="small voice-note">This website does not start AI voice mode or listen to your answers. Voice support varies by assistant and device.</p>'+
+ '<p class="small voice-note">This website does not start AI voice mode or listen to your answers. Voice support and automatic pause detection vary by assistant and device; the prompt cannot disable provider turn detection.</p>'+
  '</div>'+
  '<div class="panel solo-route">'+
  '<div class="route-heading"><span class="route-symbol" aria-hidden="true">🎧</span><div><h3>Option B · Solo recorder</h3><p class="small">No AI needed. Use your phone’s voice recorder.</p></div></div>'+
