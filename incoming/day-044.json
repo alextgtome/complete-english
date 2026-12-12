@@ -1,0 +1,124 @@
+{
+  "lesson": {
+    "day": 44,
+    "date": "2026-12-11",
+    "theme": "Do and does — clarify support responsibilities",
+    "micro": "grammar44",
+    "scenario_type": "workplace",
+    "small": "4-3-2 AI Voice: begin with an everyday question about sharing chores, then tell a fictional support handover story for 4, 3 and 2 minutes without a script.",
+    "scenario": "Retell the same support handover: explain who handles alerts, how often checks happen and what the team does when a colleague is away. Minutes 0–9: 4, 3 and 2 minute retellings. Minutes 9–12: feedback on up to three observed errors. Minutes 12–15: retry and answer an unexpected question. Wait for explicit completion.",
+    "writing": "Write four independent questions about a support routine using do and does. Include one past question.",
+    "chunks": [
+      "ar1",
+      "ar2",
+      "ar3",
+      "aq2",
+      "ao2",
+      "ak2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction · week 3 · level 1/6. Grammar reviews Days 43, 41, 37, 30; chunk reviews 43, 41, 37. Fluency: 4-3-2.",
+    "noticing": "Who handles alerts? How often do you check them? We take turns checking logs. The dashboard is out of order. We're still looking into the issue. The support team takes care of the rest.",
+    "story": "Explain a fictional handover and ask four questions about responsibilities.",
+    "recovery": "Describe a missing word by its purpose or appearance and finish your thought.",
+    "soloQuestions": [
+      "Minutes 0–4: record a support handover story including an everyday routine.",
+      "Minutes 4–9: retell it in 3 then 2 minutes without reading.",
+      "Minutes 9–12: review actual errors; minutes 12–15: retry and ask four independent questions."
+    ],
+    "writingCheck": "Do you check alerts? Does she review logs? Do they share duties? Did he call yesterday?",
+    "ambiguity": {
+      "sentence": "The support team is snowed under with requests.",
+      "expression": "snowed under",
+      "gist_question": "Does the team have too much work?",
+      "plain_english": "Very busy with too much work.",
+      "context_clue": "With requests indicates workload.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "ar1": {
+      "d": 44,
+      "phrase": "Who handles...?",
+      "meaning": "Ask who is responsible",
+      "when": "Ask who is responsible",
+      "everyday": "Who handles the bookings?",
+      "tech": "Who handles production alerts?",
+      "pattern": "Who handles + noun?",
+      "ex": "Who handles production alerts?",
+      "trap": "Subject questions do not require does."
+    },
+    "ar2": {
+      "d": 44,
+      "phrase": "How often do you...?",
+      "meaning": "Ask about frequency",
+      "when": "Ask about frequency",
+      "everyday": "How often do you cook?",
+      "tech": "How often do you deploy?",
+      "pattern": "How often do you + base verb?",
+      "ex": "How often do you deploy?",
+      "trap": "Use does with he or she."
+    },
+    "ar3": {
+      "d": 44,
+      "phrase": "... takes care of the rest.",
+      "meaning": "Someone completes remaining tasks",
+      "when": "Someone completes remaining tasks",
+      "everyday": "My brother takes care of the rest.",
+      "tech": "The support team takes care of the rest.",
+      "pattern": "subject + takes care of the rest",
+      "ex": "The support team takes care of the rest.",
+      "trap": "Use take with plural subjects."
+    }
+  },
+  "foundation": {
+    "title": "Do and does",
+    "rule": "Definition: Do and does form present simple questions and negatives with ordinary verbs.\nFormula: Do + I/you/we/they + base verb? Does + he/she/it + base verb?\nAffirmative: She checks logs.\nQuestion: Does she check logs?\nNegative: She does not check logs.\nContrast: Is she ready? Be does not need do.\nCommon errors: Does she checks? → Does she check?\nPractical review: Did she check yesterday? We have checked the logs. The alert affects the service.",
+    "qs": [
+      "___ you check logs?",
+      "___ she handle alerts?",
+      "Does he ___ (review) code?",
+      "___ they share duties?",
+      "She ___ (check) logs daily.",
+      "___ she ready?",
+      "___ he call yesterday?",
+      "We have ___ (finish) the check."
+    ],
+    "ans": [
+      "Do",
+      "Does",
+      "review",
+      "Do",
+      "checks",
+      "Is",
+      "Did",
+      "finished"
+    ]
+  },
+  "focus_drill": [
+    "Do you check logs every day?",
+    [
+      [
+        "logs",
+        "alerts"
+      ],
+      [
+        "check",
+        "review"
+      ],
+      [
+        "Do you",
+        "Do they"
+      ],
+      [
+        "Do they review alerts every day?",
+        "Does she review alerts every day?",
+        "Use does with she and the base verb."
+      ],
+      [
+        "Does she review alerts every day?",
+        "Did she review alerts yesterday?"
+      ]
+    ]
+  ]
+}
