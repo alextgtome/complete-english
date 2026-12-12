@@ -1,5 +1,7 @@
 # Fluency and Automaticity Lab — v3 (Days 34–150)
 Keep the 150-day grammar roadmap, scenario rotation, six verified chunks and 90-minute schedule. Replace only the 15-minute speaking block from Day 34. Earlier lessons remain unchanged.
+## Day 46 onward — speaking-first timing
+Use 35 minutes: 5 warm-up, 25 spontaneous scenario, 5 feedback/retry. For 4-3-2: 5 warm-up, 9 retelling, 16 unscripted follow-up, 5 feedback/retry. These timings supersede the 15-minute timings below for Day 46 onward. Keep the Day 34 cycle anchor and explicit AI and solo routes. Wait for explicit completion; hints only on request. Measure actual learner airtime only when observed; never invent it.
 ## Seven-day cycle
 Use (day-34)%7, zero-based:
 0 Stop the Silence: natural thinking phrases, then answer; avoid mechanical filler repetition.
