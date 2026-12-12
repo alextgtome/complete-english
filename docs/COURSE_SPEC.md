@@ -5,6 +5,10 @@
 
 This is the canonical, versioned teaching specification. It replaces the accumulation of rules inside the daily ChatGPT automation. See DAILY_RUNBOOK.md, course.config.json and data/lessons.js.
 
+## Speaking-first curriculum — effective Day 46 (2026-12-13)
+
+This prospective contract supersedes all conflicting timing instructions below for Day 46 onward. Days 1–45 retain their assigned historical timing, including missing-day recovery. Daily 90 minutes: Forgotten Foundations 15, Natural Chunks 15, guided oral sentence production 20, spontaneous speaking 35, writing 5. Speaking is the first learning priority, followed by active chunks and foundations. Preserve the grammar roadmap, six verified chunks, scenario rotation, hidden answers and Day 34 fluency cycle. For ordinary speaking sessions use 5 minutes everyday warm-up, 25 minutes spontaneous scenario practice, 5 minutes feedback/retry. For 4-3-2 use 5 minutes warm-up, 9 minutes retelling, 16 minutes unscripted follow-up, 5 minutes feedback/retry. Maximize learner airtime, wait for explicit completion, and distinguish actual learner speaking time from session duration; never invent measurements. Guided drills use 7 minutes lexical, 7 grammatical, 6 mixed. Writing: two to four sentences and one rewrite. Preserve historical records and timing; renderer and validators must support the prospective schedule before deployment.
+
 ## Current contract — Day 29 onward
 
 Follow [GRAMMAR_CURRICULUM.md](GRAMMAR_CURRICULUM.md) and `data/grammar-roadmap.json` for the daily topic, review schedule and difficulty. The five-block 20+15+30+15+10 schedule is authoritative from Day 27. All four-block timing, 10-minute small talk, 15-minute scenario and older progression references below are historical (Days 1–26) only. Preserve all other compatible requirements. The daily producer submits one incoming JSON; GitHub Actions owns canonical writes and validation.
