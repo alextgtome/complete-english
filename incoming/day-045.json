@@ -1,0 +1,124 @@
+{
+  "lesson": {
+    "day": 45,
+    "date": "2026-12-12",
+    "theme": "Present negatives — explain preferences at a café",
+    "micro": "grammar45",
+    "scenario_type": "everyday",
+    "small": "Unprepared Speaking — AI Voice minutes 0–5: ask unexpected questions about breakfast, drinks and shopping preferences, one at a time.",
+    "scenario": "Minutes 5–13: role-play ordering at a café with an unfamiliar menu. Explain what you do not eat or drink and ask about alternatives. Unexpected change: your preferred dish is unavailable. Minutes 13–15: correct up to two observed errors and retry. Wait for explicit completion.",
+    "writing": "Write four independent sentences about food preferences using don't and doesn't; include one past negative.",
+    "chunks": [
+      "as1",
+      "as2",
+      "as3",
+      "ar2",
+      "ap1",
+      "al3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction · week 3 · level 1/6. Grammar reviews Days 44, 42, 38, 31; chunk reviews 44, 42, 38. Fluency: Unprepared Speaking.",
+    "noticing": "I'm not a fan of spicy food. That dish doesn't suit me. I usually go for soup. How often do you eat here? It looks like the soup is sold out. In the end, I chose a sandwich.",
+    "story": "Describe a café visit and explain your choices and what you do not like.",
+    "recovery": "Describe a missing word by its purpose or appearance and finish your thought.",
+    "soloQuestions": [
+      "Minutes 0–5: record answers to unexpected questions about food preferences.",
+      "Minutes 5–13: imagine a café menu changes; explain alternatives without a script.",
+      "Minutes 13–15: listen for negative verb errors and retry."
+    ],
+    "writingCheck": "I don't drink coffee. She doesn't eat meat. We don't order dessert. I didn't buy lunch yesterday.",
+    "ambiguity": {
+      "sentence": "The café was packed, so we ate outside.",
+      "expression": "packed",
+      "gist_question": "Was the café crowded?",
+      "plain_english": "Full of people.",
+      "context_clue": "Eating outside suggests limited space.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "as1": {
+      "d": 45,
+      "phrase": "I'm not a fan of...",
+      "meaning": "Express a mild dislike",
+      "when": "Express a mild dislike",
+      "everyday": "I'm not a fan of crowded shops.",
+      "tech": "I'm not a fan of unnecessary meetings.",
+      "pattern": "not a fan of + noun or -ing",
+      "ex": "I'm not a fan of crowded shops.",
+      "trap": "Use of, not for."
+    },
+    "as2": {
+      "d": 45,
+      "phrase": "... doesn't suit me.",
+      "meaning": "Something is unsuitable",
+      "when": "Something is unsuitable",
+      "everyday": "That time doesn't suit me.",
+      "tech": "That schedule doesn't suit me.",
+      "pattern": "singular subject + doesn't suit me",
+      "ex": "That time doesn't suit me.",
+      "trap": "Use suit, not suits, after doesn't."
+    },
+    "as3": {
+      "d": 45,
+      "phrase": "I usually go for...",
+      "meaning": "Describe a usual choice",
+      "when": "Describe a usual choice",
+      "everyday": "I usually go for the soup.",
+      "tech": "I usually go for the simpler design.",
+      "pattern": "go for + noun",
+      "ex": "I usually go for the soup.",
+      "trap": "Go for means choose here."
+    }
+  },
+  "foundation": {
+    "title": "Present negatives",
+    "rule": "Definition: Use don't or doesn't to negate ordinary present simple verbs.\nFormula: I/you/we/they + don't + base verb; he/she/it + doesn't + base verb.\nAffirmative: She likes tea.\nNegative: She doesn't like tea.\nQuestion: Does she like tea?\nContrast: She isn't hungry. Be uses not directly.\nCommon errors: She doesn't likes tea → She doesn't like tea.\nPractical review: I didn't go yesterday. It belongs to me. Do you like soup?",
+    "qs": [
+      "I ___ (not/like) coffee.",
+      "She ___ (not/eat) meat.",
+      "They ___ (not/drink) milk.",
+      "He doesn't ___ (want) tea.",
+      "___ she like soup?",
+      "She ___ (not/be) hungry.",
+      "I didn't ___ (go) yesterday.",
+      "This cup belongs to ___ (I)."
+    ],
+    "ans": [
+      "don't like",
+      "doesn't eat",
+      "don't drink",
+      "want",
+      "Does",
+      "isn't",
+      "go",
+      "me"
+    ]
+  },
+  "focus_drill": [
+    "I don't drink coffee.",
+    [
+      [
+        "coffee",
+        "tea"
+      ],
+      [
+        "drink",
+        "order"
+      ],
+      [
+        "I don't",
+        "We don't"
+      ],
+      [
+        "We don't order tea.",
+        "She doesn't order tea.",
+        "Use doesn't with she."
+      ],
+      [
+        "She doesn't order tea.",
+        "She didn't order tea yesterday."
+      ]
+    ]
+  ]
+}
