@@ -58,6 +58,9 @@ for (const [category, count] of [['everyday', 3],['workplace', 2],['interview', 
 }
 if (speakingMix.prospective_from_day !== 18) fail('New scenario rotation must apply from Day 18');
 
+const sf = config.speaking_first_curriculum;
+if (!sf || sf.from_day !== 46 || JSON.stringify(Object.values(sf.daily_minutes)) !== JSON.stringify([15,15,20,35,5])) fail('Invalid speaking-first schedule');
+if (sf && (Object.values(sf.speaking_minutes).reduce((a,b)=>a+b,0)!==35 || Object.values(sf.four_three_two_minutes).reduce((a,b)=>a+b,0)!==35 || Object.values(sf.substitution_minutes).reduce((a,b)=>a+b,0)!==20)) fail('Invalid speaking-first block totals');
 const mins = config.daily_minutes || {};
 if (mins.foundations !== 15 || mins.chunks !== 35 || mins.speaking !== 30 || mins.writing !== 10) {
   fail('Daily minutes must remain exactly 15 + 35 + 30 + 10');
