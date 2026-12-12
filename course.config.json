@@ -155,5 +155,31 @@
       "fluency_checkpoint"
     ],
     "cycle_anchor_day": 34
+  },
+  "speaking_first_curriculum": {
+    "from_day": 46,
+    "daily_minutes": {
+      "foundations": 15,
+      "chunks": 15,
+      "substitutions": 20,
+      "speaking": 35,
+      "writing": 5
+    },
+    "substitution_minutes": {
+      "lexical": 7,
+      "grammatical": 7,
+      "mixed": 6
+    },
+    "speaking_minutes": {
+      "small_talk": 5,
+      "scenario": 25,
+      "correction_retry": 5
+    },
+    "four_three_two_minutes": {
+      "small_talk": 5,
+      "retelling": 9,
+      "follow_up": 16,
+      "correction_retry": 5
+    }
   }
 }
