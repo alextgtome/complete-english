@@ -1,0 +1,124 @@
+{
+  "lesson": {
+    "day": 48,
+    "date": "2026-12-15",
+    "theme": "Simple past — explain a public transport mishap",
+    "micro": "grammar48",
+    "scenario_type": "everyday",
+    "small": "Stop the Silence — minutes 0–5: ask one unexpected everyday question about a recent meal, a journey or a forgotten item. Use a natural thinking phrase if useful, then answer truthfully. Wait for explicit completion.",
+    "scenario": "Minutes 5–15: practise the selected Speaking Methods Lab technique (recommended Sentence Expansion) using today's journey topic. Start with a short past-tense sentence, add a place, time or reason, then tell a fresh story without reading. Minutes 15–30: role-play asking for help after missing a bus stop. Explain what happened, where you got off and what you need now. Unexpected change: the next bus is cancelled. Ask one question at a time and wait for explicit completion. Minutes 30–35: discuss up to three observed issues and retry; treat suspicious transcription as uncertain.",
+    "writing": "Write two to four sentences about a real or fictional journey that went wrong. Rewrite one sentence using a daily chunk.",
+    "chunks": [
+      "av1",
+      "av2",
+      "av3",
+      "au1",
+      "as3",
+      "ao2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction, week 3, level 1; reviews from Days 47, 45 and 41, with Day 34 grammar review. Stop the Silence; Sentence Expansion alternative. 90 minutes: 15/15/20/35/5.",
+    "noticing": "I usually go for the bus, but yesterday I missed my stop. I got off at the next station. The ticket machine was out of order, so my plans were up in the air. I made it just in time for my appointment.",
+    "story": "Tell a short story about a journey that did not go as planned. Use two chunks and explain the outcome.",
+    "recovery": "If a word is missing, describe the place or object and continue. A natural pause is fine.",
+    "soloQuestions": [
+      "Minutes 0–5: record short truthful answers about yesterday's meal and journey.",
+      "Minutes 5–15: expand three short past-tense sentences with meaningful details; then tell a new story without notes.",
+      "Minutes 15–30: record a transport mishap and role-play asking for help; imagine the next bus is cancelled. Minutes 30–35: listen, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "Use did/didn't + base verb, was/were for past states, and irregular forms such as went, got and made. Check that time expressions fit the meaning.",
+    "ambiguity": {
+      "sentence": "I missed my stop, but a helpful passenger pointed me in the right direction.",
+      "expression": "pointed me in the right direction",
+      "gist_question": "Did the passenger help the traveller find the way?",
+      "plain_english": "Helped someone know where to go or what to do.",
+      "context_clue": "Helpful passenger and missed my stop suggest guidance.",
+      "gist_answer": "Yes, the passenger helped the traveller find the way."
+    }
+  },
+  "new_chunks": {
+    "av1": {
+      "d": 48,
+      "phrase": "I missed my stop.",
+      "meaning": "I travelled past the place where I needed to get off.",
+      "when": "Explain a transport mistake.",
+      "everyday": "I missed my stop on the bus.",
+      "tech": "I missed my stop on the way to the office.",
+      "pattern": "missed + possessive + stop",
+      "ex": "I missed my stop yesterday.",
+      "trap": "Use missed, not lost, for a stop you passed."
+    },
+    "av2": {
+      "d": 48,
+      "phrase": "I got off at...",
+      "meaning": "I left a bus, train or other vehicle at a particular place.",
+      "when": "Describe where you left public transport.",
+      "everyday": "I got off at the next station.",
+      "tech": "I got off at the station near the office.",
+      "pattern": "got off at + place",
+      "ex": "I got off at Central Station.",
+      "trap": "Use get off for buses and trains, not get out of."
+    },
+    "av3": {
+      "d": 48,
+      "phrase": "I made it just in time.",
+      "meaning": "I arrived or succeeded immediately before it was too late.",
+      "when": "Describe a narrowly successful arrival.",
+      "everyday": "I made it just in time for the film.",
+      "tech": "I made it just in time for the meeting.",
+      "pattern": "made it just in time + for + noun",
+      "ex": "I made it just in time for the train.",
+      "trap": "Made it here means succeeded or arrived, not created something."
+    }
+  },
+  "foundation": {
+    "title": "Simple past — completed events and past states",
+    "rule": "Definition: Use the simple past for completed events or states in a finished past time.\nAffirmative: Subject + past verb. I missed the bus. She went home.\nNegative: Subject + did not/didn't + base verb. I didn't miss the bus.\nQuestion: Did + subject + base verb? Did you get off here?\nPast be: I/he/she was; you/we/they were. Was the bus late? They weren't late.\nCommon errors: Did you went? → Did you go? I didn't got off → I didn't get off.\nContrast: I usually go by bus (habit). Yesterday I went by train (completed event).\nPractical review: Ask a WH question, make a present negative, describe a past state, and say where a place is. Produce four original sentences about a journey: an affirmative, a negative, a question and a past state.",
+    "qs": [
+      "I ___ (miss) my stop yesterday.",
+      "She ___ (go) home by train.",
+      "We didn't ___ (get) off here.",
+      "___ you make it in time?",
+      "The bus ___ (be) late.",
+      "The passengers ___ (be) tired.",
+      "Where did he ___ (go)?",
+      "I usually ___ (take) the bus, but yesterday I walked."
+    ],
+    "ans": [
+      "missed",
+      "went",
+      "get",
+      "Did",
+      "was",
+      "were",
+      "go",
+      "take"
+    ]
+  },
+  "focus_drill": [
+    "I missed my stop yesterday.",
+    [
+      [
+        "my stop",
+        "my train"
+      ],
+      [
+        "I missed",
+        "She missed"
+      ],
+      [
+        "She missed my train",
+        "She missed her train",
+        "Match the possessive to the subject."
+      ],
+      [
+        "She missed her train yesterday.",
+        "Did she miss her train yesterday?"
+      ],
+      [
+        "Did she miss her train yesterday?",
+        "She didn't miss her train yesterday."
+      ]
+    ]
+  ]
+}
