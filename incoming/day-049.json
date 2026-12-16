@@ -1,0 +1,126 @@
+{
+  "lesson": {
+    "day": 49,
+    "date": "2026-12-16",
+    "theme": "Cumulative checkpoint — find a missing item at a community centre",
+    "micro": "grammar49",
+    "scenario_type": "everyday",
+    "small": "Find Another Way — minutes 0–5: ask one unexpected question about a recent outing or an object used at home. Describe an unknown word by purpose, appearance or category. Wait for explicit completion.",
+    "scenario": "Minutes 5–15: use the selected Speaking Methods Lab method (recommended Live Narration); describe your immediate surroundings and what you normally carry, without translating. Minutes 15–30: role-play reporting a missing item at a community centre. Explain where you went, what you did, what you did not do, and what the item looks like. Describe it without naming it if needed. Unexpected change: staff found a similar but different item. Clarify the differences and ask what happens next. Ask one question at a time and wait for explicit completion. Minutes 30–35: consolidate up to three observed issues, distinguish uncertain transcription, and retry. Do not invent scores.",
+    "writing": "Write two to four sentences comparing a previous habit with what you do now and describing a recent missing-item incident. Rewrite one sentence as a natural question.",
+    "chunks": [
+      "aw1",
+      "aw2",
+      "aw3",
+      "av2",
+      "at1",
+      "ap2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction checkpoint; Find Another Way; Temporal Contrast within foundations. Reviews from Days 48, 46 and 42. Speaking 5 + 10 + 15 + 5 minutes; solo use the same timing.",
+    "noticing": "I used to carry a blue bag. Yesterday I got off at the community centre, but my ticket was nowhere to be found. I couldn't make out the announcement. I couldn't get the ticket machine to work either. What does the lost-property process involve?",
+    "story": "Describe a real or fictional missing item. Say what happened and what you normally do to avoid losing it. Use two suitable chunks.",
+    "recovery": "If you cannot name the item, describe its size, material, purpose or appearance and continue.",
+    "soloQuestions": [
+      "Minutes 0–5: describe a familiar object without naming it; answer a question about a recent outing.",
+      "Minutes 5–15: narrate your surroundings and usual routine using the selected method.",
+      "Minutes 15–30: record an unscripted missing-item report, then respond to a staff member offering the wrong item. Explain four independent ideas and ask a question.",
+      "Minutes 30–35: listen to your recording, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "I used to carry a paper ticket. Now I use my phone. Yesterday I couldn't find my phone. Where did I leave it? After did or couldn't, use the base verb.",
+    "ambiguity": {
+      "sentence": "The receptionist said she would keep the bag behind the desk.",
+      "expression": "behind the desk",
+      "gist_question": "Will the bag be stored near the receptionist?",
+      "plain_english": "In the area on the other side of the desk.",
+      "context_clue": "Keep the bag suggests storing it in a specific place.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "aw1": {
+      "d": 49,
+      "phrase": "I used to...",
+      "meaning": "Describe a past habit or state that is no longer true.",
+      "when": "Compare past and present routines.",
+      "everyday": "I used to walk to school.",
+      "tech": "I used to check logs manually.",
+      "pattern": "used to + base verb",
+      "ex": "I used to walk to school.",
+      "trap": "Do not confuse used to with be used to + noun or -ing."
+    },
+    "aw2": {
+      "d": 49,
+      "phrase": "I couldn't make out...",
+      "meaning": "I could not clearly see, hear or understand something.",
+      "when": "Explain why information was unclear.",
+      "everyday": "I couldn't make out the station announcement.",
+      "tech": "I couldn't make out the text in the screenshot.",
+      "pattern": "couldn't make out + noun or question clause",
+      "ex": "I couldn't make out the station announcement.",
+      "trap": "Use make, not made, after couldn't."
+    },
+    "aw3": {
+      "d": 49,
+      "phrase": "... was nowhere to be found.",
+      "meaning": "Something could not be located.",
+      "when": "Describe an unsuccessful search.",
+      "everyday": "My ticket was nowhere to be found.",
+      "tech": "The missing report was nowhere to be found.",
+      "pattern": "subject + was/were nowhere to be found",
+      "ex": "My ticket was nowhere to be found.",
+      "trap": "Match was or were to the subject."
+    }
+  },
+  "foundation": {
+    "title": "Checkpoint — present and past statements and questions",
+    "rule": "Definition: Use simple present for habits and current facts; simple past for completed past events.\nFormula: I carry a bag every day. I carried a bag yesterday. She carries a bag every day.\nNegative: I don't carry cash. She doesn't carry cash. I didn't carry cash yesterday.\nQuestion: Where does she keep her ticket? Where did she keep it yesterday? After does or did, use the base verb.\nBe: The bag is here now. It was here yesterday. The keys were on the desk. Ask Was it here? without did.\nTemporal Contrast: I used to carry a paper ticket (past habit, no longer true). I carry a digital ticket now (current habit). I lost my ticket yesterday (specific event). Say your own contrasting examples.\nCommon errors: Did she went? → Did she go? I didn't found it. → I didn't find it. The keys was here. → The keys were here.\nEveryday: I got off at the wrong stop yesterday. Work: We check the logs daily, but we didn't check them yesterday.\nPractical review: Say 14:30 and £17.50 aloud; describe where an item is using on, under or next to. Produce four independent sentences about a routine and a past event.",
+    "qs": [
+      "She ___ (carry) a bag every day.",
+      "Yesterday she ___ (go) to the centre.",
+      "She didn't ___ (find) her ticket.",
+      "Where ___ she leave it yesterday?",
+      "Where ___ she usually keep it?",
+      "The keys ___ (be) on the desk yesterday.",
+      "Make a question: The bag was here.",
+      "Correct: Did he found the ticket?"
+    ],
+    "ans": [
+      "carries",
+      "went",
+      "find",
+      "did",
+      "does",
+      "were",
+      "Was the bag here?",
+      "Did he find the ticket?"
+    ]
+  },
+  "focus_drill": [
+    "I used to carry a paper ticket.",
+    [
+      [
+        "a paper ticket",
+        "a small notebook"
+      ],
+      [
+        "I used to",
+        "She used to"
+      ],
+      [
+        "carry a small notebook",
+        "keep a small notebook in her bag"
+      ],
+      [
+        "She used to keep",
+        "She usually keeps",
+        "Change the past habit to a current habit; use third-person agreement."
+      ],
+      [
+        "She usually keeps a small notebook in her bag.",
+        "Did she keep a small notebook in her bag yesterday?",
+        "Ask about a specific past event; did + base verb."
+      ]
+    ]
+  ]
+}
