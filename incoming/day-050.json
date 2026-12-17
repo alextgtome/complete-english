@@ -1,0 +1,126 @@
+{
+  "lesson": {
+    "day": 50,
+    "date": "2026-12-17",
+    "theme": "Did and base verb — investigate a missed deadline in a behavioral interview",
+    "micro": "grammar50",
+    "scenario_type": "interview",
+    "small": "Think in English — minutes 0–5: describe what you are doing now, then answer an unexpected question about something you did yesterday. Wait for explicit completion.",
+    "scenario": "Minutes 5–15: practise the selected Speaking Methods Lab technique (recommended Role-Play). Act as a recruiter and candidate discussing a missed deadline. Minutes 15–30: conduct an independent behavioral interview about a real or explicitly fictional missed commitment. Ask what happened, what the learner did, what they did not do and what changed afterward. Unexpected follow-up: a colleague remembers the event differently. Ask one question at a time and wait for explicit completion. Minutes 30–35: consolidate up to three observed issues and retry; treat suspicious transcription as uncertain.",
+    "writing": "Write two to four sentences about a missed commitment and what you did afterward. Rewrite one as a past question using a target chunk.",
+    "chunks": [
+      "ax1",
+      "ax2",
+      "ax3",
+      "aw1",
+      "au2",
+      "aq2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction, week 4, level 2. Think in English; Role-Play alternative. Grammar reviews Days 49, 47, 43 and 36. Chunk reviews Days 49, 47 and 43. Temporal Switching Drills within guided production.",
+    "noticing": "I fell short of our target last week. I didn't realize that the deadline had changed. I made up for the delay by helping the team finish the remaining tasks. We used to take turns checking updates; now we touch base daily.",
+    "story": "Describe a commitment you missed, what you did afterward and what you do differently now. Use two chunks.",
+    "recovery": "If you cannot recall a past verb, describe the action in simpler English and continue.",
+    "soloQuestions": [
+      "Minutes 0–5: narrate what you are doing now and what you did yesterday.",
+      "Minutes 5–15: role-play both recruiter and candidate; ask what happened and what you did about it.",
+      "Minutes 15–30: record independent answers about a missed commitment, what changed, and how you would respond to a colleague who disagrees. Minutes 30–35: listen, note up to three actual issues and retry."
+    ],
+    "writingCheck": "Did you miss the deadline? I didn't realize that it had changed. Use the base verb after did or didn't; preserve the intended meaning.",
+    "ambiguity": {
+      "sentence": "We had to pick up the slack when a colleague was away.",
+      "expression": "pick up the slack",
+      "gist_question": "Did the remaining team take on extra work?",
+      "plain_english": "Do work that someone else cannot finish.",
+      "context_clue": "A colleague was away, so the remaining team had more work.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "ax1": {
+      "d": 50,
+      "phrase": "I fell short of...",
+      "meaning": "I did not reach a goal or standard.",
+      "when": "Explain a result below expectations.",
+      "everyday": "I fell short of my savings goal.",
+      "tech": "I fell short of the delivery target.",
+      "pattern": "fell short of + noun",
+      "ex": "I fell short of the delivery target.",
+      "trap": "Use fell for a completed past event; after did use fall."
+    },
+    "ax2": {
+      "d": 50,
+      "phrase": "I didn't realize that...",
+      "meaning": "I was unaware of a fact at the time.",
+      "when": "Explain a previous misunderstanding.",
+      "everyday": "I didn't realize that the shop was closed.",
+      "tech": "I didn't realize that the deadline had changed.",
+      "pattern": "didn't realize that + clause",
+      "ex": "I didn't realize that the deadline had changed.",
+      "trap": "Use realize, not realized, after didn't."
+    },
+    "ax3": {
+      "d": 50,
+      "phrase": "I made up for...",
+      "meaning": "I compensated for a loss or problem.",
+      "when": "Describe how you compensated for a setback.",
+      "everyday": "I made up for lost time by leaving early.",
+      "tech": "I made up for the delay by helping with testing.",
+      "pattern": "made up for + noun or -ing",
+      "ex": "I made up for the delay by helping with testing.",
+      "trap": "After did, use make up for."
+    }
+  },
+  "foundation": {
+    "title": "Did and the base verb",
+    "rule": "Definition: Use did to ask about a completed past action and didn't to deny one.\nFormula: Did + subject + base verb? Subject + didn't + base verb.\nAffirmative: I went to the meeting. She missed the deadline.\nNegative: I didn't go. She didn't miss the deadline.\nQuestion: Did you go? Did she miss the deadline?\nContrast: Was she late? Use was/were for past states, not did + be in ordinary questions.\nCommon errors: Did you went? → Did you go? I didn't realized → I didn't realize.\nEveryday: Did you buy bread? Work: Did the team finish the report?\nPractical review: Say five original sentences about yesterday, including two questions and one negative. Try before checking the formula.",
+    "qs": [
+      "Did she ___ (go) to the meeting?",
+      "I didn't ___ (realize) the time.",
+      "He ___ (fall) short yesterday.",
+      "___ they finish the report yesterday?",
+      "We didn't ___ (make) the deadline.",
+      "___ you late yesterday?",
+      "Correct: Did he took notes?",
+      "Correct: She didn't went home."
+    ],
+    "ans": [
+      "go",
+      "realize",
+      "fell",
+      "Did",
+      "make",
+      "Were",
+      "Did he take notes?",
+      "She didn't go home."
+    ]
+  },
+  "focus_drill": [
+    "I fell short of my target yesterday.",
+    [
+      [
+        "my target",
+        "my savings goal"
+      ],
+      [
+        "I fell short of my",
+        "She fell short of her",
+        "Change subject and possessive together."
+      ],
+      [
+        "She fell short of her savings goal yesterday.",
+        "Did she fall short of her savings goal yesterday?",
+        "Did takes the base verb."
+      ],
+      [
+        "Did she fall short of her savings goal yesterday?",
+        "She didn't fall short of her savings goal yesterday."
+      ],
+      [
+        "She didn't fall short of her savings goal yesterday.",
+        "She usually reaches her savings goal.",
+        "Change the time context to a regular habit."
+      ]
+    ]
+  ]
+}
