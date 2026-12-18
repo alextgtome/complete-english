@@ -1,0 +1,125 @@
+{
+  "lesson": {
+    "day": 51,
+    "date": "2026-12-18",
+    "theme": "Past negatives — investigate a missing notification after a release",
+    "micro": "grammar51",
+    "scenario_type": "workplace",
+    "small": "4-3-2 warm-up, minutes 0–5: answer an unexpected everyday question about something that did not happen as planned. Wait for explicit completion.",
+    "scenario": "Minutes 5–15: 4-3-2 Challenge. Retell the same notification incident for four, three and two minutes, then identify one improvement in the remaining minute. Preserve meaning rather than rushing. Minutes 15–30: discuss the incident independently with a colleague. Explain what did not happen, what evidence was missing and what the team did next. Unexpected change: another customer received the notification. Ask one question at a time and wait for explicit completion. Minutes 30–35: consolidate up to three observed issues and retry; treat suspicious transcription as uncertain.",
+    "writing": "Write two to four sentences about an expected event that did not happen. Rewrite one sentence from the perspective of what you normally do now.",
+    "chunks": [
+      "ay1",
+      "ay2",
+      "ay3",
+      "ax2",
+      "av3",
+      "ar1"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction, week 4, level 2. 4-3-2 anchored fluency cycle and recommended Speaking Methods Lab method. Grammar reviews Days 50, 48, 44 and 37; chunk reviews Days 50, 48 and 44. Temporal Rewriting replaces the ordinary writing transformation.",
+    "noticing": "The notification didn't come through. We didn't hear back from the provider. Nothing showed up in the dashboard. I didn't realize that the queue was paused. We made it just in time for the review. Who handles these alerts?",
+    "story": "Describe a message or delivery that did not arrive. Explain what you expected and what you did next using two chunks.",
+    "recovery": "If you cannot name a component, explain what it does and continue your story.",
+    "soloQuestions": [
+      "Minutes 0–5: answer aloud: What did not go as planned yesterday?",
+      "Minutes 5–15: record the same incident for four, three and two minutes; use the remaining minute to note one improvement.",
+      "Minutes 15–30: answer independently: What did not arrive? What did you check? What if another person received it? Minutes 30–35: listen, note up to three actual issues and retry."
+    ],
+    "writingCheck": "I didn't receive the message yesterday. I usually check my inbox before lunch. Use the base verb after didn't; change time expressions to match the new perspective.",
+    "ambiguity": {
+      "sentence": "The notification fell through the cracks when nobody checked the queue.",
+      "expression": "fell through the cracks",
+      "gist_question": "Was the notification overlooked?",
+      "plain_english": "Was missed because nobody took care of it.",
+      "context_clue": "Nobody checked the queue.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "ay1": {
+      "d": 51,
+      "phrase": "... didn't come through.",
+      "meaning": "An expected message, payment or signal did not arrive.",
+      "when": "Report a missing transmission.",
+      "everyday": "My confirmation email didn't come through.",
+      "tech": "The notification didn't come through.",
+      "pattern": "subject + didn't come through",
+      "ex": "The notification didn't come through.",
+      "trap": "Use come, not came, after didn't."
+    },
+    "ay2": {
+      "d": 51,
+      "phrase": "I didn't hear back from...",
+      "meaning": "I received no reply from someone.",
+      "when": "Explain an unanswered request.",
+      "everyday": "I didn't hear back from the landlord.",
+      "tech": "I didn't hear back from the provider.",
+      "pattern": "didn't hear back from + person or organization",
+      "ex": "I didn't hear back from the provider.",
+      "trap": "Use hear, not heard, after didn't."
+    },
+    "ay3": {
+      "d": 51,
+      "phrase": "Nothing showed up.",
+      "meaning": "Nothing appeared or arrived.",
+      "when": "Describe an empty result or missing item.",
+      "everyday": "I checked the mailbox, but nothing showed up.",
+      "tech": "I refreshed the dashboard, but nothing showed up.",
+      "pattern": "nothing + showed up",
+      "ex": "I refreshed the dashboard, but nothing showed up.",
+      "trap": "Nothing already expresses a negative meaning; avoid a double negative."
+    }
+  },
+  "foundation": {
+    "title": "Past negatives",
+    "rule": "Definition: Use didn't to say an action did not happen in the past.\nFormula: Subject + didn't + base verb.\nAffirmative: The message came through. She heard back.\nNegative: The message didn't come through. She didn't hear back.\nQuestion: Did the message come through?\nContrast: The queue wasn't ready. Use wasn't or weren't for past states with be.\nCommon errors: I didn't received it → I didn't receive it. They didn't went → They didn't go.\nEveryday: I didn't buy milk yesterday. Work: We didn't receive an alert.\nPractical review: Before checking the formula, say five original sentences about an event, including a negative, a question and a present habit. Review who handles alerts and what has already been completed.",
+    "qs": [
+      "The message didn't ___ (come) through.",
+      "She didn't ___ (hear) back.",
+      "We ___ (not receive) an alert yesterday.",
+      "Correct: I didn't saw it.",
+      "Correct: They didn't went home.",
+      "The queue ___ (not be) ready yesterday.",
+      "___ you check the logs yesterday?",
+      "Change to a negative: He sent the email."
+    ],
+    "ans": [
+      "come",
+      "hear",
+      "didn't receive",
+      "I didn't see it.",
+      "They didn't go home.",
+      "wasn't",
+      "Did",
+      "He didn't send the email."
+    ]
+  },
+  "focus_drill": [
+    "I didn't hear back from the provider yesterday.",
+    [
+      [
+        "the provider",
+        "the customer"
+      ],
+      [
+        "I didn't",
+        "She didn't"
+      ],
+      [
+        "yesterday",
+        "last Friday"
+      ],
+      [
+        "She didn't hear back from the customer last Friday.",
+        "Did she hear back from the customer last Friday?",
+        "Keep the base verb after did."
+      ],
+      [
+        "Did she hear back from the customer last Friday?",
+        "She heard back from the customer last Friday.",
+        "Use heard in the affirmative."
+      ]
+    ]
+  ]
+}
