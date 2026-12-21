@@ -1,0 +1,122 @@
+{
+  "lesson": {
+    "day": 54,
+    "date": "2026-12-21",
+    "theme": "Going to — plan a safe API version rollout",
+    "micro": "grammar54",
+    "scenario_type": "workplace",
+    "small": "Fluency Checkpoint — minutes 0–5: What are you going to cook or buy this week? If undecided, say so. Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "Fluency Checkpoint: Minutes 0–5 warm-up; 5–30 spontaneous scenario (if using the optional Methods Lab, 5–15 selected method and 15–30 independent scenario instead); 30–35 feedback and retry. Discuss a proposed API version rollout with a colleague. Explain existing plans, client migration, monitoring and rollback criteria. Unexpected change: a client cannot migrate on time. Decide how to preserve compatibility and communicate the revised plan. Combine paraphrasing, natural thinking phrases and independent retrieval. Ask one question at a time. Wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Consolidate up to three observed issues at the end; preserve meaning and treat suspicious transcription as uncertain.",
+    "writing": "Write two to four sentences describing a planned rollout and rewrite one as a decision made in response to a delay.",
+    "chunks": [
+      "bb1",
+      "bb2",
+      "bb3",
+      "ba1",
+      "ay2",
+      "au2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fluency Checkpoint; Essential construction, week 4, level 2. 90 minutes: 15/15/20/35/5. Reviews from days 53, 51, 47.",
+    "noticing": "Let's touch base. We're aiming to release on Monday. I didn't hear back from one client. Let's allow for delays. We'll phase out the old version gradually. I'll make sure the plan is clear.",
+    "story": "Tell an original short story related to today's scenario using two chunks.",
+    "recovery": "Describe the missing word by purpose or example and continue.",
+    "soloQuestions": [
+      "0–5 min: What are you going to cook or buy this week? If undecided, say so.",
+      "5–30 min: record independent answers and role-play both sides. Optional lab: use 10 minutes for the selected method and 15 for the scenario.",
+      "What are you going to test before rollout?",
+      "What happened during a previous release, real or fictional?",
+      "A client needs more time. What will you change and why?",
+      "30–35 min: listen to your recording, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "Use the base verb after will or going to; preserve the intended temporal meaning.",
+    "ambiguity": {
+      "sentence": "We need some breathing room before removing the old version.",
+      "expression": "breathing room",
+      "gist_question": "Does the team need extra time?",
+      "plain_english": "Extra time or flexibility.",
+      "context_clue": "Before removing suggests a buffer.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "bb1": {
+      "d": 54,
+      "phrase": "We're aiming to...",
+      "meaning": "Describe a goal or intended outcome.",
+      "when": "Describe a goal or intended outcome.",
+      "everyday": "We're aiming to leave before noon.",
+      "tech": "We're aiming to release the new version on Monday.",
+      "pattern": "be aiming to + base verb",
+      "ex": "We're aiming to release the new version on Monday.",
+      "trap": "Use to followed by the base verb."
+    },
+    "bb2": {
+      "d": 54,
+      "phrase": "We'll phase out...",
+      "meaning": "Remove something gradually.",
+      "when": "Remove something gradually.",
+      "everyday": "We'll phase out paper tickets.",
+      "tech": "We'll phase out the old API version.",
+      "pattern": "will phase out + noun",
+      "ex": "We'll phase out the old API version.",
+      "trap": "Phase out means gradual removal, not immediate deletion."
+    },
+    "bb3": {
+      "d": 54,
+      "phrase": "Let's allow for...",
+      "meaning": "Include extra time or capacity for a possibility.",
+      "when": "Include extra time or capacity for a possibility.",
+      "everyday": "Let's allow for traffic.",
+      "tech": "Let's allow for client migration delays.",
+      "pattern": "let's allow for + noun or -ing",
+      "ex": "Let's allow for client migration delays.",
+      "trap": "Use for before the anticipated issue."
+    }
+  },
+  "foundation": {
+    "title": "Be going to: intentions and evidence",
+    "rule": "Definition: Be going to expresses an existing intention or a prediction based on evidence.\nFormula: subject + am/is/are + going to + base verb.\nAffirmative: We're going to test the new version. Negative: She isn't going to remove it today. Question: Are they going to migrate?\nContrast: We're going to test tomorrow (existing plan); I'll check now (decision now). Both can describe the future.\nCommon errors: She going to test → She's going to test. We're going to testing → We're going to test. I didn't heard → I didn't hear.\nEveryday: I'm going to cook tonight. Work: We're going to keep both API versions temporarily.\nPractical review: say a rollout date and time; produce five independent statements or questions before checking the formula.",
+    "qs": [
+      "She ___ going to call.",
+      "They ___ going to test.",
+      "We aren't going to ___ (remove) it.",
+      "___ you going to migrate?",
+      "I didn't ___ (hear) back.",
+      "I'll ___ (check) now."
+    ],
+    "ans": [
+      "is",
+      "are",
+      "remove",
+      "Are",
+      "hear",
+      "check"
+    ]
+  },
+  "focus_drill": [
+    "We're going to test the new version tomorrow.",
+    [
+      [
+        "test",
+        "review"
+      ],
+      [
+        "the new version",
+        "the migration plan"
+      ],
+      [
+        "We're",
+        "She's"
+      ],
+      [
+        "She's going to review the migration plan tomorrow.",
+        "Is she going to review the migration plan tomorrow?"
+      ],
+      [
+        "Is she going to review the migration plan tomorrow?",
+        "She isn't going to review the migration plan tomorrow."
+      ]
+    ]
+  ]
+}
