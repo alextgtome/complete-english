@@ -1,0 +1,122 @@
+{
+  "lesson": {
+    "day": 53,
+    "date": "2026-12-20",
+    "theme": "Will — respond to an unexpected responsibility in a behavioral interview",
+    "micro": "grammar53",
+    "scenario_type": "interview",
+    "small": "Real-Life Simulation — minutes 0–5: What would you do if a shop closed earlier than expected? Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "Real-Life Simulation: Minutes 0–5 warm-up; 5–30 spontaneous scenario (if using the optional Methods Lab, 5–15 selected method and 15–30 independent scenario instead); 30–35 feedback and retry. Role-play a recruiter offering an unexpected responsibility. Explain a previous experience, your current approach and future commitments. Unexpected change: the usual contact is unavailable; decide what to do and explain why. Ask one question at a time. Wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Consolidate up to three observed issues at the end; preserve meaning and treat suspicious transcription as uncertain.",
+    "writing": "Write two to four sentences about a new responsibility. Rewrite one past action as a future commitment.",
+    "chunks": [
+      "ba1",
+      "ba2",
+      "ba3",
+      "az1",
+      "ax2",
+      "at1"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Real-Life Simulation; Essential construction, week 4, level 2. Temporal Contrast within Foundations. 90 minutes: 15/15/20/35/5. Reviews from days 52, 50, 46.",
+    "noticing": "Did you happen to see the handover? I didn't realize that the owner was away. What does the role involve? I'll make sure the schedule is clear. I'll keep that in mind. I'll take it from here.",
+    "story": "Tell an original short story related to today's scenario using two chunks.",
+    "recovery": "Describe the missing word by purpose or example and continue.",
+    "soloQuestions": [
+      "0–5 min: What would you do if a shop closed earlier than expected?",
+      "5–30 min: record independent answers and role-play both sides. Optional lab: use 10 minutes for the selected method and 15 for the scenario.",
+      "What responsibility did you handle before?",
+      "How will you respond to the new request?",
+      "What will you do if the usual contact is unavailable?",
+      "30–35 min: listen to your recording, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "Use the base verb after will or going to; preserve the intended temporal meaning.",
+    "ambiguity": {
+      "sentence": "The new owner will hit the ground running with a clear handover.",
+      "expression": "hit the ground running",
+      "gist_question": "Will the owner start effectively?",
+      "plain_english": "Start working effectively immediately.",
+      "context_clue": "A clear handover helps someone start.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "ba1": {
+      "d": 53,
+      "phrase": "I'll make sure...",
+      "meaning": "Commit to ensuring an outcome.",
+      "when": "Commit to ensuring an outcome.",
+      "everyday": "I'll make sure the door is locked.",
+      "tech": "I'll make sure the handover is clear.",
+      "pattern": "will make sure + clause",
+      "ex": "I'll make sure the handover is clear.",
+      "trap": "Use a complete clause after make sure."
+    },
+    "ba2": {
+      "d": 53,
+      "phrase": "I'll keep that in mind.",
+      "meaning": "Acknowledge advice for future decisions.",
+      "when": "Acknowledge advice for future decisions.",
+      "everyday": "I'll keep that in mind next time I shop.",
+      "tech": "I'll keep that in mind during the review.",
+      "pattern": "will keep + object + in mind",
+      "ex": "I'll keep that in mind during the review.",
+      "trap": "Use keep, not keeps, after will."
+    },
+    "ba3": {
+      "d": 53,
+      "phrase": "I'll take it from here.",
+      "meaning": "Accept responsibility for the next step.",
+      "when": "Accept responsibility for the next step.",
+      "everyday": "Thanks for your help; I'll take it from here.",
+      "tech": "I'll take it from here and contact support.",
+      "pattern": "will take it from here",
+      "ex": "I'll take it from here and contact support.",
+      "trap": "Use it, not them, in this fixed expression."
+    }
+  },
+  "foundation": {
+    "title": "Will: future decisions and commitments",
+    "rule": "Definition: Use will for decisions made now, offers, commitments and predictions.\nFormula: subject + will + base verb. I, she and they all use will.\nNegative: I won't forget. Question: Will she help? How will they respond?\nContrast: I checked yesterday (finished past); I check every day (habit); I'll check tomorrow (future commitment).\nCommon errors: She will checks → She will check. Did you went? → Did you go? The team were ready (British collective usage possible); the team was ready is also natural.\nEveryday: I'll carry your bag. Work: I'll confirm the owner.\nPractical review: say 14:30 and spell a fictional contact name; ask five original questions or statements before checking the formula.",
+    "qs": [
+      "She will ___ (call).",
+      "I ___ (negative: will) forget.",
+      "___ they help?",
+      "Did you ___ (go) yesterday?",
+      "We ___ (be, past) ready.",
+      "How ___ you respond tomorrow?"
+    ],
+    "ans": [
+      "call",
+      "won't",
+      "Will",
+      "go",
+      "were",
+      "will"
+    ]
+  },
+  "focus_drill": [
+    "I'll make sure the handover is clear.",
+    [
+      [
+        "the handover",
+        "the schedule"
+      ],
+      [
+        "clear",
+        "accurate"
+      ],
+      [
+        "I'll",
+        "She'll"
+      ],
+      [
+        "She'll make sure the schedule is accurate.",
+        "Will she make sure the schedule is accurate?"
+      ],
+      [
+        "Will she make sure the schedule is accurate?",
+        "She won't make sure the schedule is accurate."
+      ]
+    ]
+  ]
+}
