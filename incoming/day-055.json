@@ -1,0 +1,125 @@
+{
+  "lesson": {
+    "day": 55,
+    "date": "2026-12-22",
+    "theme": "Future contrasts — arrange a neighborhood picnic",
+    "micro": "grammar55",
+    "scenario_type": "everyday",
+    "small": "Stop the Silence — minutes 0–5: What might you do if your usual grocery shop closes unexpectedly? Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "Stop the Silence: 0–5 minutes warm-up. 5–30 minutes: spontaneous scenario. Optional Methods Lab replaces the main practice: 5–15 selected method, 15–30 independent scenario. 30–35 feedback and retry. Arrange a neighborhood picnic with a friend. Explain what you have already planned, make a new decision when rain is forecast, and discuss a fixed arrangement. The friend may change the venue or attendance at short notice. Use a natural thinking phrase only when useful, then answer in your own words. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Consolidate up to three actual issues at the end, preserve meaning and voice, distinguish style and uncertain transcription, then retry.",
+    "writing": "Write two to four sentences about a planned picnic, then rewrite one as a spontaneous decision after a change in the weather.",
+    "chunks": [
+      "bc1",
+      "bc2",
+      "bc3",
+      "bb3",
+      "az3",
+      "av3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Stop the Silence; Essential construction, week 4, level 2. 90 minutes: 15/15/20/35/5. Reviews from days 54, 52, 48. Temporal Contrast in Foundations: compare existing intentions, arranged events and decisions now.",
+    "noticing": "Let's keep our options open. I'm counting on good weather, but let's allow for traffic. Last time I got held up and made it just in time. I'll see how it goes.",
+    "story": "Tell an original short story about arrange a neighborhood picnic using two chunks; then recall three expressions with cards hidden.",
+    "recovery": "If a word is missing, describe its purpose or give an example, then continue the same thought.",
+    "soloQuestions": [
+      "0–5 min: What might you do if your usual grocery shop closes unexpectedly?",
+      " 5–30 minutes: spontaneous scenario. Use a natural thinking phrase only when useful, then answer in your own words. Optional lab: 10 minutes selected method and 15 minutes scenario instead.",
+      "What have you already arranged for Saturday?",
+      "The forecast has changed. What will you do now?",
+      "What are you going to bring, and what is your friend arranging?",
+      "30–35 min: listen back, identify up to three actual issues, and retry."
+    ],
+    "writingCheck": "Distinguish an existing intention, an arrangement and a decision made now; keep the base verb after will.",
+    "ambiguity": {
+      "sentence": "The picnic is still on, even if the sky looks grey.",
+      "expression": "still on",
+      "gist_question": "Has the picnic been cancelled?",
+      "plain_english": "Still scheduled to happen.",
+      "context_clue": "Even if contrasts the uncertain weather with the unchanged event.",
+      "gist_answer": "No, it has not."
+    }
+  },
+  "new_chunks": {
+    "bc1": {
+      "d": 55,
+      "phrase": "I'll see how it goes.",
+      "meaning": "Wait to see what happens before deciding.",
+      "when": "Wait to see what happens before deciding.",
+      "everyday": "I'll see how it goes at the picnic.",
+      "tech": "I'll see how it goes with the trial release.",
+      "pattern": "I'll see how + subject + goes",
+      "ex": "I'll see how it goes with the trial release.",
+      "trap": "Use goes with it; this postpones a judgment, not a promise."
+    },
+    "bc2": {
+      "d": 55,
+      "phrase": "Let's keep our options open.",
+      "meaning": "Avoid committing to one choice too soon.",
+      "when": "Avoid committing to one choice too soon.",
+      "everyday": "Let's keep our options open if it rains.",
+      "tech": "Let's keep our options open until testing is complete.",
+      "pattern": "keep + possessive + options open",
+      "ex": "Let's keep our options open until testing is complete.",
+      "trap": "Options is normally plural."
+    },
+    "bc3": {
+      "d": 55,
+      "phrase": "I'm counting on...",
+      "meaning": "Rely on someone or expect something to happen.",
+      "when": "Rely on someone or expect something to happen.",
+      "everyday": "I'm counting on good weather.",
+      "tech": "I'm counting on the backup team to help.",
+      "pattern": "be counting on + noun or person + to-infinitive",
+      "ex": "I'm counting on the backup team to help.",
+      "trap": "Use on, not with."
+    }
+  },
+  "foundation": {
+    "title": "Future contrasts: intentions, arrangements and decisions",
+    "rule": "Definition: English uses different future forms depending on what the speaker means.\\nFormula: will + base verb; am/is/are going to + base verb; am/is/are + verb-ing for arranged events.\\nAffirmative: I'm going to bring fruit (intention). I'm meeting Mia at noon (arrangement). I'll bring extra cups (decision now).\\nNegative: We aren't going to cancel. I won't drive if the roads are unsafe.\\nQuestion: Are you meeting them at noon? What will you do if it rains?\\nContrast: The clouds are dark; it's going to rain (evidence). I think it'll clear up (prediction). Both future forms may be possible with different emphasis.\\nCommon errors: I'll to bring → I'll bring. She going to come → She's going to come. Did you arranged it? → Did you arrange it?\\nEveryday: We're meeting at the park at 12:30. Work: We're going to test the change before launch; I'll call the team now.\\nPractical review: say the exact picnic date and time, review a past question and a past event, and produce five independent sentences before checking the formula.",
+    "qs": [
+      "I have already decided: I ___ (going to / will) bring sandwiches.",
+      "The phone rings. I decide now: I ___ answer it.",
+      "We have a fixed booking. We ___ (meet) at noon.",
+      "She isn't going to ___ (cancel) it.",
+      "Did you ___ (book) a table?",
+      "Last week we ___ (go) to the park.",
+      "The picnic is arranged for 12:30. Say the time aloud."
+    ],
+    "ans": [
+      "am going to",
+      "will",
+      "are meeting",
+      "cancel",
+      "book",
+      "went",
+      "Half past twelve (or twelve thirty)."
+    ]
+  },
+  "focus_drill": [
+    "I'm going to bring sandwiches on Saturday.",
+    [
+      [
+        "sandwiches",
+        "fruit"
+      ],
+      [
+        "Saturday",
+        "Sunday"
+      ],
+      [
+        "I'm",
+        "We're",
+        "Change the subject and auxiliary together."
+      ],
+      [
+        "We're going to bring fruit on Sunday.",
+        "We're meeting at the park on Sunday."
+      ],
+      [
+        "We're meeting at the park on Sunday.",
+        "We'll meet indoors if it rains."
+      ]
+    ]
+  ]
+}
