@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 59,
+    "date": "2026-12-26",
+    "theme": "Subject changes — coordinate a shared holiday rental",
+    "micro": "grammar59",
+    "scenario_type": "everyday",
+    "small": "Unprepared Speaking — minutes 0–5: If you could borrow one useful item for a weekend away, what would it be? Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "Unprepared Speaking: 0–5 minutes warm-up. 5–30 minutes: spontaneous scenario. Optional Methods Lab replaces the main practice: 5–15 selected method, 15–30 independent scenario. 30–35 feedback and retry. You and several friends are sharing a holiday rental. Without preparing a script, agree on who brings supplies, who pays, and what happens when one person changes their plans. Ask the host about rules. The partner introduces unexpected changes to the group size and arrival time. Respond without a script. Recover from blank moments using paraphrase or a thinking phrase, then continue. Make sure the subject and verb agree whenever responsibility changes hands. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Consolidate up to three actual issues at the end, preserve meaning and voice, distinguish style and uncertain transcription, then retry.",
+    "writing": "Write two to four sentences assigning responsibilities for a holiday rental; rewrite one with a plural subject and another perspective if time allows.",
+    "chunks": [
+      "bg1",
+      "bg2",
+      "bg3",
+      "bf3",
+      "bd2",
+      "az3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Unprepared Speaking; Essential construction, week 5, level 2. 90 minutes: 15/15/20/35/5. Reviews from days 58, 56, 52. ",
+    "noticing": "I'll chip in for the groceries. Let's split it evenly. Ben is off the hook for cleaning. We can make do with one car if someone gets held up. Let's hold off on booking another one until we know.",
+    "story": "Tell an original short story about coordinate a shared holiday rental using two chunks; then recall three expressions with cards hidden.",
+    "recovery": "If a word is missing, describe its purpose or give an example, then continue the same thought.",
+    "soloQuestions": [
+      "0–5 min: If you could borrow one useful item for a weekend away, what would it be?",
+      " 5–30 minutes: spontaneous scenario. Respond without a script. Recover from blank moments using paraphrase or a thinking phrase, then continue. Make sure the subject and verb agree whenever responsibility changes hands. Optional lab: 10 minutes selected method and 15 minutes scenario instead.",
+      "Who brings the keys and who pays the deposit?",
+      "Two friends join at the last minute. How does your plan change?",
+      "The host was unavailable yesterday. What did you ask, and what will you do next?",
+      "30–35 min: listen back, identify up to three actual issues, and retry."
+    ],
+    "writingCheck": "Adjust the main verb or auxiliary to the new subject; keep the base verb after does, did and will.",
+    "ambiguity": {
+      "sentence": "One friend dropped out, but the remaining guests can still cover the rent.",
+      "expression": "dropped out",
+      "gist_question": "Is everyone still joining the trip?",
+      "plain_english": "Stopped participating in the plan.",
+      "context_clue": "Remaining guests indicates someone is no longer taking part.",
+      "gist_answer": "No, one friend is no longer joining."
+    }
+  },
+  "new_chunks": {
+    "bg1": {
+      "d": 59,
+      "phrase": "I'll chip in for...",
+      "meaning": "Contribute a share of the cost.",
+      "when": "Contribute a share of the cost.",
+      "everyday": "I'll chip in for the groceries.",
+      "tech": "I'll chip in for the team lunch.",
+      "pattern": "chip in for + cost or item",
+      "ex": "I'll chip in for the team lunch.",
+      "trap": "Use for before the shared expense."
+    },
+    "bg2": {
+      "d": 59,
+      "phrase": "... is off the hook.",
+      "meaning": "Someone is no longer responsible for a task or obligation.",
+      "when": "Someone is no longer responsible for a task or obligation.",
+      "everyday": "Ben is off the hook for cleaning.",
+      "tech": "The on-call engineer is off the hook once the handover is accepted.",
+      "pattern": "be off the hook (for + noun or -ing)",
+      "ex": "The on-call engineer is off the hook once the handover is accepted.",
+      "trap": "Informal; distinguish relief from simply being unavailable."
+    },
+    "bg3": {
+      "d": 59,
+      "phrase": "Let's split it evenly.",
+      "meaning": "Suggest dividing something into equal shares.",
+      "when": "Suggest dividing something into equal shares.",
+      "everyday": "Let's split it evenly between the four of us.",
+      "tech": "Let's split it evenly between the two teams.",
+      "pattern": "split + object + evenly",
+      "ex": "Let's split it evenly between the two teams.",
+      "trap": "Evenly means equal shares, not necessarily equal effort."
+    }
+  },
+  "foundation": {
+    "title": "Subject changes: agreement and auxiliaries",
+    "rule": "Definition: When the subject changes, check whether the verb or auxiliary must change too.\\nFormula: I/you/we/they + base verb; he/she/it + verb-s; am/is/are agree with the subject; do/does + base verb; past was/were; did and will + base verb for all subjects.\\nAffirmative: I bring towels. She brings towels. They bring towels.\\nNegative: She doesn't bring towels. They don't bring towels. He didn't bring towels yesterday.\\nQuestion: Does she bring towels? Do they bring towels? Are they ready? Was he late?\\nContrast: She is responsible for the keys. They are responsible for the keys. Yesterday she was responsible; they were responsible last week.\\nCommon errors: They brings → They bring. Does she brings? → Does she bring? We was → We were. She will brings → She will bring.\\nEveryday: He pays the deposit; we pay for food. Work: One worker handles the request; two workers handle requests.\\nPractical review: say the price per guest and the arrival time, then create six independent sentences or questions with different subjects and temporal contexts before checking the formula.",
+    "qs": [
+      "He ___ (bring) the keys.",
+      "They ___ (bring) the towels.",
+      "___ she pay the deposit?",
+      "Does she ___ (need) a receipt?",
+      "We ___ (be) late yesterday.",
+      "Did he ___ (call) you?",
+      "She will ___ (bring) food.",
+      "Change to they: She is responsible for cleaning."
+    ],
+    "ans": [
+      "brings",
+      "bring",
+      "Does",
+      "need",
+      "were",
+      "call",
+      "bring",
+      "They are responsible for cleaning."
+    ]
+  },
+  "focus_drill": [
+    "She brings the towels each time.",
+    [
+      [
+        "the towels",
+        "the keys"
+      ],
+      [
+        "She brings",
+        "They bring",
+        "Change the subject and verb together."
+      ],
+      [
+        "They bring the keys each time.",
+        "They brought the keys yesterday."
+      ],
+      [
+        "They brought the keys yesterday.",
+        "Did they bring the keys yesterday?"
+      ],
+      [
+        "Did they bring the keys yesterday?",
+        "Will she bring the keys tomorrow?"
+      ]
+    ]
+  ]
+}
