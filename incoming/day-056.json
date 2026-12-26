@@ -1,0 +1,125 @@
+{
+  "lesson": {
+    "day": 56,
+    "date": "2026-12-23",
+    "theme": "Cumulative checkpoint — organise a weekend repair café",
+    "micro": "grammar56",
+    "scenario_type": "everyday",
+    "small": "Find Another Way — minutes 0–5: Which household object would you repair rather than replace, and why? Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "Find Another Way: 0–5 minutes warm-up. 5–30 minutes: spontaneous scenario. Optional Methods Lab replaces the main practice: 5–15 selected method, 15–30 independent scenario. 30–35 feedback and retry. Organise a community repair café with a volunteer. Explain how it usually works, describe a previous event, and make a plan for next weekend. A visitor arrives with an unfamiliar tool; describe its purpose and negotiate a safe alternative. If a word is missing, describe its category, purpose or appearance; invite your partner to guess only after you finish. At the checkpoint, identify which chunks you retrieved unaided versus recognised; practise three original variations. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Consolidate up to three actual issues at the end, preserve meaning and voice, distinguish style and uncertain transcription, then retry.",
+    "writing": "Write two to four sentences comparing a previous repair event with next weekend's plan; rewrite one as a question.",
+    "chunks": [
+      "bd1",
+      "bd2",
+      "bd3",
+      "bc2",
+      "ba1",
+      "aw1"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Find Another Way; Essential construction, week 4, level 2. 90 minutes: 15/15/20/35/5. Reviews from days 55, 53, 49. Temporal Switching in Drills: move from recurring repair work to a specific past event and question; explain meaning before revealing.",
+    "noticing": "I used to repair things at home. This chair is worth fixing. Could you hold this steady? We can make do with a small tool kit. Let's keep our options open; I'll make sure we have spare screws.",
+    "story": "Tell an original short story about organise a weekend repair café using two chunks; then recall three expressions with cards hidden.",
+    "recovery": "If a word is missing, describe its purpose or give an example, then continue the same thought.",
+    "soloQuestions": [
+      "0–5 min: Which household object would you repair rather than replace, and why?",
+      " 5–30 minutes: spontaneous scenario. If a word is missing, describe its category, purpose or appearance; invite your partner to guess only after you finish. At the checkpoint, identify which chunks you retrieved unaided versus recognised; practise three original variations. Optional lab: 10 minutes selected method and 15 minutes scenario instead.",
+      "How does a typical repair café work?",
+      "What went wrong at a previous event, real or fictional?",
+      "Describe an unfamiliar tool without naming it, then explain what you will do if it cannot be fixed.",
+      "30–35 min: listen back, identify up to three actual issues, and retry."
+    ],
+    "writingCheck": "Check did + base verb, was/were, present agreement and future forms.",
+    "ambiguity": {
+      "sentence": "The workshop is a shoestring operation, so volunteers bring their own tools.",
+      "expression": "shoestring operation",
+      "gist_question": "Does the workshop have a large budget?",
+      "plain_english": "An activity run with very little money.",
+      "context_clue": "Volunteers bring equipment themselves, suggesting limited funds.",
+      "gist_answer": "No, it has a small budget."
+    }
+  },
+  "new_chunks": {
+    "bd1": {
+      "d": 56,
+      "phrase": "... is worth fixing.",
+      "meaning": "Repairing something is a good use of time or money.",
+      "when": "Repairing something is a good use of time or money.",
+      "everyday": "This chair is worth fixing.",
+      "tech": "The failing test is worth fixing.",
+      "pattern": "be worth + -ing",
+      "ex": "The failing test is worth fixing.",
+      "trap": "Use fixing, not to fix."
+    },
+    "bd2": {
+      "d": 56,
+      "phrase": "We can make do with...",
+      "meaning": "Manage with what is available, even if it is not ideal.",
+      "when": "Manage with what is available, even if it is not ideal.",
+      "everyday": "We can make do with a small screwdriver.",
+      "tech": "We can make do with the current test environment.",
+      "pattern": "make do with + noun",
+      "ex": "We can make do with the current test environment.",
+      "trap": "Do not confuse make do with make something."
+    },
+    "bd3": {
+      "d": 56,
+      "phrase": "Could you hold this steady?",
+      "meaning": "Ask someone to keep something from moving.",
+      "when": "Ask someone to keep something from moving.",
+      "everyday": "Could you hold this steady while I tighten it?",
+      "tech": "Could you hold this steady while I mount the sensor?",
+      "pattern": "could + subject + hold + object + steady",
+      "ex": "Could you hold this steady while I mount the sensor?",
+      "trap": "Steady is the state of the object; no extra preposition."
+    }
+  },
+  "foundation": {
+    "title": "Cumulative checkpoint: present, past and future",
+    "rule": "Definition: Choose forms according to time and meaning, not just the time word.\\nFormula: present subject + base verb (he/she + -s); past subject + past form; did/didn't + base verb; will + base verb; be going to + base verb.\\nAffirmative: She fixes lamps every week. Yesterday she fixed a radio. Next week she's going to repair a chair.\\nNegative: He doesn't repair phones. He didn't bring pliers. He won't charge visitors.\\nQuestion: Does she fix lamps? Did she fix the radio? Is she going to repair the chair?\\nContrast: The tools were missing (state); the volunteer didn't bring them (action).\\nCommon errors: Did you fixed → Did you fix. They was → They were. She repair lamps → She repairs lamps.\\nEveryday: I used to repair bikes; now I fix furniture. Work: The service was unavailable yesterday, but it works now.\\nPractical review: say a price and a meeting date. Produce five independent sentences: present habit, past action, past negative, past question and a future plan. Check only afterward.",
+    "qs": [
+      "She ___ (fix) lamps every Saturday.",
+      "Yesterday they ___ (be) late.",
+      "Did he ___ (bring) the tools?",
+      "He didn't ___ (find) the screw.",
+      "We ___ (go) to the workshop last week.",
+      "We have already planned it: we're ___ to open at ten.",
+      "Ask about a current habit using does: she repairs chairs."
+    ],
+    "ans": [
+      "fixes",
+      "were",
+      "bring",
+      "find",
+      "went",
+      "going",
+      "Does she repair chairs?"
+    ]
+  },
+  "focus_drill": [
+    "The volunteer fixes radios every Saturday.",
+    [
+      [
+        "radios",
+        "lamps"
+      ],
+      [
+        "The volunteer fixes",
+        "The volunteers fix",
+        "Change the verb with the plural subject."
+      ],
+      [
+        "The volunteers fix lamps every Saturday.",
+        "The volunteers fixed lamps yesterday."
+      ],
+      [
+        "The volunteers fixed lamps yesterday.",
+        "Did the volunteers fix lamps yesterday?"
+      ],
+      [
+        "Did the volunteers fix lamps yesterday?",
+        "The volunteers didn't fix lamps yesterday."
+      ]
+    ]
+  ]
+}
