@@ -1,0 +1,127 @@
+{
+  "lesson": {
+    "day": 58,
+    "date": "2026-12-25",
+    "theme": "Be versus do — clarify a failed integration during an incident review",
+    "micro": "grammar58",
+    "scenario_type": "workplace",
+    "small": "4-3-2 — minutes 0–5: What is one thing in your room that is useful, and what do you use it for? Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "4-3-2: 0–5 minutes warm-up. 5–14 minutes: retell one account for 4, 3 and 2 minutes (preserve meaning, no forced speed); 14–30 minutes: unscripted scenario follow-ups. Optional Methods Lab replaces the main practice: 5–15 selected method, 15–30 independent scenario. 30–35 feedback and retry. Discuss a failed integration with a teammate. Retell the same account of the symptoms, what the team checked and what it learned. Then answer unscripted questions about the service status, normal behavior, a missed alert and the next diagnostic step. Use fictional details if necessary. Retell the same account three times with the same main facts; remove repetition rather than rushing. During follow-up, answer one unexpected question at a time. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Consolidate up to three actual issues at the end, preserve meaning and voice, distinguish style and uncertain transcription, then retry.",
+    "writing": "Write two to four sentences about an integration's status and behavior, then rewrite one statement as a question using be or do.",
+    "chunks": [
+      "bf1",
+      "bf2",
+      "bf3",
+      "be3",
+      "bc2",
+      "ay1"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "4-3-2; Essential construction, week 5, level 2. 90 minutes: 15/15/20/35/5. Reviews from days 57, 55, 51. ",
+    "noticing": "What do we know so far? The service is unresponsive, and the alert didn't come through. I learned the hard way that a restart can hide evidence. Let's keep our options open and hold off on restarting.",
+    "story": "Tell an original short story about clarify a failed integration during an incident review using two chunks; then recall three expressions with cards hidden.",
+    "recovery": "If a word is missing, describe its purpose or give an example, then continue the same thought.",
+    "soloQuestions": [
+      "0–5 min: What is one thing in your room that is useful, and what do you use it for?",
+      " 5–14 minutes: retell one account for 4, 3 and 2 minutes (preserve meaning, no forced speed); 14–30 minutes: unscripted scenario follow-ups. Retell the same account three times with the same main facts; remove repetition rather than rushing. During follow-up, answer one unexpected question at a time. Optional lab: 10 minutes selected method and 15 minutes scenario instead.",
+      "What was the problem, and what did the team do?",
+      "Retell that same account for 4, 3 and 2 minutes, retaining the main facts.",
+      "Is the service available now? Does it process new requests? What did the alert system miss?",
+      "30–35 min: listen back, identify up to three actual issues, and retry."
+    ],
+    "writingCheck": "Use be for state or identity, and do/does/did for questions and negatives with ordinary action verbs.",
+    "ambiguity": {
+      "sentence": "The team is flying blind because the dashboard is not receiving metrics.",
+      "expression": "flying blind",
+      "gist_question": "Does the team have enough monitoring information?",
+      "plain_english": "Acting without the information needed to see what is happening.",
+      "context_clue": "The missing dashboard metrics explain the lack of visibility.",
+      "gist_answer": "No."
+    }
+  },
+  "new_chunks": {
+    "bf1": {
+      "d": 58,
+      "phrase": "... is unresponsive.",
+      "meaning": "Something does not react or reply.",
+      "when": "Something does not react or reply.",
+      "everyday": "My phone is unresponsive.",
+      "tech": "The downstream service is unresponsive.",
+      "pattern": "be + unresponsive",
+      "ex": "The downstream service is unresponsive.",
+      "trap": "Use is/are with the adjective."
+    },
+    "bf2": {
+      "d": 58,
+      "phrase": "What do we know so far?",
+      "meaning": "Ask for facts established up to the present moment.",
+      "when": "Ask for facts established up to the present moment.",
+      "everyday": "What do we know so far about the missing bag?",
+      "tech": "What do we know so far about the incident?",
+      "pattern": "what + do + subject + know + so far",
+      "ex": "What do we know so far about the incident?",
+      "trap": "Do not add are before know."
+    },
+    "bf3": {
+      "d": 58,
+      "phrase": "Let's hold off on...",
+      "meaning": "Delay an action until more information is available.",
+      "when": "Delay an action until more information is available.",
+      "everyday": "Let's hold off on buying a new phone.",
+      "tech": "Let's hold off on restarting the service.",
+      "pattern": "hold off on + noun or -ing",
+      "ex": "Let's hold off on restarting the service.",
+      "trap": "Use on restarting, not on to restart."
+    }
+  },
+  "foundation": {
+    "title": "Be versus do: states and actions",
+    "rule": "Definition: Use be to describe identity, condition or location. Use do/does/did to make questions and negatives with ordinary verbs.\\nFormula: subject + am/is/are/was/were + complement; do/does/did + subject + base verb?\\nAffirmative: The service is slow. It processes messages. The service was slow yesterday.\\nNegative: It isn't available. It doesn't process messages. It didn't send an alert.\\nQuestion: Is it available? Does it process messages? Was the queue full? Did it send an alert?\\nContrast: Is the server ready? asks about a state. Does the server accept requests? asks about behavior. Be can also be an auxiliary: Is it running?\\nCommon errors: Does it is ready? → Is it ready? Is it process messages? → Does it process messages? Did it sent? → Did it send?\\nEveryday: Are you tired? Do you work today? Work: Was the endpoint down? Did the endpoint return errors?\\nPractical review: read a response code and a timestamp aloud. Produce six independent statements/questions, mixing present and past, state and action.",
+    "qs": [
+      "___ the service online?",
+      "___ it accept requests?",
+      "___ the workers ready?",
+      "___ the server down yesterday?",
+      "___ the team restart it yesterday?",
+      "It didn't ___ (send) an alert.",
+      "The workers ___ (be) not available yesterday.",
+      "Turn into a question: It processes messages."
+    ],
+    "ans": [
+      "Is",
+      "Does",
+      "Are",
+      "Was",
+      "Did",
+      "send",
+      "were",
+      "Does it process messages?"
+    ]
+  },
+  "focus_drill": [
+    "The service is available now.",
+    [
+      [
+        "available",
+        "unresponsive"
+      ],
+      [
+        "The service is",
+        "The services are",
+        "Change the subject and be together."
+      ],
+      [
+        "The services are unresponsive now.",
+        "Were the services unresponsive yesterday?"
+      ],
+      [
+        "Were the services unresponsive yesterday?",
+        "Did the services accept requests yesterday?"
+      ],
+      [
+        "Did the services accept requests yesterday?",
+        "The services didn't accept requests yesterday."
+      ]
+    ]
+  ]
+}
