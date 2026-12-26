@@ -1,0 +1,125 @@
+{
+  "lesson": {
+    "day": 57,
+    "date": "2026-12-24",
+    "theme": "Mixed present and past — explain a technical decision in an interview",
+    "micro": "grammar57",
+    "scenario_type": "interview",
+    "small": "Think in English — minutes 0–5: What are you doing right now, and what did you do before starting this lesson? Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "Think in English: 0–5 minutes warm-up. 5–30 minutes: spontaneous scenario. Optional Methods Lab replaces the main practice: 5–15 selected method, 15–30 independent scenario. 30–35 feedback and retry. In a technical interview, explain how you choose between a synchronous API call and asynchronous messaging. Describe your current decision process and a specific past example, real or hypothetical; explain what you learned. The interviewer challenges your assumptions about latency and retries. Narrate your immediate actions or thoughts aloud before answering; do not prepare a translation. Follow the interviewer's natural shifts between past experience, current practice and future plans without announcing a tense. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Consolidate up to three actual issues at the end, preserve meaning and voice, distinguish style and uncertain transcription, then retry.",
+    "writing": "Write two to four sentences about a previous communication design decision and how you approach similar decisions now; rewrite one using a present habit.",
+    "chunks": [
+      "be1",
+      "be2",
+      "be3",
+      "bd2",
+      "bb3",
+      "ax2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Think in English; Essential construction, week 5, level 2. 90 minutes: 15/15/20/35/5. Reviews from days 56, 54, 50. Temporal Conversation in Speaking: move naturally between current decision-making, past evidence and future intentions.",
+    "noticing": "I draw on previous incident reviews. I didn't realize that one service had strict time limits. I learned the hard way that retries need limits. We can make do with the existing infrastructure, but let's allow for delays. It boils down to the caller's requirements.",
+    "story": "Tell an original short story about explain a technical decision in an interview using two chunks; then recall three expressions with cards hidden.",
+    "recovery": "If a word is missing, describe its purpose or give an example, then continue the same thought.",
+    "soloQuestions": [
+      "0–5 min: What are you doing right now, and what did you do before starting this lesson?",
+      " 5–30 minutes: spontaneous scenario. Narrate your immediate actions or thoughts aloud before answering; do not prepare a translation. Follow the interviewer's natural shifts between past experience, current practice and future plans without announcing a tense. Optional lab: 10 minutes selected method and 15 minutes scenario instead.",
+      "How do you normally choose between synchronous and asynchronous processing?",
+      "Describe one particular decision you made or a realistic fictional example. What happened?",
+      "A caller needs an immediate answer but the dependency is unreliable. How would you respond?",
+      "30–35 min: listen back, identify up to three actual issues, and retry."
+    ],
+    "writingCheck": "Use the simple past for a finished example, simple present for a habitual approach, and did + base verb for a past question.",
+    "ambiguity": {
+      "sentence": "A queue can absorb a burst of requests without making every caller wait for processing.",
+      "expression": "absorb a burst",
+      "gist_question": "Can a queue help when many requests arrive suddenly?",
+      "plain_english": "Temporarily handle a sudden increase.",
+      "context_clue": "Many requests and without making every caller wait suggest buffering.",
+      "gist_answer": "Yes, if the design can accept delayed processing."
+    }
+  },
+  "new_chunks": {
+    "be1": {
+      "d": 57,
+      "phrase": "I draw on...",
+      "meaning": "Use knowledge or experience as a resource.",
+      "when": "Use knowledge or experience as a resource.",
+      "everyday": "I draw on advice from friends.",
+      "tech": "I draw on previous incident reviews.",
+      "pattern": "draw on + noun",
+      "ex": "I draw on previous incident reviews.",
+      "trap": "Use on before the resource."
+    },
+    "be2": {
+      "d": 57,
+      "phrase": "... boils down to...",
+      "meaning": "Identify the essential factor in a complicated situation.",
+      "when": "Identify the essential factor in a complicated situation.",
+      "everyday": "It boils down to how much time we have.",
+      "tech": "The choice boils down to response-time requirements.",
+      "pattern": "subject + boil(s) down to + noun or clause",
+      "ex": "The choice boils down to response-time requirements.",
+      "trap": "Use boils with a singular subject."
+    },
+    "be3": {
+      "d": 57,
+      "phrase": "I learned the hard way that...",
+      "meaning": "Say you learned something through an unpleasant or difficult experience.",
+      "when": "Say you learned something through an unpleasant or difficult experience.",
+      "everyday": "I learned the hard way that cheap shoes can hurt.",
+      "tech": "I learned the hard way that retries need limits.",
+      "pattern": "learned the hard way that + clause",
+      "ex": "I learned the hard way that retries need limits.",
+      "trap": "Use a complete clause after that."
+    }
+  },
+  "foundation": {
+    "title": "Mixed present and past: current practice versus specific experience",
+    "rule": "Definition: Simple present explains routines and general principles; simple past narrates finished events.\\nFormula: I/we/they + base verb; he/she + verb-s; past uses the past form; do/does/did + base verb in questions and negatives.\\nAffirmative: We use queues when delays are acceptable. Last year we used a queue for a report.\\nNegative: She doesn't use queues for every task. We didn't use one for the payment response.\\nQuestion: How do you decide? Why did you choose a queue?\\nContrast: The response was slow yesterday (state); we changed the design (event). Now it responds faster (current fact).\\nCommon errors: I didn't chose → I didn't choose. He decide → He decides. We was → We were.\\nEveryday: I take the bus now; yesterday I drove. Work: We test failures before release; last time we found a timeout.\\nPractical review: say a latency figure in milliseconds and percentage aloud. Produce six independent sentences using present practice, past example, a past negative, a question, a future decision and a contrast.",
+    "qs": [
+      "Our team usually ___ (choose) the simplest design.",
+      "Yesterday we ___ (choose) a queue.",
+      "We didn't ___ (choose) a cache.",
+      "Why ___ you choose a queue last year?",
+      "The results ___ (be) different yesterday.",
+      "She ___ (not use) a queue for every request.",
+      "We have already decided: we ___ (going to) test retries tomorrow."
+    ],
+    "ans": [
+      "chooses",
+      "chose",
+      "choose",
+      "did",
+      "were",
+      "doesn't use",
+      "are going to"
+    ]
+  },
+  "focus_drill": [
+    "We use a queue for reports.",
+    [
+      [
+        "reports",
+        "notifications"
+      ],
+      [
+        "We use",
+        "She uses",
+        "Change the subject and present verb together."
+      ],
+      [
+        "She uses a queue for notifications.",
+        "She used a queue for notifications last year."
+      ],
+      [
+        "She used a queue for notifications last year.",
+        "Did she use a queue for notifications last year?"
+      ],
+      [
+        "Did she use a queue for notifications last year?",
+        "She didn't use a queue for notifications last year."
+      ]
+    ]
+  ]
+}
