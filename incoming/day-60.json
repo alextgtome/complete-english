@@ -1,0 +1,119 @@
+{
+  "lesson": {
+    "day": 60,
+    "date": "2026-12-27",
+    "theme": "Question word order — clarify requirements in a system design interview",
+    "micro": "grammar60",
+    "scenario_type": "interview",
+    "small": "Real-Life Simulation — minutes 0–5: What did you buy the last time you visited a market? Give a truthful answer and one detail. Wait for explicit completion.",
+    "scenario": "Real-Life Simulation: Minutes 0–5 warm-up; 5–30 spontaneous scenario; 30–35 feedback and retry. Optional Methods Lab replaces main practice with 5–15 selected method and 15–30 independent scenario. Interview for a role designing a booking service. Ask about peak demand, cancellation rules and consistency. Explain your design after clarifying requirements. Unexpected change: bookings must work across time zones. Ask one question at a time and wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Keep learner airtime high. Consolidate up to three observed issues, distinguish style and uncertain transcription, then retry.",
+    "writing": "Write two to four sentences about booking requirements. Rewrite one statement as a direct question.",
+    "chunks": [
+      "bh1",
+      "bh2",
+      "bh3",
+      "bg3",
+      "be2",
+      "ba1"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Real-Life Simulation; Essential construction, week 5, level 2. 90 minutes: 15/15/20/35/5. Guided oral drills: 7 lexical, 7 grammatical, 6 mixed; attempt aloud before revealing answers.",
+    "noticing": "What would count as a successful booking? Where do we stand on cancellation rules? How come the test passed yesterday? The problem boils down to consistency. Let's split it evenly across two teams. I'll make sure we clarify the requirements.",
+    "story": "Tell an original short account of a requirements discussion using two chunks. Hide the cards and recall three expressions.",
+    "recovery": "Describe a missing word by its purpose or category and continue without restarting.",
+    "soloQuestions": [
+      "0–5 minutes: record an answer to: What did you buy the last time you visited a market?",
+      "5–30 minutes: record both sides of this scenario without a script: Interview for a role designing a booking service. Ask about peak demand, cancellation rules and consistency. Explain your design after clarifying requirements. Unexpected change: bookings must work across time zones. Optional lab: 10 minutes selected method and 15 minutes independent scenario instead.",
+      "30–35 minutes: listen back, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "Will they test it tomorrow?",
+    "ambiguity": {
+      "sentence": "The interviewer gave me some leeway, so I could choose either database.",
+      "expression": "leeway",
+      "gist_question": "Could the candidate choose a database?",
+      "plain_english": "Freedom to make a choice.",
+      "context_clue": "Either database indicates flexibility.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "bh1": {
+      "d": 60,
+      "phrase": "What would count as...?",
+      "meaning": "Ask what qualifies as a particular result.",
+      "when": "Ask what qualifies as a particular result.",
+      "everyday": "What would count as a good deal?",
+      "tech": "What would count as a successful booking?",
+      "pattern": "What would count as + noun?",
+      "ex": "What would count as a successful booking?",
+      "trap": "Use count, not counts, after would."
+    },
+    "bh2": {
+      "d": 60,
+      "phrase": "Where do we stand on...?",
+      "meaning": "Ask about the current position on an issue.",
+      "when": "Ask about the current position on an issue.",
+      "everyday": "Where do we stand on the holiday plans?",
+      "tech": "Where do we stand on cancellation rules?",
+      "pattern": "Where do we stand on + noun?",
+      "ex": "Where do we stand on cancellation rules?",
+      "trap": "Use on before the issue."
+    },
+    "bh3": {
+      "d": 60,
+      "phrase": "How come...?",
+      "meaning": "Informally ask why something is true.",
+      "when": "Informally ask why something is true.",
+      "everyday": "How come the shop is closed?",
+      "tech": "How come the test passed yesterday?",
+      "pattern": "How come + subject + verb?",
+      "ex": "How come the test passed yesterday?",
+      "trap": "Use statement order after how come."
+    }
+  },
+  "foundation": {
+    "title": "Question word order",
+    "rule": "Definition: Direct questions normally place the auxiliary before the subject.\nFormula: WH word + auxiliary + subject + base verb? With be: WH word + be + subject?\nAffirmative: The service handles bookings.\nQuestion: How does the service handle bookings? Where are the records?\nContrast: Who handles bookings? Subject questions need no do. How come the service is slow? Informal how come uses statement order.\nCommon errors: Where you did go? → Where did you go? What does it handles? → What does it handle?\nEveryday: Where did you buy it? Work: What will the service return?\nPractical review: Before checking the formula, say six original questions about present responsibilities, past decisions and future plans.",
+    "qs": [
+      "Where ___ you go yesterday?",
+      "What does it ___ (return)?",
+      "Where ___ the records now?",
+      "Who ___ (handle) bookings?",
+      "Correct: Where you did go?",
+      "Correct: What does it handles?",
+      "How come the shop ___ (be) closed now?",
+      "Change to a question: They will test it tomorrow."
+    ],
+    "ans": [
+      "did",
+      "return",
+      "are",
+      "handles",
+      "Where did you go?",
+      "What does it handle?",
+      "is",
+      "Will they test it tomorrow?"
+    ]
+  },
+  "focus_drill": [
+    "Where do we store the records now?",
+    [
+      [
+        "the records",
+        "the bookings"
+      ],
+      [
+        "we",
+        "they"
+      ],
+      [
+        "Where do they store the bookings now?",
+        "Where did they store the bookings yesterday?"
+      ],
+      [
+        "Where did they store the bookings yesterday?",
+        "Where will they store the bookings tomorrow?"
+      ]
+    ]
+  ]
+}
