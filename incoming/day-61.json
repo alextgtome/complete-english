@@ -1,0 +1,119 @@
+{
+  "lesson": {
+    "day": 61,
+    "date": "2026-12-28",
+    "theme": "Future questions and negatives — negotiate a monitoring change with a teammate",
+    "micro": "grammar61",
+    "scenario_type": "workplace",
+    "small": "Fluency Checkpoint — minutes 0–5: What will you do if your usual bus does not arrive? Give a truthful answer and one detail. Wait for explicit completion.",
+    "scenario": "Fluency Checkpoint: Minutes 0–5 warm-up; 5–30 spontaneous scenario; 30–35 feedback and retry. Optional Methods Lab replaces main practice with 5–15 selected method and 15–30 independent scenario. Discuss a monitoring change with a teammate. Ask whether the team will add alerts, explain what it will not change, and clarify existing plans. Unexpected change: the alerting budget is reduced. Combine paraphrasing, thinking phrases and independent retrieval. Ask one question at a time and wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Keep learner airtime high. Consolidate up to three observed issues, distinguish style and uncertain transcription, then retry.",
+    "writing": "Write two to four sentences about a monitoring plan. Rewrite one future statement as a negative or question.",
+    "chunks": [
+      "bi1",
+      "bi2",
+      "bi3",
+      "bh1",
+      "bf3",
+      "bb3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Fluency Checkpoint; Essential construction, week 5, level 2. 90 minutes: 15/15/20/35/5. Guided oral drills: 7 lexical, 7 grammatical, 6 mixed; attempt aloud before revealing answers.",
+    "noticing": "We won't rule out a second alert channel. Will that get in the way of the rollout? We're not going ahead with the redesign. What would count as a useful alert? Let's hold off on changes and allow for delays.",
+    "story": "Tell an original short account of a monitoring decision using two chunks. Hide the cards and recall three expressions.",
+    "recovery": "Describe a missing word by its purpose or category and continue without restarting.",
+    "soloQuestions": [
+      "0–5 minutes: record an answer to: What will you do if your usual bus does not arrive?",
+      "5–30 minutes: record both sides of this scenario without a script: Discuss a monitoring change with a teammate. Ask whether the team will add alerts, explain what it will not change, and clarify existing plans. Unexpected change: the alerting budget is reduced. Combine paraphrasing, thinking phrases and independent retrieval. Optional lab: 10 minutes selected method and 15 minutes independent scenario instead.",
+      "30–35 minutes: listen back, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "She won't join.",
+    "ambiguity": {
+      "sentence": "The new alert is a double-edged sword: it catches errors but may wake people unnecessarily.",
+      "expression": "double-edged sword",
+      "gist_question": "Does the alert have both benefits and drawbacks?",
+      "plain_english": "Something with advantages and disadvantages.",
+      "context_clue": "Catches errors but may wake people contrasts two effects.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "bi1": {
+      "d": 61,
+      "phrase": "We won't rule out...",
+      "meaning": "Keep an option available for consideration.",
+      "when": "Keep an option available for consideration.",
+      "everyday": "We won't rule out a weekend trip.",
+      "tech": "We won't rule out a second alert channel.",
+      "pattern": "won't rule out + noun or -ing",
+      "ex": "We won't rule out a second alert channel.",
+      "trap": "Use rule, not ruled, after won't."
+    },
+    "bi2": {
+      "d": 61,
+      "phrase": "Will that get in the way of...?",
+      "meaning": "Ask whether something will obstruct an activity.",
+      "when": "Ask whether something will obstruct an activity.",
+      "everyday": "Will that get in the way of dinner?",
+      "tech": "Will that get in the way of the rollout?",
+      "pattern": "Will + subject + get in the way of + noun or -ing?",
+      "ex": "Will that get in the way of the rollout?",
+      "trap": "Use of before the affected activity."
+    },
+    "bi3": {
+      "d": 61,
+      "phrase": "We're not going ahead with...",
+      "meaning": "Say that a planned action will not proceed.",
+      "when": "Say that a planned action will not proceed.",
+      "everyday": "We're not going ahead with the party.",
+      "tech": "We're not going ahead with the dashboard redesign.",
+      "pattern": "be + not going ahead with + noun",
+      "ex": "We're not going ahead with the dashboard redesign.",
+      "trap": "Going ahead with means proceeding, not moving physically."
+    }
+  },
+  "foundation": {
+    "title": "Future questions and negatives",
+    "rule": "Definition: Ask about future decisions with will and future intentions with be going to.\nFormula: Will + subject + base verb? Subject + won't + base verb. Am/Is/Are + subject + going to + base verb? Subject + be + not going to + base verb.\nAffirmative: We will add an alert. We are going to test it.\nNegative: We won't add an alert. We aren't going to test it today.\nQuestion: Will you add an alert? Are you going to test it?\nContrast: Did you test it yesterday? Do you test it regularly?\nCommon errors: Will you to test? → Will you test? We won't added it → We won't add it.\nEveryday: Are you going to cook? Work: Will the alert reach the team?\nPractical review: Produce six original statements and questions across past, present and future before checking the formula.",
+    "qs": [
+      "Will she ___ (send) it?",
+      "We ___ (will not) change it.",
+      "___ they going to test it?",
+      "He isn't going to ___ (call).",
+      "Correct: Will you to go?",
+      "Correct: We won't added it.",
+      "___ you test it yesterday?",
+      "Change to a negative: She will join."
+    ],
+    "ans": [
+      "send",
+      "won't",
+      "Are",
+      "call",
+      "Will you go?",
+      "We won't add it.",
+      "Did",
+      "She won't join."
+    ]
+  },
+  "focus_drill": [
+    "We will test the alert tomorrow.",
+    [
+      [
+        "the alert",
+        "the dashboard"
+      ],
+      [
+        "We will",
+        "She will"
+      ],
+      [
+        "She will test the dashboard tomorrow.",
+        "Will she test the dashboard tomorrow?"
+      ],
+      [
+        "Will she test the dashboard tomorrow?",
+        "She won't test the dashboard tomorrow."
+      ]
+    ]
+  ]
+}
