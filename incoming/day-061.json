@@ -1,0 +1,119 @@
+{
+  "lesson": {
+    "day": 61,
+    "date": "2026-12-28",
+    "theme": "Future questions and negatives — negotiate a monitoring change with a teammate",
+    "micro": "grammar61",
+    "scenario_type": "workplace",
+    "small": "Fluency Checkpoint, minutes 0–5: What would you do with an unexpected free afternoon? Give a truthful answer and one detail. Wait for explicit completion.",
+    "scenario": "Fluency Checkpoint: minutes 5–30, negotiate a monitoring change with a teammate. What if the alert wakes the wrong team? Combine paraphrasing and independent retrieval; review actual errors. Optional Methods Lab replaces minutes 5–30 with 10 minutes method practice and 15 minutes independent scenario. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Minutes 30–35: correct up to three observed issues and retry; treat uncertain transcription cautiously.",
+    "writing": "Write two to four sentences about the scenario and rewrite one from a different time perspective.",
+    "chunks": [
+      "bi1",
+      "bi2",
+      "bi3",
+      "bh1",
+      "bf3",
+      "bb3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction, week 5, level 2. Fluency Checkpoint. 90 minutes: 15/15/20/35/5. Chunk reviews from days 60, 58, 54.",
+    "noticing": "We won't rule out a later train. Will that get in the way of dinner? We're not going ahead with the trip. What would count as...? Let's hold off on... Let's allow for...",
+    "story": "Tell a short original story about the situation in today's scenario. Use two target chunks and recall three with cards hidden.",
+    "recovery": "Describe an unknown word by purpose or example and continue.",
+    "soloQuestions": [
+      "0–5 minutes: record an answer about a free afternoon.",
+      "5–30 minutes: record both sides of a conversation as you negotiate a monitoring change with a teammate. What if the alert wakes the wrong team? Change the time perspective naturally.",
+      "30–35 minutes: listen, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "Will + subject + base verb? Subject + won't + base verb. For plans use be + not + going to + base verb. She isn't going to test it contrasts with a spontaneous decision not to test.",
+    "ambiguity": {
+      "sentence": "The plan hit a snag when the venue closed unexpectedly.",
+      "expression": "hit a snag",
+      "gist_question": "Did the plan encounter a problem?",
+      "plain_english": "Encountered an unexpected difficulty.",
+      "context_clue": "The venue closed unexpectedly.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "bi1": {
+      "d": 61,
+      "phrase": "We won't rule out...",
+      "meaning": "Keep an option available.",
+      "when": "Keep an option available.",
+      "everyday": "We won't rule out a later train.",
+      "tech": "We won't rule out a rollback.",
+      "pattern": "We won't rule out + noun or clause",
+      "ex": "We won't rule out a rollback.",
+      "trap": "Use the expression in a complete sentence and preserve its intended meaning."
+    },
+    "bi2": {
+      "d": 61,
+      "phrase": "Will that get in the way of...?",
+      "meaning": "Ask whether something will obstruct another activity.",
+      "when": "Ask whether something will obstruct another activity.",
+      "everyday": "Will that get in the way of dinner?",
+      "tech": "Will that get in the way of testing?",
+      "pattern": "Will that get in the way of + noun or clause?",
+      "ex": "Will that get in the way of testing?",
+      "trap": "Check the auxiliary and main verb form when changing tense."
+    },
+    "bi3": {
+      "d": 61,
+      "phrase": "We're not going ahead with...",
+      "meaning": "Say a proposed action will not proceed.",
+      "when": "Say a proposed action will not proceed.",
+      "everyday": "We're not going ahead with the trip.",
+      "tech": "We're not going ahead with the alert change.",
+      "pattern": "We're not going ahead with + noun or clause",
+      "ex": "We're not going ahead with the alert change.",
+      "trap": "Keep the expression's natural word order."
+    }
+  },
+  "foundation": {
+    "title": "Future questions and negatives",
+    "rule": "Definition: Future questions and negatives helps you communicate clearly in everyday and professional situations.\nFormula: Will + subject + base verb? Subject + won't + base verb. For plans use be + not + going to + base verb.\nAffirmative: Will she test it?\nNegative or contrast: She won't test it.\nQuestion: Is she going to test it?\nContrast: She isn't going to test it contrasts with a spontaneous decision not to test.\nCommon errors: Will she tests it? → Will she test it?\nEveryday: We won't rule out a later train. Work: We won't rule out a rollback.\nPractical review: Produce six original sentences across present, past and future before checking the formula. Say a time and a price aloud.",
+    "qs": [
+      "Say a correct version: Will she tests it?",
+      "Transform: We will change the alert tomorrow. → negative.",
+      "Transform: We won't change the alert tomorrow. → future question.",
+      "Give an original present question.",
+      "Give an original past negative.",
+      "Give an original future statement."
+    ],
+    "ans": [
+      "Will she test it?",
+      "We won't change the alert tomorrow.",
+      "Will we change the alert tomorrow?",
+      "Does she work here?",
+      "She didn't work yesterday.",
+      "She will work tomorrow."
+    ]
+  },
+  "focus_drill": [
+    "We will change the alert tomorrow.",
+    [
+      [
+        "We will change the alert tomorrow.",
+        "We won't change the alert tomorrow."
+      ],
+      [
+        "We won't change the alert tomorrow.",
+        "Will we change the alert tomorrow?"
+      ],
+      [
+        "Will we change the alert tomorrow?",
+        "Is she going to test it?"
+      ],
+      [
+        "Is she going to test it?",
+        "Will she test it?"
+      ],
+      [
+        "Will she test it?",
+        "She won't test it."
+      ]
+    ]
+  ]
+}
