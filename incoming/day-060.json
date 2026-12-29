@@ -1,0 +1,119 @@
+{
+  "lesson": {
+    "day": 60,
+    "date": "2026-12-27",
+    "theme": "Question word order — discuss a job offer and clarify the role",
+    "micro": "grammar60",
+    "scenario_type": "interview",
+    "small": "Real-Life Simulation, minutes 0–5: What would you do with an unexpected free afternoon? Give a truthful answer and one detail. Wait for explicit completion.",
+    "scenario": "Real-Life Simulation: minutes 5–30, discuss a job offer and clarify the role. Who will support you if the manager leaves? Introduce unexpected changes and respond without a script. Optional Methods Lab replaces minutes 5–30 with 10 minutes method practice and 15 minutes independent scenario. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Minutes 30–35: correct up to three observed issues and retry; treat uncertain transcription cautiously.",
+    "writing": "Write two to four sentences about the scenario and rewrite one from a different time perspective.",
+    "chunks": [
+      "bh1",
+      "bh2",
+      "bh3",
+      "bg1",
+      "be1",
+      "ba2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction, week 5, level 2. Real-Life Simulation. 90 minutes: 15/15/20/35/5. Chunk reviews from days 59, 57, 53.",
+    "noticing": "What would count as a good first month? Could you spell out the travel requirements? Where do things stand with the offer? I'll chip in for... I draw on... I'll keep that in mind.",
+    "story": "Tell a short original story about the situation in today's scenario. Use two target chunks and recall three with cards hidden.",
+    "recovery": "Describe an unknown word by purpose or example and continue.",
+    "soloQuestions": [
+      "0–5 minutes: record an answer about a free afternoon.",
+      "5–30 minutes: record both sides of a conversation as you discuss a job offer and clarify the role. Who will support you if the manager leaves? Change the time perspective naturally.",
+      "30–35 minutes: listen, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "WH word + auxiliary + subject + base verb; with be, invert be and subject. Who leads the team? is a subject question and needs no do.",
+    "ambiguity": {
+      "sentence": "The plan hit a snag when the venue closed unexpectedly.",
+      "expression": "hit a snag",
+      "gist_question": "Did the plan encounter a problem?",
+      "plain_english": "Encountered an unexpected difficulty.",
+      "context_clue": "The venue closed unexpectedly.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "bh1": {
+      "d": 60,
+      "phrase": "What would count as...?",
+      "meaning": "Ask what qualifies as a particular result.",
+      "when": "Ask what qualifies as a particular result.",
+      "everyday": "What would count as a good first month?",
+      "tech": "What would count as a successful test?",
+      "pattern": "What would count as + noun or clause?",
+      "ex": "What would count as a successful test?",
+      "trap": "Use the expression in a complete sentence and preserve its intended meaning."
+    },
+    "bh2": {
+      "d": 60,
+      "phrase": "Could you spell out...?",
+      "meaning": "Ask someone to explain details explicitly.",
+      "when": "Ask someone to explain details explicitly.",
+      "everyday": "Could you spell out the travel requirements?",
+      "tech": "Could you spell out the acceptance criteria?",
+      "pattern": "Could you spell out + noun or clause?",
+      "ex": "Could you spell out the acceptance criteria?",
+      "trap": "Check the auxiliary and main verb form when changing tense."
+    },
+    "bh3": {
+      "d": 60,
+      "phrase": "Where do things stand?",
+      "meaning": "Ask about the current situation.",
+      "when": "Ask about the current situation.",
+      "everyday": "Where do things stand with the offer?",
+      "tech": "Where do things stand with the migration?",
+      "pattern": "Where do things stand?",
+      "ex": "Where do things stand with the migration?",
+      "trap": "Keep the expression's natural word order."
+    }
+  },
+  "foundation": {
+    "title": "Question word order",
+    "rule": "Definition: Question word order helps you communicate clearly in everyday and professional situations.\nFormula: WH word + auxiliary + subject + base verb; with be, invert be and subject.\nAffirmative: Where does she work?\nNegative or contrast: Where did she work?\nQuestion: Where will she work?\nContrast: Who leads the team? is a subject question and needs no do.\nCommon errors: Where she works? → Where does she work?\nEveryday: What would count as a good first month? Work: What would count as a successful test?\nPractical review: Produce six original sentences across present, past and future before checking the formula. Say a time and a price aloud.",
+    "qs": [
+      "Say a correct version: Where she works?",
+      "Transform: Where does the team work? → past question.",
+      "Transform: Where did the team work last year? → future question.",
+      "Give an original present question.",
+      "Give an original past negative.",
+      "Give an original future statement."
+    ],
+    "ans": [
+      "Where does she work?",
+      "Where did the team work last year?",
+      "Where will the team work next year?",
+      "Does she work here?",
+      "She didn't work yesterday.",
+      "She will work tomorrow."
+    ]
+  },
+  "focus_drill": [
+    "Where does the team work?",
+    [
+      [
+        "Where does the team work?",
+        "Where did the team work last year?"
+      ],
+      [
+        "Where did the team work last year?",
+        "Where will the team work next year?"
+      ],
+      [
+        "Where will the team work next year?",
+        "Where will she work?"
+      ],
+      [
+        "Where will she work?",
+        "Where does she work?"
+      ],
+      [
+        "Where does she work?",
+        "Where did she work?"
+      ]
+    ]
+  ]
+}
