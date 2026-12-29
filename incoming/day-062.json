@@ -1,0 +1,119 @@
+{
+  "lesson": {
+    "day": 62,
+    "date": "2026-12-29",
+    "theme": "Independent everyday construction — arrange a visit to a library with a friend",
+    "micro": "grammar62",
+    "scenario_type": "everyday",
+    "small": "Stop the Silence, minutes 0–5: What would you do with an unexpected free afternoon? Give a truthful answer and one detail. Wait for explicit completion.",
+    "scenario": "Stop the Silence: minutes 5–30, arrange a visit to a library with a friend. What if the library closes early? Use a natural thinking phrase when needed, then continue without repeating fillers. Optional Methods Lab replaces minutes 5–30 with 10 minutes method practice and 15 minutes independent scenario. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Minutes 30–35: correct up to three observed issues and retry; treat uncertain transcription cautiously.",
+    "writing": "Write two to four sentences about the scenario and rewrite one from a different time perspective.",
+    "chunks": [
+      "bj1",
+      "bj2",
+      "bj3",
+      "bi2",
+      "bg3",
+      "bc2"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Essential construction, week 5, level 2. Stop the Silence. 90 minutes: 15/15/20/35/5. Chunk reviews from days 61, 59, 55.",
+    "noticing": "I'll drop by the library. I'm tied up until noon. Let's pencil in Saturday. Will that get in the way of...? Let's split it evenly. Let's keep our options open.",
+    "story": "Tell a short original story about the situation in today's scenario. Use two target chunks and recall three with cards hidden.",
+    "recovery": "Describe an unknown word by purpose or example and continue.",
+    "soloQuestions": [
+      "0–5 minutes: record an answer about a free afternoon.",
+      "5–30 minutes: record both sides of a conversation as you arrange a visit to a library with a friend. What if the library closes early? Change the time perspective naturally.",
+      "30–35 minutes: listen, identify up to three actual issues and retry."
+    ],
+    "writingCheck": "Subject + verb + complement; use do/does/did + base verb for action questions and will + base verb for future. Is she free? uses be directly, unlike Does she visit?",
+    "ambiguity": {
+      "sentence": "The plan hit a snag when the venue closed unexpectedly.",
+      "expression": "hit a snag",
+      "gist_question": "Did the plan encounter a problem?",
+      "plain_english": "Encountered an unexpected difficulty.",
+      "context_clue": "The venue closed unexpectedly.",
+      "gist_answer": "Yes."
+    }
+  },
+  "new_chunks": {
+    "bj1": {
+      "d": 62,
+      "phrase": "I'll drop by...",
+      "meaning": "Make a brief informal visit.",
+      "when": "Make a brief informal visit.",
+      "everyday": "I'll drop by the library.",
+      "tech": "I'll drop by your desk.",
+      "pattern": "I'll drop by + noun or clause",
+      "ex": "I'll drop by your desk.",
+      "trap": "Use the expression in a complete sentence and preserve its intended meaning."
+    },
+    "bj2": {
+      "d": 62,
+      "phrase": "I'm tied up until...",
+      "meaning": "Say you are busy until a particular time.",
+      "when": "Say you are busy until a particular time.",
+      "everyday": "I'm tied up until noon.",
+      "tech": "I'm tied up until the review ends.",
+      "pattern": "I'm tied up until + noun or clause",
+      "ex": "I'm tied up until the review ends.",
+      "trap": "Check the auxiliary and main verb form when changing tense."
+    },
+    "bj3": {
+      "d": 62,
+      "phrase": "Let's pencil in...",
+      "meaning": "Suggest a tentative appointment.",
+      "when": "Suggest a tentative appointment.",
+      "everyday": "Let's pencil in Saturday.",
+      "tech": "Let's pencil in a design meeting.",
+      "pattern": "Let's pencil in + noun or clause",
+      "ex": "Let's pencil in a design meeting.",
+      "trap": "Keep the expression's natural word order."
+    }
+  },
+  "foundation": {
+    "title": "Independent everyday construction",
+    "rule": "Definition: Independent everyday construction helps you communicate clearly in everyday and professional situations.\nFormula: Subject + verb + complement; use do/does/did + base verb for action questions and will + base verb for future.\nAffirmative: She visits the library.\nNegative or contrast: She didn't visit yesterday.\nQuestion: Does she visit on Fridays?\nContrast: Is she free? uses be directly, unlike Does she visit?\nCommon errors: Did she visited? → Did she visit?\nEveryday: I'll drop by the library. Work: I'll drop by your desk.\nPractical review: Produce six original sentences across present, past and future before checking the formula. Say a time and a price aloud.",
+    "qs": [
+      "Say a correct version: Did she visited?",
+      "Transform: She visits the library on Fridays. → past statement.",
+      "Transform: She visited the library yesterday. → future question.",
+      "Give an original present question.",
+      "Give an original past negative.",
+      "Give an original future statement."
+    ],
+    "ans": [
+      "Did she visit?",
+      "She visited the library yesterday.",
+      "Will she visit the library tomorrow?",
+      "Does she work here?",
+      "She didn't work yesterday.",
+      "She will work tomorrow."
+    ]
+  },
+  "focus_drill": [
+    "She visits the library on Fridays.",
+    [
+      [
+        "She visits the library on Fridays.",
+        "She visited the library yesterday."
+      ],
+      [
+        "She visited the library yesterday.",
+        "Will she visit the library tomorrow?"
+      ],
+      [
+        "Will she visit the library tomorrow?",
+        "Does she visit on Fridays?"
+      ],
+      [
+        "Does she visit on Fridays?",
+        "She visits the library."
+      ],
+      [
+        "She visits the library.",
+        "She didn't visit yesterday."
+      ]
+    ]
+  ]
+}
