@@ -1,0 +1,128 @@
+{
+  "lesson": {
+    "day": 64,
+    "date": "2026-12-31",
+    "theme": "Present continuous — describe current learning and progress in a behavioral interview",
+    "micro": "grammar64",
+    "scenario_type": "interview",
+    "small": "Think in English, minutes 0–5: look around and describe what you are doing right now. What is changing in your neighbourhood this week? Give a truthful answer and one detail; wait for explicit completion.",
+    "scenario": "Think in English: minutes 5–30, conduct a behavioral interview about learning a new tool or skill. Describe what you are learning now, what your team is working on, what is not progressing and what you did yesterday. Unexpected follow-up: a colleague is leaving the project; explain how responsibilities are changing. Narrate immediate thoughts in English without preparing a translation. Ask one question at a time and wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Optional Methods Lab replaces minutes 5–30 with 10 minutes selected method practice and 15 minutes independent interview. Minutes 30–35: correct up to three observed issues, distinguish style and uncertain transcription, then retry. Do not invent airtime or scores.",
+    "writing": "Write two to four sentences about a skill you are learning. Rewrite one ongoing action as a regular habit, changing the time marker.",
+    "chunks": [
+      "bl1",
+      "bl2",
+      "bl3",
+      "bk2",
+      "bi3",
+      "be1"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Continuous forms, week 6, level 2. Think in English. Grammar reviews Days 63, 61, 57, 50 and 34; chunk reviews Days 63, 61 and 57. Temporal Contrast and Temporal Rewriting. 90 minutes: 15/15/20/35/5. Guided oral drills: 7 minutes lexical, 7 grammatical, 6 mixed.",
+    "noticing": "I'm getting to grips with a new tool. We're making headway on the migration. The prototype is taking shape. We ran out of time yesterday. We're not going ahead with the old plan. I draw on my previous experience.",
+    "story": "Describe a skill you are developing and a difficulty you faced yesterday. Use two target chunks, then hide the cards and recall three expressions.",
+    "recovery": "If you cannot name a tool, explain what it does and continue.",
+    "soloQuestions": [
+      "Minutes 0–5: record what you are doing now and describe a change in your neighbourhood.",
+      "Minutes 5–30: record independent interview answers about a skill you are learning, current team progress, yesterday's setback and a colleague leaving. Ask yourself an unexpected follow-up after each completed answer; narrate your thoughts without a script.",
+      "Minutes 30–35: listen, identify up to three actual issues and retry. Do not infer pronunciation errors from uncertain transcription."
+    ],
+    "writingCheck": "I'm practising with the tool this week. I practise with the tool every Friday. Use am + -ing for the ongoing activity and the simple present for the habit.",
+    "ambiguity": {
+      "sentence": "The prototype is gathering dust because nobody has worked on it for months.",
+      "expression": "gathering dust",
+      "gist_question": "Is the prototype receiving attention?",
+      "plain_english": "Being left unused or neglected.",
+      "context_clue": "Nobody has worked on it for months.",
+      "gist_answer": "No, it is being neglected."
+    }
+  },
+  "new_chunks": {
+    "bl1": {
+      "d": 64,
+      "phrase": "I'm getting to grips with...",
+      "meaning": "I am gradually learning to understand or handle something.",
+      "when": "Describe progress with an unfamiliar task.",
+      "everyday": "I'm getting to grips with my new oven.",
+      "tech": "I'm getting to grips with the build system.",
+      "pattern": "be + getting to grips with + noun or -ing",
+      "ex": "I'm getting to grips with the build system.",
+      "trap": "Keep with before the object."
+    },
+    "bl2": {
+      "d": 64,
+      "phrase": "We're making headway on...",
+      "meaning": "We are making progress on something.",
+      "when": "Describe progress on an ongoing task.",
+      "everyday": "We're making headway on the garden.",
+      "tech": "We're making headway on the migration.",
+      "pattern": "be + making headway on + noun",
+      "ex": "We're making headway on the migration.",
+      "trap": "Headway is uncountable; do not say a headway."
+    },
+    "bl3": {
+      "d": 64,
+      "phrase": "... is taking shape.",
+      "meaning": "Something is gradually developing into a recognizable form.",
+      "when": "Describe an emerging plan or product.",
+      "everyday": "The garden design is taking shape.",
+      "tech": "The prototype is taking shape.",
+      "pattern": "subject + be + taking shape",
+      "ex": "The prototype is taking shape.",
+      "trap": "Use is for a singular subject and are for plural subjects."
+    }
+  },
+  "foundation": {
+    "title": "Present continuous",
+    "rule": "Definition: Use the present continuous for actions happening now or temporary activities around now.\nFormula: Subject + am/is/are + verb-ing. Be carries the tense and agrees with the subject.\nAffirmative: I am learning. She is learning. They are learning.\nNegative: I am not learning. He isn't learning. We aren't learning.\nQuestion: Are you learning? What is she learning?\nContrast: I practise every day (habit). I am practising this week (temporary activity). I practised yesterday (completed action).\nCommon errors: She learning → She is learning. They is working → They are working. He is makeing → He is making. Use do not with ordinary present habits, not with continuous forms.\nEveryday: I'm cooking dinner at home. Work: We're making headway on the migration.\nPractical review: Before checking the formula, produce seven original sentences: an ongoing action, a temporary activity, a negative, a question, a past action with did, a future negative and a habit with an adverb. Include a place preposition.",
+    "qs": [
+      "I ___ (learn) a new skill right now.",
+      "She ___ (not work) today.",
+      "___ they making progress?",
+      "What ___ he doing?",
+      "Correct: We is testing the prototype.",
+      "Correct: Did she learned yesterday?",
+      "Complete a habit: He usually ___ (walk) to work.",
+      "Make negative: We will use the old plan."
+    ],
+    "ans": [
+      "am learning",
+      "isn't working",
+      "Are",
+      "is",
+      "We are testing the prototype.",
+      "Did she learn yesterday?",
+      "walks",
+      "We won't use the old plan."
+    ]
+  },
+  "focus_drill": [
+    "She is making headway on the prototype this week.",
+    [
+      [
+        "the prototype",
+        "the migration"
+      ],
+      [
+        "She is",
+        "They are"
+      ],
+      [
+        "They are making headway on the migration this week.",
+        "They aren't making headway on the migration this week."
+      ],
+      [
+        "They aren't making headway on the migration this week.",
+        "Are they making headway on the migration this week?"
+      ],
+      [
+        "Are they making headway on the migration this week?",
+        "Did they make headway on the migration yesterday?",
+        "Use the base verb after did."
+      ],
+      [
+        "Did they make headway on the migration yesterday?",
+        "They made headway on the migration yesterday."
+      ]
+    ]
+  ]
+}
