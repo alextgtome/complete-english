@@ -1,0 +1,128 @@
+{
+  "lesson": {
+    "day": 66,
+    "date": "2027-01-02",
+    "theme": "Continuous negatives and questions — choose supplies at a market",
+    "micro": "grammar66",
+    "scenario_type": "everyday",
+    "small": "Unprepared Speaking, minutes 0–5: What is something people are doing differently in your town this week? Give a truthful answer and one detail. Wait for explicit completion.",
+    "scenario": "Minutes 5–30: Unprepared Speaking. Role-play shopping at a market with a friend. Ask what they are looking at, what they are not buying and whether they are stocking up for a gathering. Explain why a container is not fitting properly. Unexpected change: the stall is closing and one item is unavailable. Agree on an alternative without a script. Ask one question at a time; wait for 'I'm done', 'I've finished' or 'You can respond now'. Hints only on request. Optional Methods Lab replaces minutes 5–30 with 10 minutes of selected method practice and 15 minutes of independent conversation. Minutes 30–35: consolidate up to three observed issues and retry; distinguish style and uncertain transcription from errors.",
+    "writing": "Write two to four sentences about a shopping trip in progress. Rewrite one affirmative sentence as a continuous question.",
+    "chunks": [
+      "bn1",
+      "bn2",
+      "bn3",
+      "bm2",
+      "bk2",
+      "bg3"
+    ],
+    "source": "Native interactive HTML lesson",
+    "note": "Continuous forms, week 6, level 2. Unprepared Speaking. Grammar reviews Days 65, 63, 59, 52 and 36; chunk reviews Days 65, 63 and 59. 90 minutes: 15/15/20/35/5. Oral drills: 7 lexical, 7 grammatical, 6 mixed.",
+    "noticing": "I'm browsing for a container. This lid isn't fitting properly. Are you stocking up on rice? I'm filling in for my sister at the stall. We ran out of bags yesterday. Let's split it evenly.",
+    "story": "Describe a shopping trip in progress and explain a problem with an item. Use two target chunks, then hide the cards and recall three expressions.",
+    "recovery": "If you cannot name a product, describe its purpose, size or material and continue.",
+    "soloQuestions": [
+      "Minutes 0–5: record an unprepared answer about a change in your town.",
+      "Minutes 5–30: record both sides of a market conversation. What are you browsing for? What aren't you buying? Are you stocking up on anything? What will you do if the stall closes?",
+      "Minutes 30–35: listen, identify up to three actual issues and retry. Do not invent scores or infer errors from uncertain transcription."
+    ],
+    "writingCheck": "I'm browsing for a container. The lid isn't fitting properly. Are you browsing for a container? Put am, is or are before the subject in questions.",
+    "ambiguity": {
+      "sentence": "The market is winding down because the vendors are packing their goods and customers are leaving.",
+      "expression": "winding down",
+      "gist_question": "Is the market getting busier or coming to an end?",
+      "plain_english": "Gradually becoming less active before stopping.",
+      "context_clue": "Vendors are packing and customers are leaving.",
+      "gist_answer": "It is coming to an end."
+    }
+  },
+  "new_chunks": {
+    "bn1": {
+      "d": 66,
+      "phrase": "I'm browsing for...",
+      "meaning": "I am looking casually at possible things to buy.",
+      "when": "Explain what you are looking at without committing to a purchase.",
+      "everyday": "I'm browsing for a winter coat.",
+      "tech": "I'm browsing for a replacement keyboard.",
+      "pattern": "be + browsing for + noun",
+      "ex": "I'm browsing for a winter coat.",
+      "trap": "Keep for before the item sought."
+    },
+    "bn2": {
+      "d": 66,
+      "phrase": "... isn't fitting properly.",
+      "meaning": "Something is not sitting or attaching as it should right now.",
+      "when": "Describe a physical fit problem during a trial.",
+      "everyday": "The lid isn't fitting properly.",
+      "tech": "The mounting bracket isn't fitting properly.",
+      "pattern": "subject + be not + fitting properly",
+      "ex": "The lid isn't fitting properly.",
+      "trap": "Use isn't for a singular subject."
+    },
+    "bn3": {
+      "d": 66,
+      "phrase": "Are you stocking up on...?",
+      "meaning": "Ask whether someone is buying extra supplies for later.",
+      "when": "Ask about preparations while shopping.",
+      "everyday": "Are you stocking up on rice?",
+      "tech": "Are you stocking up on spare cables?",
+      "pattern": "be + subject + stocking up on + noun",
+      "ex": "Are you stocking up on rice?",
+      "trap": "Keep on before the supplies."
+    }
+  },
+  "foundation": {
+    "title": "Continuous negatives and questions",
+    "rule": "Definition: Use the present continuous to describe actions happening now or temporary activities.\nFormula: Subject + am/is/are + not + verb-ing; Am/Is/Are + subject + verb-ing?\nAffirmative: She is browsing for a coat.\nNegative: She isn't browsing for a coat.\nQuestion: Is she browsing for a coat? What is she browsing for?\nContrast: Does she shop here every week? Is she shopping here now?\nCommon errors: Does she shopping? → Is she shopping? They not buying rice → They aren't buying rice.\nEveryday: Are you stocking up on rice? Work: We aren't testing the new build today.\nPractical review: Say seven original sentences before revealing the formula: an ongoing action, a continuous negative, a yes/no question, a WH question, a routine, a past question and a completed past action.",
+    "qs": [
+      "She ___ (not browse) for shoes right now.",
+      "___ they stocking up on rice?",
+      "What ___ he looking at?",
+      "Correct: Does she buying bread?",
+      "Correct: They not waiting outside.",
+      "Make negative: I am carrying a bag.",
+      "___ you go to the market yesterday?",
+      "Make a question: He is checking the lid."
+    ],
+    "ans": [
+      "isn't browsing",
+      "Are",
+      "is",
+      "Is she buying bread?",
+      "They aren't waiting outside.",
+      "I'm not carrying a bag.",
+      "Did",
+      "Is he checking the lid?"
+    ]
+  },
+  "focus_drill": [
+    "She is browsing for a coat at the market.",
+    [
+      [
+        "a coat",
+        "a bag"
+      ],
+      [
+        "She is",
+        "They are"
+      ],
+      [
+        "They are browsing for a bag at the market.",
+        "They aren't browsing for a bag at the market."
+      ],
+      [
+        "They aren't browsing for a bag at the market.",
+        "Are they browsing for a bag at the market?"
+      ],
+      [
+        "Are they browsing for a bag at the market?",
+        "What are they browsing for at the market?"
+      ],
+      [
+        "What are they browsing for at the market?",
+        "What did they browse for at the market yesterday?",
+        "Use the base verb after did."
+      ]
+    ]
+  ]
+}
