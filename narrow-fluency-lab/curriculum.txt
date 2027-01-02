@@ -1,0 +1,229 @@
+# Career and Job Interviews|Tell me about your professional background and the kind of role you are looking for.
+@ Indeed — Tell Me About Yourself (career coach video)|https://www.youtube.com/watch?v=70mIbOlLyEU&t=60s|video|Use the creator-listed chapter 1:00–2:06 about what recruiters want to hear; return to this same 66-second excerpt.
+@ Microsoft Careers — Interview tips|https://careers.microsoft.com/v2/global/en/hiring-tips/interview-tips|article|Use the advice on preparing for the role and communicating relevant examples; reread the same short passage.
+@ Inside Amazon — STAR interview method|https://www.youtube.com/watch?v=UQrTMxouDUY|video|Locate the explanation of situation, task, action and result; bookmark a short passage for every return.
+@ Indeed — Tell me about yourself (article)|https://www.indeed.com/career-advice/interviewing/interview-question-tell-me-about-yourself|article|Read the guidance on summarizing professional history and matching the role.
++ I've spent the last|describe recent experience|I've spent the last + period + -ing|I've spent the last few years building backend services.|Over the past few years, I've worked on…|Use present perfect with an ongoing period.
++ I'm currently responsible for|state your present remit|be responsible for + noun/-ing|I'm currently responsible for coordinating a backend team.|I currently oversee…|Not responsible to doing.
++ I'm looking to|express a career intention|be looking to + base verb|I'm looking to take on more architectural work.|I'd like to…|Not looking to taking.
++ I started out as|explain career origins|start out as + role|I started out as a junior developer.|My first role was…|Use a/an with a singular job title.
++ I moved into|describe a career transition|move into + field/role|I moved into architecture after several years in development.|I transitioned to…|Not moved to into.
++ what drew me to|explain motivation|what drew me to + noun + was…|What drew me to this role was the technical scope.|I was attracted by…|Use drew, not draw, for the past.
++ I was tasked with|introduce an assignment|be tasked with + noun/-ing|I was tasked with improving release reliability.|My assignment was to…|Not tasked to improving.
++ I took ownership of|show responsibility|take ownership of + noun|I took ownership of a difficult integration.|I led…|Use took for a completed event.
++ I worked closely with|describe collaboration|work closely with + person/team|I worked closely with the platform team.|I collaborated with…|Not worked close with.
++ the main challenge was|frame a problem|the main challenge was + noun/-ing|The main challenge was reducing downtime.|The hardest part was…|Keep tense consistent.
++ the outcome was|state an observed result|the outcome was + noun/clause|The outcome was a simpler release process.|As a result, …|Avoid inventing metrics.
++ I would approach that by|explain a hypothetical plan|would approach that by + -ing|I would approach that by clarifying the requirements.|My first step would be to…|Not by clarify.
++ I had to weigh|explain competing factors|had to weigh + A against B|I had to weigh speed against reliability.|I had to balance…|Not weight as a verb here.
++ I pushed back on|describe respectful disagreement|push back on + proposal|I pushed back on the proposed deadline.|I challenged…|Explain why rather than sounding hostile.
++ looking back|reflect on lessons learned|looking back, + clause|Looking back, I would involve the team earlier.|In hindsight, …|Use a comma or pause after the phrase.
++ I learned the hard way|describe a lesson from difficulty|learned the hard way + that…|I learned the hard way that assumptions need testing.|Experience taught me that…|Avoid presenting hypothetical failures as facts.
++ what matters most to me|state priorities|what matters most to me is + noun/-ing|What matters most to me is meaningful technical work.|My main priority is…|Use is with the what-clause.
++ I'd be open to|show flexibility|be open to + noun/-ing|I'd be open to discussing the compensation package.|I'm willing to consider…|Not open to discuss in this pattern.
++ to give you some context|introduce concise background|to give you some context, + clause|To give you some context, the system had two clients.|For context, …|Do not let background overwhelm the answer.
++ let me put it another way|recover or rephrase|let me + base verb|Let me put it another way: we needed fewer dependencies.|What I mean is…|Not let me to put.
+- 1|Professional introduction|Summarize your background, present role and next step without a script.|What do you do, and what would you like to do next?|Role-play
+- 1|Career timeline|Connect the same introduction to two real career transitions.|How did you get from your first role to your current one?|Temporal Switching
+- 4|Motivation and fit|Explain why a specific role fits your experience.|What attracted you to this opportunity?|Role-play
+- 2|Ownership and collaboration|Explain who did what on one authentic project.|Which part of your last project was your responsibility?|Role-play
+- 3|Challenge and outcome|Tell one problem-action-result story with truthful evidence.|Tell me about a difficult problem you helped solve.|Role-play
+- 3|Trade-offs and reflection|Revisit the same project with a decision and a lesson learned.|What would you do differently on that project today?|Temporal Switching
+- 1|Consolidation interview|Deliver the introduction again, then connect it to the project story.|What makes you a strong candidate for this role?|Progress Recording
+- 2|Clarifying your remit|Give context and reformulate a vague description of your responsibilities.|What exactly was your contribution rather than your team's?|Same Idea, Different Ways
+- 3|Technical follow-up|Defend the earlier project decision in response to objections.|Why did you choose that solution rather than an alternative?|Follow-up Pressure
+- 4|Recruiter screening|Explain role fit and availability in clear everyday language.|What are you looking for in your next role?|Conciseness Training
+- 2|Leadership evidence|Explain a real moment of influence without overstating authority.|How have you helped a team make a difficult decision?|Follow-up Pressure
+- 3|Handling a setback|Describe the earlier project from the perspective of a setback and recovery.|Tell me about something that didn't go as planned.|Temporal Switching
+- 3|Disagreeing constructively|Reuse the decision story to explain a conflict and resolution.|What did you do when a colleague disagreed with your approach?|Role-play
+- 1|Midpoint interview|Repeat the career introduction without notes; respond to a new follow-up.|Why should we consider you for this role?|Progress Recording
+- 4|Compensation conversation|State expectations flexibly and clarify scope before committing.|What salary range are you looking for?|Role-play
+- 2|Unfamiliar role requirements|Explain transferable skills and acknowledge gaps honestly.|What would you do if we asked you to lead work outside your expertise?|Circumlocution
+- 3|Evidence under pressure|Retell the same project with concrete facts and no filler.|How do you know your contribution made a difference?|4-3-2 Speaking Challenge
+- 2|Senior-level judgment|Defend a decision while acknowledging a reasonable competing view.|When would you change your mind about a technical decision?|Follow-up Pressure
+- 4|Adapt the introduction|Present the same career story for a recruiter and a technical manager.|How would you explain your experience to someone outside engineering?|Conciseness Training
+- 3|Unexpected behavioral question|Recover from a blank and connect a familiar project to a new question.|What is a professional assumption you have changed your mind about?|Unprepared Speaking
+- 1|Independent interview|Repeat the benchmark and complete an unscripted follow-up interview.|What would you like us to remember about you?|Progress Recording
+# Software Engineering and Architecture|Explain a software system you know, one important trade-off and how you would improve it.
+@ Microsoft Learn — Microservices architecture|https://learn.microsoft.com/azure/architecture/microservices/|article|Revisit the overview and the discussion of benefits and challenges.
+@ AWS — Well-Architected definitions|https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html|article|Revisit the explanation of the framework and its pillars.
+@ GOTO — Microservices, Martin Fowler|https://www.youtube.com/watch?v=wgdBVIX9ifA&t=55s|video|Use the creator-listed chapter 0:55–2:13 on monoliths versus microservices; revisit this 78-second excerpt.
+@ Google SRE — Postmortem culture|https://sre.google/sre-book/postmortem-culture/|article|Revisit the opening explanation and discussion of blameless learning.
++ the system consists of|describe components|consist of + plural noun|The system consists of three services.|The system is made up of…|Not consists in.
++ is responsible for|define component responsibility|be responsible for + noun/-ing|The gateway is responsible for routing requests.|Its role is to…|Not responsible to route.
++ the main trade-off is|frame competing goals|the main trade-off is between A and B|The main trade-off is between simplicity and flexibility.|We need to balance…|Use between for two alternatives.
++ decouple A from B|explain independence|decouple + noun + from + noun|We can decouple order processing from notifications.|Separate… from…|Not decouple of.
++ it relies on|describe a dependency|rely on + noun/-ing|It relies on a message broker.|It depends on…|Not relies in.
++ as traffic grows|explain a changing condition|as + subject + present verb|As traffic grows, we need more capacity.|With increasing traffic, …|Use grows, not grow, with traffic.
++ the bottleneck is|identify performance constraints|the bottleneck is + noun/clause|The bottleneck is the database connection pool.|The limiting factor is…|Not bottle neck as two words.
++ handle failures gracefully|explain resilience|handle + plural noun + adverb|The client should handle failures gracefully.|Recover from errors safely.|Not handle gracefully failures.
++ on the critical path|identify essential tasks|be on the critical path|The payment call is on the critical path.|It is essential to the request.|Not in the critical path.
++ account for|consider a factor|account for + noun|We need to account for network delays.|We need to consider…|Not account of.
++ at the expense of|describe a cost|at the expense of + noun/-ing|We gained flexibility at the expense of simplicity.|The downside is…|Not on the expense of.
++ under heavy load|describe stressed conditions|under + noun phrase|Latency rose under heavy load.|When traffic was high, …|Load is usually uncountable here.
++ narrow down|reduce possible causes|narrow down + noun + to…|We narrowed down the problem to one dependency.|We isolated…|Not narrow the down.
++ rule out|exclude a possible cause|rule out + noun/-ing|We ruled out a database outage.|We eliminated… as a possibility.|Not rule off.
++ the root cause|identify underlying cause|the root cause of + noun|The root cause of the outage was a misconfiguration.|The underlying cause was…|Distinguish symptom from cause.
++ roll back|restore a prior version|roll back + noun / roll it back|We rolled back the deployment.|We reverted to the previous version.|Not roll back it.
++ to prevent this from happening again|describe prevention|prevent + object + from + -ing|To prevent this from happening again, we added a check.|To avoid a repeat, …|Not prevent this to happen.
++ given the constraints|justify in context|given + noun phrase, + clause|Given the constraints, we kept the existing API.|Considering the limitations, …|Not given to the constraints.
++ I'd opt for|recommend an option|opt for + noun/-ing|I'd opt for asynchronous processing here.|I'd choose…|Not opt to asynchronous processing.
++ let me clarify|resolve confusion|let me clarify + noun/clause|Let me clarify what happens when the queue is full.|To be clear, …|Not let me to clarify.
+- 1|System walkthrough|Describe a familiar system with clear boundaries and responsibilities.|What are the main components of a system you know?|Role-play
+- 3|Service boundaries|Explain why one function belongs in a particular service.|Why would you split that functionality into a separate service?|Role-play
+- 1|API and dependency flow|Walk through the same system from request to response.|What happens after a client sends a request?|Live Narration
+- 2|Scaling the same system|Identify a plausible bottleneck and explain how to address it.|What changes when traffic doubles?|Problem-solving
+- 2|Cloud reliability|Explain graceful degradation and critical dependencies.|What should happen if one dependency is unavailable?|Role-play
+- 3|Architecture alternatives|Compare two architectures for the same workload.|What would you gain and lose by using fewer services?|Same Idea, Different Ways
+- 1|Consolidation design review|Repeat your system walkthrough and justify one decision.|Why does the current design make sense?|Progress Recording
+- 4|Incident timeline|Revisit the same system as an incident case and separate facts from assumptions.|How would you investigate a sudden increase in latency?|Temporal Switching
+- 4|Root-cause explanation|Explain a plausible fault without prematurely assuming the cause.|How would you rule out your first hypothesis?|Follow-up Pressure
+- 2|Practical cloud priorities|Connect the framework's objectives to the earlier system.|Which reliability and performance concerns would you prioritize?|Follow-up Pressure
+- 1|Integration design review|Explain coupling and API versioning to another engineer.|How would you avoid breaking an existing consumer?|Problem-solving
+- 3|Data consistency discussion|Defend a synchronous or asynchronous choice under a changed requirement.|What would happen if two services disagree about data?|Role-play
+- 4|Mitigation and rollback|Describe a response and preventive actions for the earlier incident.|When would you roll back rather than keep investigating?|Temporal Switching
+- 1|Midpoint design review|Repeat the benchmark and defend one alternative without notes.|How would you explain your architecture to a new teammate?|Progress Recording
+- 2|Cost versus performance|Weigh one design change against cost and operational complexity.|When is additional capacity not worth the cost?|Conciseness Training
+- 3|Architecture decision record|Explain a recommendation including the rejected alternative.|Which solution would you choose given the constraints?|Role-play
+- 4|Blameless retrospective|Retell the incident with clear chronology, impact and action items.|What did the team learn and how could it avoid a repeat?|4-3-2 Speaking Challenge
+- 1|System design pressure|Handle changing scale and reliability requirements without prewriting.|What would you change if the system had ten times the traffic?|Follow-up Pressure
+- 3|Explain to non-engineers|Reframe the same architecture without specialist terminology.|How would you explain the benefit of a message queue to a product manager?|Circumlocution
+- 2|Decision challenge|Respond spontaneously to disagreement about your chosen design.|What would make you reverse your recommendation?|Unprepared Speaking
+- 1|Independent architecture review|Repeat the benchmark and address a new constraint independently.|What would your next architecture improvement be, and why?|Progress Recording
+# Everyday Life and Social Conversations|Tell me about a typical week, a recent everyday problem and something you enjoy.
+@ TED — Celeste Headlee, 10 ways to have a better conversation|https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation?view=transcript|video|Bookmark the opening discussion about speaking and listening; later revisit the same passage and its advice.
+@ TED — Marisa G. Franco, The secret to making new friends as an adult|https://www.ted.com/talks/marisa_g_franco_the_secret_to_making_new_friends_as_an_adult|video|Choose a short passage explaining friendship and connection; bookmark it.
+@ FTC — Solving problems with a business|https://consumer.ftc.gov/articles/solving-problems-business-returns-refunds-and-other-resolutions|article|Read the advice on communicating a problem and requesting a resolution; use it for English practice, not local legal advice.
++ I tend to|describe a habit|tend to + base verb|I tend to cook at home on weekdays.|I usually…|Not tend to cooking.
++ I usually end up|describe a frequent outcome|end up + -ing|I usually end up doing errands on Saturdays.|I often find myself…|Not end up to do.
++ it depends on|qualify an answer|depend on + noun/clause|It depends on how busy I am.|That varies according to…|Not depends of.
++ I haven't had a chance to|explain a pending action|have not had a chance to + verb|I haven't had a chance to call them.|I haven't managed to… yet.|Not chance of call.
++ I'm in the mood for|express a preference|be in the mood for + noun/-ing|I'm in the mood for Italian food.|I feel like…|Not in the mood to pizza.
++ would you mind if|make a polite request|would you mind if + past form|Would you mind if I sat here?|Is it okay if I…?|Use sat in the conventional polite form.
++ I was hoping to|make a tentative request|was hoping to + base verb|I was hoping to exchange this item.|I'd like to…|Not hoping to exchanging.
++ something came up|explain an interruption|something came up (+ time)|Sorry, something came up yesterday.|An unexpected thing happened.|Use came for a past event.
++ make time for|prioritize an activity|make time for + noun/-ing|I try to make time for my friends.|Set aside time for…|Not make time to friends.
++ get along with|describe a relationship|get along with + person|I get along with my neighbors.|I have a good relationship with…|Not get along someone.
++ I'm not quite sure|express uncertainty|be not quite sure + wh-clause|I'm not quite sure what happened.|I don't know exactly…|Not sure what did happen in an indirect question.
++ that sounds like|respond to what was said|that sounds like + noun/clause|That sounds like a busy week.|It seems like…|Not sounds as a busy week.
++ I didn't realize|acknowledge new information|didn't realize + clause|I didn't realize the shop closed early.|I wasn't aware that…|Not didn't realized.
++ it turned out that|describe a discovery|it turned out that + clause|It turned out that the address was wrong.|We found out that…|Not turned out what.
++ what I like about|give a reason for preference|what I like about + noun + is…|What I like about this place is the atmosphere.|My favorite thing about…|Use is after the clause.
++ I'd rather|express preference|would rather + base verb|I'd rather eat at home tonight.|I'd prefer to…|Not rather to eat.
++ could you help me with|request assistance|could you help me with + noun|Could you help me with this order?|Could you give me a hand with…?|Not help me in this order.
++ I'd like to sort this out|request resolution|would like to + sort + object + out|I'd like to sort this out today.|I'd like to resolve this.|Not sort out it.
++ what do you think about|invite an opinion|what do you think about + noun/-ing|What do you think about meeting next week?|How do you feel about…?|Not what you think in a direct question.
++ anyway, as I was saying|return to your point|anyway, as I was saying, + clause|Anyway, as I was saying, the store was closed.|Back to what I was saying…|Use naturally, not to interrupt someone.
+- 1|A typical week|Describe your real routine and invite a response.|What does a typical weekday look like for you?|Role-play
+- 1|Plans and interruptions|Explain a recent change of plan and what you did instead.|What did you plan to do last weekend, and what actually happened?|Temporal Switching
+- 2|Family and friends|Explain how you maintain relationships despite a busy routine.|How do you make time for people you care about?|Role-play
+- 3|Shopping and requests|Describe an everyday purchase and politely request help.|How would you ask a shop assistant about an item?|Role-play
+- 3|An everyday problem|Explain a problem with the same purchase and ask for a solution.|What happened with your order, and what would you like the seller to do?|Role-play
+- 1|Preferences and uncertainty|Share your food or leisure preferences and ask an open question.|Would you rather cook at home or eat out, and why?|Same Idea, Different Ways
+- 2|Consolidation conversation|Repeat the weekly story, then ask a follow-up about someone's routine.|What has been the most interesting part of your week?|Progress Recording
+- 1|Keep a conversation moving|Respond to a familiar topic using a natural question or rephrasing.|What do you usually do when your plans change?|Role-play
+- 2|Friendship and invitations|Invite someone to a familiar activity and respond to their schedule.|How would you invite a new acquaintance to spend time together?|Follow-up Pressure
+- 3|Explaining a mistake|Retell the previous shopping problem, distinguishing expectation and discovery.|When did you realize there was a problem?|Temporal Switching
+- 1|Food and restaurants|Explain a preference, accommodate another person's needs and order politely.|How would you choose a restaurant with a friend who has different tastes?|Role-play
+- 2|A genuine personal experience|Tell a short story about meeting or getting to know someone.|How did you become friends with someone you know?|Unprepared Speaking
+- 3|Service follow-up|Handle a refusal while calmly restating the request.|What would you say if the shop could not offer your preferred resolution?|Problem-solving
+- 1|Midpoint social conversation|Repeat the original benchmark without a prepared story.|What's been different about your routine recently?|Progress Recording
+- 2|Social plans and boundaries|Decline an invitation and propose an alternative without overexplaining.|How would you say no to plans while keeping the relationship friendly?|Role-play
+- 1|Communicate an opinion|Explain what matters to you and acknowledge a differing preference.|What makes a conversation enjoyable for you?|Follow-up Pressure
+- 3|Resolve a misunderstanding|Tell the shopping story concisely, from problem to resolution.|How would you explain the problem to a different customer service agent?|4-3-2 Speaking Challenge
+- 2|Unexpected social follow-up|Continue a conversation when the other person raises a new angle.|What makes it easier or harder for you to meet new people?|Follow-up Pressure
+- 1|Tell the same story differently|Reframe a familiar everyday story for a friend and a stranger.|How would you describe your weekend in thirty seconds?|Conciseness Training
+- 3|Recover from a missing word|Describe an everyday item or problem without naming it immediately.|How would you explain what you need if you forgot the product's name?|Circumlocution
+- 1|Independent social conversation|Repeat the benchmark and sustain an unscripted everyday exchange.|What is something you enjoyed recently and why?|Progress Recording
+# Living Abroad and Cultural Adaptation|You have just moved abroad: explain your priorities, the challenges you expect and how you would settle in.
+@ Threshold — Renting readiness|https://threshold.ie/renting-readiness/|article|Revisit the guidance and questions for people entering the rental sector.
+@ Transport for Ireland — Leap Card information|https://www.transportforireland.ie/fares/leap-card/|article|Revisit the explanation of the card and how it works.
+@ TED — Rhythm Singhal, From New Delhi to a New Culture|https://www.ted.com/talks/rhythm_singhal_from_new_delhi_to_a_new_culture|video|Select a short passage about adjusting to a new culture or connecting with a community.
+@ Government of Ireland — PPS number application form|https://assets.gov.ie/static/documents/application-form-pps-number-reg1.pdf#page=1|article|Read the first-page form fields to practice asking what information is required; check current official guidance separately.
++ I'm planning to move to|explain relocation intention|plan to move to + place|I'm planning to move to Ireland.|I'm considering relocating to…|Not move in Ireland when expressing destination.
++ settle in|describe adaptation|settle in + optional place/time|It took me a while to settle in.|Get established.|Not settle down unless you mean a stable long-term life.
++ find my way around|describe orientation|find one's way around + place|I'm learning to find my way around the city.|Get familiar with the area.|Use the correct possessive.
++ within walking distance|describe location|be within walking distance of + place|The flat is within walking distance of the station.|It's a short walk from…|Not in walking distance from.
++ what is included in|clarify costs|what is included in + price?|What is included in the rent?|Does the rent cover…?|Not what includes in.
++ I'm looking for a place that|specify housing needs|look for a place that + verb|I'm looking for a place that has good transport links.|I need somewhere that…|Not looking a place.
++ do I need to provide|ask about requirements|do I need to provide + noun?|Do I need to provide proof of address?|Which documents are required?|Not do I need provide.
++ proof of address|name a requirement|provide/show + proof of address|Where can I obtain proof of address?|Evidence of where I live.|Proof is usually uncountable.
++ I need to arrange|state a logistical task|need to arrange + noun|I need to arrange an appointment.|I have to organize…|Not need arrange.
++ how do I go about|ask for procedure|how do I go about + -ing?|How do I go about opening an account?|What's the process for…?|Not go about to open.
++ it takes some getting used to|describe adjustment|it takes some getting used to|The weather takes some getting used to.|It takes time to adjust.|Not getting used at.
++ I'm not familiar with|acknowledge unfamiliarity|be familiar with + noun|I'm not familiar with the transport system.|I don't know much about…|Not familiar to the system.
++ get around by|describe transportation|get around by + means|I usually get around by bus.|I travel around using…|Not by the bus for general means.
++ work out how to|figure out a process|work out how to + base verb|I need to work out how to get there.|Figure out how to…|Not how can I in this embedded clause.
++ fit in with|describe integration|fit in with + group|I'd like to fit in with the team.|Become part of the group.|Not fit in to the group.
++ make an effort to|describe deliberate action|make an effort to + base verb|I make an effort to meet people.|I try actively to…|Not do an effort.
++ what caught me off guard|describe surprise|what caught me off guard was + noun/clause|What caught me off guard was the early closing time.|What surprised me was…|Use caught in past accounts.
++ I'd appreciate some guidance|request support politely|would appreciate + noun / -ing|I'd appreciate some guidance on the process.|Could you point me in the right direction?|Not I'd appreciate if you without it.
++ in the long run|describe longer-term effects|in the long run, + clause|In the long run, I want to feel at home.|Over time, …|Not on the long run.
++ if it doesn't work out|discuss fallback|if + present, + will/would context|If it doesn't work out, I'll consider another area.|If the plan fails, …|Not if it won't work out for an ordinary condition.
+- 3|Relocation priorities|Explain why you are considering moving and what settling in means.|What would your priorities be in your first week abroad?|Role-play
+- 1|Housing preferences|Describe an ideal home, neighborhood and commute.|What kind of accommodation would you look for?|Role-play
+- 4|Documents and appointments|Ask what is needed to complete a practical task.|How would you ask which documents to bring?|Role-play
+- 2|Getting around|Explain a realistic commute and ask for clarification.|How would you find out the best way to reach work?|Problem-solving
+- 3|Adjustment and surprises|Connect one cultural difference to a realistic reaction.|What might take time to get used to?|Temporal Switching
+- 3|Social and workplace integration|Explain how you would build relationships in a new community.|How would you get to know your new colleagues?|Role-play
+- 1|Consolidation relocation plan|Repeat your priorities and link housing, travel and adaptation.|What would you arrange before arriving?|Progress Recording
+- 4|Clarify a process|Rephrase a housing or administrative question when the first answer is unclear.|What would you ask if you were unsure what counted as proof of address?|Same Idea, Different Ways
+- 1|Housing viewing|Ask a landlord relevant questions and describe your requirements.|What would you ask before agreeing to rent a home?|Follow-up Pressure
+- 2|Transport disruption|Recover a commute plan when the bus or train is unavailable.|What would you do if your usual route was disrupted?|Problem-solving
+- 3|Culture and expectations|Describe an unfamiliar custom respectfully, without stereotyping.|How would you react if a workplace custom surprised you?|Role-play
+- 4|Public service clarification|Explain what you need and ask someone to guide you through the process.|How would you ask for help completing an unfamiliar form?|Role-play
+- 1|Housing trade-offs|Revisit the same accommodation plan from cost, distance and space perspectives.|What would you compromise on if your ideal home was unavailable?|Follow-up Pressure
+- 3|Midpoint adaptation plan|Repeat the benchmark and discuss one realistic obstacle independently.|How would you know you were starting to feel at home?|Progress Recording
+- 2|Explain your routine abroad|Describe a settled weekday and how it differs from your current life.|How might your daily routine change after moving?|Temporal Switching
+- 3|Build community|Explain a strategy for making friends and practicing English naturally.|How would you meet people outside work?|Follow-up Pressure
+- 1|Relocation explanation|Retell the same plan with a clear sequence and contingencies.|How would you explain your relocation plan to a concerned relative?|4-3-2 Speaking Challenge
+- 4|Unexpected administrative question|Ask for clarification and avoid guessing when a requirement is unfamiliar.|What would you do if an official asked for a document you had never heard of?|Circumlocution
+- 2|Compare two locations|Explain the same housing/transport trade-off to different audiences.|Would you prioritize a shorter commute or a more suitable home?|Conciseness Training
+- 3|Adaptation under uncertainty|Answer a new hypothetical about an unsuccessful relocation plan.|What would you change if settling in was harder than expected?|Unprepared Speaking
+- 3|Independent relocation conversation|Repeat the benchmark and handle an unexpected practical scenario.|What would your next steps be after the first month?|Progress Recording
+# Hobbies, Gaming and 3D Printing|Explain a hobby or creative project, a problem you encountered and how you solved or would solve it.
+@ Prusa Knowledge Base — First layer issues|https://help.prusa3d.com/article/first-layer-issues_1804|article|Revisit the discussion of first-layer symptoms and possible causes.
+@ Prusa Knowledge Base — Warping|https://help.prusa3d.com/article/warping_2011|article|Revisit the description of warping and the factors that influence it.
+@ Xbox Wire — Civilization VI: first 50 turns|https://news.xbox.com/en-us/2023/03/16/sid-meiers-civilization-6-first-50-turns/|article|Read the opening strategy advice; transfer it to a game you actually play rather than inventing experiences.
+@ TED — Vishwas R Puttige, Bending the Rules of Manufacturing|https://www.ted.com/talks/dr_vishwas_r_puttige_bending_the_rules_of_manufacturing_the_additive_way|video|Choose a short passage explaining additive manufacturing or its applications.
++ I've been into|describe an ongoing interest|have been into + noun/-ing|I've been into 3D printing for years.|I've been interested in…|Not I've been into to print.
++ what got me into|explain origin of an interest|what got me into + noun + was…|What got me into printing was making useful parts.|I became interested because…|Use got for the past.
++ the way it works is|explain a mechanism|the way it works is that + clause|The way it works is that the printer builds layers.|Here's how it works…|Not the way how it works.
++ layer by layer|describe an incremental process|verb + layer by layer|The object is built layer by layer.|One layer at a time.|No articles in the fixed phrase.
++ it comes down to|identify the decisive factor|come down to + noun/-ing|It comes down to choosing the right material.|The key factor is…|Not comes down for.
++ trial and error|describe iterative learning|through/by trial and error|I found a solution through trial and error.|By experimenting.|Not trials and errors in this fixed phrase.
++ fine-tune|describe adjustment|fine-tune + noun|I fine-tuned the print settings.|Make small adjustments to…|Use tuned as the past form.
++ run into|describe a problem encountered|run into + noun|I ran into a problem with adhesion.|I encountered…|Use ran for the past.
++ troubleshoot|describe diagnosis|troubleshoot + noun|I had to troubleshoot a failed print.|Investigate and fix…|Not troubleshoot about.
++ figure out what went wrong|explain diagnosis|figure out + embedded question|I tried to figure out what went wrong.|Identify the cause.|Not what did go wrong in the embedded question.
++ make sure that|express precaution|make sure that + clause|I make sure that the bed is clean.|Check that…|Not make sure of that the bed is clean.
++ hold up well|describe durability or performance|hold up well + under/in…|The part held up well under normal use.|It performed well over time.|Use held in past accounts.
++ get the hang of|describe learning a skill|get the hang of + noun/-ing|I'm getting the hang of modeling parts.|I'm learning how to…|Not get the hang to model.
++ take a different approach|change strategy|take a different approach to + noun/-ing|I took a different approach to planning the game.|Try another method.|Not approach for doing here.
++ weigh up the pros and cons|compare options|weigh up + pros and cons|I weighed up the pros and cons of both printers.|Compare the advantages and disadvantages.|Use weigh, not weight.
++ worth the effort|judge whether cost is justified|be worth + noun/-ing|The extra calibration was worth the effort.|It paid off.|Not worth to calibrate.
++ pick up where I left off|resume an activity|pick up where + past clause|I picked up where I left off in the book.|Resume from the same point.|Not where I leaved off.
++ the part I enjoyed most|describe a highlight|the part I enjoyed most was + noun/-ing|The part I enjoyed most was designing the model.|My favorite part was…|Use enjoyed, not enjoy, for completed events.
++ I'd recommend it to|recommend to an audience|recommend + object + to + person|I'd recommend it to someone who enjoys strategy games.|It might suit…|Not recommend to try it; use recommend trying it.
++ if I were to do it again|reflect hypothetically|if I were to + verb, I'd + verb|If I were to do it again, I'd test a smaller model first.|Next time, I'd…|Avoid would in the if-clause here.
+- 4|Introduce a hobby|Explain what drew you to a real hobby and how it works.|What hobby do you enjoy, and how did you get started?|Role-play
+- 4|Explain a print process|Describe the same creative project from design to finished object.|How does a 3D printer turn a design into a physical object?|Live Narration
+- 1|First-layer troubleshooting|Explain a print symptom, possible cause and next step.|What would you check if the first layer did not stick?|Problem-solving
+- 2|Adjust and test|Describe a sequence of small adjustments for a recurring print problem.|How would you test whether a change improved the print?|Role-play
+- 3|Game strategy and learning|Transfer the ideas of planning and testing to a familiar game.|How do you decide what to prioritize when starting a game?|Role-play
+- 3|Compare approaches|Explain why one strategy or product suits a situation better.|What are the advantages and disadvantages of your usual approach?|Same Idea, Different Ways
+- 4|Consolidation hobby story|Repeat your hobby introduction and connect it to a real challenge.|What is the most interesting thing you have learned through your hobby?|Progress Recording
+- 1|Product and process vocabulary|Explain a printer symptom without relying on the specialist term.|How would you explain a failed print to a beginner?|Circumlocution
+- 2|Compare materials|Discuss two printing options using the earlier trade-off vocabulary.|When would you choose one material over another?|Follow-up Pressure
+- 3|Explain a game decision|Retell a familiar game experience from the perspective of your strategy.|What did you try, and why did you change your approach?|Temporal Switching
+- 4|A creative project pitch|Explain the purpose and value of the same model to a non-expert.|What would make your project useful or interesting to someone else?|Conciseness Training
+- 1|Troubleshooting follow-up|Use evidence to answer a question about the previous failure.|How would you know whether the problem was solved?|Follow-up Pressure
+- 2|Prevent a repeated fault|Summarize the earlier print problem, corrective step and prevention.|What would you do differently before starting the next print?|Problem-solving
+- 3|Midpoint hobby explanation|Repeat the benchmark and answer a question about learning through practice.|What has become easier as you have gained experience?|Progress Recording
+- 4|Books and entertainment|Recommend a book or game using the same interest and comparison language.|What would you recommend to someone with interests similar to yours?|Role-play
+- 3|Explain strategy under uncertainty|Revisit a real game scenario when a familiar plan stops working.|What would you do if your initial strategy failed?|Follow-up Pressure
+- 1|Teach the process|Retell the same print diagnosis in progressively shorter versions.|How would you teach a beginner to diagnose a failed first layer?|4-3-2 Speaking Challenge
+- 2|Product comparison|Weigh reliability, cost and ease of use in a printer or other technology.|How would you choose between two products with different strengths?|Conciseness Training
+- 4|Explain to a non-expert|Use familiar words to describe a missing technical term and recover your story.|How would you describe your project without using technical jargon?|Circumlocution
+- 3|Unexpected hobby question|Answer a new question about the value of experimentation and leisure.|What would you change about the way you learn a new hobby?|Unprepared Speaking
+- 4|Independent hobby conversation|Repeat the benchmark and explain an unfamiliar angle on a familiar project.|What would you want someone else to understand about your hobby?|Progress Recording
